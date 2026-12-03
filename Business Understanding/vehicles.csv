@@ -1,0 +1,5001 @@
+vehicle_id,vehicle_type,company,fuel_type
+VH2000,Bike!,Rapido,Petrol
+VH2001,Bike,Ola!,Diesel@
+VH2002,Bike@,Uber#,ELECTRIC
+VH2003,CAR,Rapido#,Diesel
+VH2004,C@r,OLA,DIESEL
+VH2005,Car  ,Rapido@,Petrol  
+VH2006,Bike@,uber,DIESEL
+VH2007,bike,Uber,electric
+VH2008,Car!,Rapido,diesel
+VH2009,C@r,Uber#,diesel
+VH2010,Auto@,Rapido!,ELECTRIC
+VH2011,Bike#,Uber,Diesel
+VH2012,Bike#,Uber#,Petrol
+VH2013,Auto#,OLA,Petrol!
+VH2014,AUTO,Rapido#,Electric!
+VH2015,Car,Uber  ,Electric!
+VH2016,Bike  ,Rapido@,Electric
+VH2017,Bike!,Uber  ,Electric#
+VH2018,Car  ,Ola#,PETROL
+VH2019,AUTO,Ola  ,Petrol  
+VH2020,Bike!,rapido,Electric
+VH2021,car,Ol@,Diesel@
+VH2022,AUTO,UBER,Petrol!
+VH2023,Auto@,Ola!,PETROL
+VH2024,AUTO,Ol@,Electric!
+VH2025,Auto,RAPIDO,Electric#
+VH2026,Bike#,R@pido,Diesel  
+VH2027,Car#,rapido,PETROL
+VH2028,AUTO,Ola@,Diesel
+VH2029,Bike@,Uber  ,Petrol@
+VH2030,Bike@,Ola@,Electric
+VH2031,AUTO,Ola!,petrol
+VH2032,Car@,Uber!,Electric  
+VH2033,Bike@,Uber  ,Electric#
+VH2034,Bike!,Uber#,Diesel
+VH2035,car,Uber,Electric@
+VH2036,Car!,Uber!,Electric  
+VH2037,Car  ,Rapido!,Petrol@
+VH2038,Auto#,Uber  ,Electric#
+VH2039,Bike,Uber!,Electric!
+VH2040,BIKE,Uber,Electric
+VH2041,Car#,Ola,Diesel  
+VH2042,C@r,Rapido,Diesel!
+VH2043,AUTO,R@pido,DIESEL
+VH2044,C@r,Uber,Electric#
+VH2045,Auto,Rapido  ,Electric
+VH2046,C@r,Ola  ,Diesel  
+VH2047,Car!,Ol@,Diesel@
+VH2048,CAR,uber,DIESEL
+VH2049,Bike!,Uber  ,Electric
+VH2050,C@r,Rapido!,DIESEL
+VH2051,Car#,Ol@,Diesel
+VH2052,car,Ol@,Electric
+VH2053,Car  ,Uber  ,Electric
+VH2054,Bike  ,Uber!,Electric
+VH2055,Bike,Uber#,Petrol
+VH2056,Car  ,Uber,diesel
+VH2057,BIKE,Ola  ,Diesel@
+VH2058,Auto,Rapido!,electric
+VH2059,Car,Ola@,Petrol!
+VH2060,Auto,uber,Electric#
+VH2061,Auto,Rapido  ,Petrol@
+VH2062,AUTO,R@pido,DIESEL
+VH2063,Bike#,rapido,Diesel  
+VH2064,car,Ola  ,Petrol
+VH2065,Car,Uber,Petrol!
+VH2066,Car@,Ola,Petrol@
+VH2067,Auto#,Ol@,Diesel  
+VH2068,Bike  ,Uber@,Petrol  
+VH2069,Car  ,Ol@,Electric!
+VH2070,AUTO,ola,electric
+VH2071,C@r,OLA,Petrol@
+VH2072,Bike,Rapido  ,Electric  
+VH2073,Bike#,Rapido!,Diesel  
+VH2074,Bike#,RAPIDO,Diesel  
+VH2075,Car@,Ola,petrol
+VH2076,Bike,Ola,DIESEL
+VH2077,AUTO,Ola#,Electric  
+VH2078,Car@,Ola!,Electric
+VH2079,Bike#,RAPIDO,PETROL
+VH2080,Car#,rapido,Petrol#
+VH2081,car,Ola,Petrol!
+VH2082,Auto#,OLA,Petrol
+VH2083,Bike@,OLA,Electric!
+VH2084,BIKE,Uber,ELECTRIC
+VH2085,Bike  ,Ola#,Petrol#
+VH2086,CAR,Ola,Petrol@
+VH2087,Auto,Ola  ,Petrol#
+VH2088,Car!,rapido,DIESEL
+VH2089,AUTO,Ola,DIESEL
+VH2090,bike,Ola#,Electric  
+VH2091,Car@,UBER,Diesel
+VH2092,Auto#,Ola!,Electric@
+VH2093,Car,RAPIDO,Electric
+VH2094,Car!,Rapido,Diesel!
+VH2095,Bike!,Ola,Electric  
+VH2096,Auto  ,Rapido,Electric!
+VH2097,bike,Rapido,Diesel  
+VH2098,BIKE,R@pido,Diesel@
+VH2099,Auto@,Ola@,Petrol@
+VH2100,Bike@,Uber,Electric@
+VH2101,Car#,Uber!,Petrol@
+VH2102,Bike@,Rapido!,Diesel!
+VH2103,Auto  ,Uber,Petrol
+VH2104,auto,Ola@,Diesel  
+VH2105,Car#,R@pido,Petrol!
+VH2106,Auto#,OLA,DIESEL
+VH2107,Bike!,R@pido,Diesel
+VH2108,car,rapido,Electric
+VH2109,Bike@,Ola,Diesel@
+VH2110,Car#,Rapido@,Electric!
+VH2111,Auto,Rapido  ,Electric#
+VH2112,auto,Ola#,Electric#
+VH2113,Auto,Ol@,Diesel!
+VH2114,bike,Ola,Diesel  
+VH2115,Auto,Ol@,Diesel
+VH2116,Car@,Uber,Diesel
+VH2117,Bike!,UBER,electric
+VH2118,Bike!,Uber  ,Petrol!
+VH2119,Bike,Rapido#,Petrol
+VH2120,Bike,Rapido  ,PETROL
+VH2121,auto,Ola  ,petrol
+VH2122,Auto#,RAPIDO,Petrol#
+VH2123,Car,Uber#,Diesel
+VH2124,Auto,Rapido,Diesel!
+VH2125,Bike,RAPIDO,Petrol
+VH2126,Car#,Uber,Electric!
+VH2127,Auto,Rapido@,Electric@
+VH2128,car,ola,Electric!
+VH2129,Auto!,rapido,ELECTRIC
+VH2130,Auto!,Ola!,Electric
+VH2131,AUTO,Uber,Petrol!
+VH2132,bike,ola,Diesel@
+VH2133,Bike@,Uber  ,Diesel!
+VH2134,Bike  ,Ola  ,Diesel
+VH2135,bike,Rapido@,Diesel!
+VH2136,Bike,uber,Diesel!
+VH2137,Bike@,Rapido@,Petrol@
+VH2138,auto,uber,Petrol#
+VH2139,bike,Ola#,Petrol  
+VH2140,Auto@,Uber,Electric
+VH2141,Auto,Ola,Electric!
+VH2142,Bike,Ola  ,Diesel
+VH2143,Auto,Ola  ,Diesel#
+VH2144,car,UBER,Petrol  
+VH2145,Auto,Ola,Electric
+VH2146,Bike@,Ola,Diesel#
+VH2147,Bike  ,RAPIDO,Petrol#
+VH2148,Auto  ,Uber,Electric  
+VH2149,Bike,UBER,Electric
+VH2150,Car#,Ola,Petrol!
+VH2151,Auto,R@pido,diesel
+VH2152,Auto,Rapido  ,DIESEL
+VH2153,Bike@,Rapido!,Diesel#
+VH2154,auto,Ola@,diesel
+VH2155,auto,rapido,electric
+VH2156,Bike  ,Ol@,Electric
+VH2157,Car,Rapido@,petrol
+VH2158,auto,OLA,Petrol
+VH2159,Bike@,Uber!,Diesel
+VH2160,Auto#,ola,Diesel
+VH2161,Bike,Rapido#,Diesel!
+VH2162,bike,Ol@,Electric
+VH2163,Auto@,R@pido,Electric
+VH2164,Car  ,Ola,Diesel#
+VH2165,Bike#,Uber!,Electric
+VH2166,Bike  ,Ola#,Diesel!
+VH2167,CAR,Rapido@,Petrol
+VH2168,Bike  ,rapido,ELECTRIC
+VH2169,Bike#,UBER,Electric!
+VH2170,Bike!,Ola  ,DIESEL
+VH2171,Auto!,UBER,Petrol
+VH2172,Bike,uber,Electric
+VH2173,C@r,Rapido  ,diesel
+VH2174,Car@,Rapido#,Petrol@
+VH2175,Bike!,Rapido  ,Petrol  
+VH2176,BIKE,R@pido,Petrol  
+VH2177,CAR,uber,Electric
+VH2178,Bike,Uber!,Petrol!
+VH2179,CAR,Uber#,Diesel@
+VH2180,Bike  ,Rapido@,Petrol
+VH2181,Bike,Ol@,Petrol  
+VH2182,BIKE,Uber!,Electric
+VH2183,Car  ,OLA,Diesel!
+VH2184,Bike!,Uber@,Electric  
+VH2185,Bike@,uber,Diesel
+VH2186,Auto!,Rapido,ELECTRIC
+VH2187,Auto!,UBER,PETROL
+VH2188,Auto#,Uber,electric
+VH2189,AUTO,OLA,Petrol!
+VH2190,AUTO,Ola@,Diesel
+VH2191,Car@,UBER,Petrol  
+VH2192,auto,Ola!,Diesel
+VH2193,Bike  ,Uber#,Petrol#
+VH2194,Car!,Uber,Petrol!
+VH2195,Auto#,Uber,Electric@
+VH2196,Bike@,RAPIDO,petrol
+VH2197,Auto  ,Uber  ,Petrol@
+VH2198,Auto,Ol@,Diesel!
+VH2199,Bike#,Rapido  ,ELECTRIC
+VH2200,Auto#,Ola!,Electric  
+VH2201,Auto,Ola!,Diesel!
+VH2202,car,Ola,diesel
+VH2203,Car,UBER,Petrol!
+VH2204,Bike,Ola@,Diesel#
+VH2205,Auto@,RAPIDO,electric
+VH2206,C@r,Ol@,Diesel
+VH2207,Bike,Uber,electric
+VH2208,Auto,Rapido,petrol
+VH2209,Auto  ,Ola#,Petrol@
+VH2210,Car@,Uber!,Electric  
+VH2211,Bike!,Uber  ,Electric  
+VH2212,Bike,Uber@,Petrol!
+VH2213,Bike  ,uber,Electric!
+VH2214,Bike@,Ola  ,Electric#
+VH2215,Bike,RAPIDO,diesel
+VH2216,bike,Ola,Electric
+VH2217,Bike!,Ola!,Electric
+VH2218,car,Ola  ,Electric
+VH2219,AUTO,Uber@,Petrol
+VH2220,Bike!,Rapido  ,Diesel  
+VH2221,BIKE,Uber,Diesel
+VH2222,Car@,R@pido,DIESEL
+VH2223,Car@,Ol@,Electric#
+VH2224,Bike,Rapido!,Electric!
+VH2225,Bike,UBER,Petrol#
+VH2226,auto,Ola!,Diesel
+VH2227,Bike  ,Ola#,Diesel@
+VH2228,Car!,Ol@,Electric
+VH2229,Car,R@pido,diesel
+VH2230,Bike#,rapido,Electric  
+VH2231,Auto!,Ola  ,Diesel  
+VH2232,Auto@,Rapido  ,Electric
+VH2233,Auto,Uber!,Petrol
+VH2234,Auto#,Rapido,Diesel  
+VH2235,CAR,Rapido  ,Electric  
+VH2236,auto,UBER,Electric
+VH2237,Car  ,rapido,Petrol@
+VH2238,CAR,Rapido@,Diesel
+VH2239,BIKE,Ola  ,Electric!
+VH2240,Car!,Uber  ,ELECTRIC
+VH2241,Auto,Rapido  ,ELECTRIC
+VH2242,CAR,rapido,Diesel!
+VH2243,bike,OLA,Petrol  
+VH2244,C@r,Uber  ,Diesel
+VH2245,Auto  ,Ola  ,Petrol@
+VH2246,Car#,Rapido  ,Electric
+VH2247,Car#,ola,Diesel
+VH2248,BIKE,Ola@,Diesel
+VH2249,Bike#,Uber  ,Diesel
+VH2250,Auto!,RAPIDO,PETROL
+VH2251,auto,Uber@,Diesel
+VH2252,Bike,UBER,Electric#
+VH2253,AUTO,Ola!,Electric
+VH2254,Auto,Rapido!,diesel
+VH2255,Car,Rapido#,PETROL
+VH2256,Auto,Uber,DIESEL
+VH2257,car,OLA,DIESEL
+VH2258,Auto#,ola,Petrol
+VH2259,bike,Ola@,diesel
+VH2260,Car,Ola,Diesel#
+VH2261,Bike,ola,Diesel!
+VH2262,Car,R@pido,Petrol@
+VH2263,Auto,Ola  ,diesel
+VH2264,AUTO,ola,Electric@
+VH2265,Bike!,Rapido!,Diesel@
+VH2266,Car!,uber,PETROL
+VH2267,Bike  ,Uber@,electric
+VH2268,Auto,Rapido,Petrol!
+VH2269,BIKE,Ola  ,electric
+VH2270,Bike,Ola,DIESEL
+VH2271,Bike,Ola!,Electric
+VH2272,Car@,Ola!,Electric  
+VH2273,Auto,ola,Electric#
+VH2274,BIKE,Uber@,Petrol  
+VH2275,Auto,Rapido#,DIESEL
+VH2276,auto,Uber#,Electric  
+VH2277,Bike,Ola#,diesel
+VH2278,auto,uber,Diesel
+VH2279,car,Uber!,Electric@
+VH2280,auto,Rapido!,Petrol  
+VH2281,CAR,RAPIDO,PETROL
+VH2282,Auto,OLA,Petrol!
+VH2283,bike,Rapido  ,Petrol#
+VH2284,C@r,Ola  ,Diesel
+VH2285,Bike,Ola@,Electric  
+VH2286,Car@,uber,Diesel  
+VH2287,Auto,Uber,petrol
+VH2288,Car#,Rapido  ,petrol
+VH2289,Car,Ola!,Petrol!
+VH2290,Bike,Ola,Electric@
+VH2291,C@r,Rapido@,Electric
+VH2292,Bike@,Ol@,ELECTRIC
+VH2293,C@r,Ola#,Petrol
+VH2294,Auto!,Rapido!,Electric
+VH2295,Bike!,Ola@,Diesel#
+VH2296,car,ola,Electric  
+VH2297,Bike  ,Uber,Petrol@
+VH2298,Auto  ,uber,Diesel  
+VH2299,CAR,uber,Diesel@
+VH2300,Bike,OLA,Electric
+VH2301,car,Ola#,Petrol!
+VH2302,Auto,Ola!,Electric
+VH2303,Auto  ,Rapido,Petrol@
+VH2304,Bike#,Uber  ,petrol
+VH2305,Bike!,Uber!,Petrol
+VH2306,Car  ,R@pido,diesel
+VH2307,Auto@,R@pido,DIESEL
+VH2308,Car,Uber,Diesel  
+VH2309,Bike#,Ola  ,Electric#
+VH2310,AUTO,Uber,Petrol
+VH2311,Bike#,RAPIDO,Diesel#
+VH2312,Bike,Ola@,Petrol
+VH2313,Bike!,Uber#,petrol
+VH2314,Auto,Ol@,DIESEL
+VH2315,car,Ola@,Electric
+VH2316,C@r,RAPIDO,ELECTRIC
+VH2317,Auto#,Uber#,Diesel!
+VH2318,Auto!,Rapido#,Petrol
+VH2319,Car@,Uber,PETROL
+VH2320,Car@,Uber#,Electric
+VH2321,Bike,Uber!,Diesel!
+VH2322,car,rapido,Diesel
+VH2323,bike,Ola#,Petrol
+VH2324,Car,Uber#,Electric
+VH2325,auto,ola,Petrol  
+VH2326,Car,Ola,ELECTRIC
+VH2327,Bike#,Ol@,Electric
+VH2328,C@r,uber,Petrol  
+VH2329,Bike  ,Uber  ,Electric
+VH2330,auto,Ola  ,Electric
+VH2331,Bike,rapido,ELECTRIC
+VH2332,AUTO,rapido,Petrol  
+VH2333,Auto!,Ola!,Diesel!
+VH2334,Car  ,Uber#,Diesel!
+VH2335,Auto,Rapido  ,Petrol!
+VH2336,Car,Uber,DIESEL
+VH2337,Car@,Ola#,diesel
+VH2338,Car#,Rapido,Electric  
+VH2339,BIKE,Ola!,Electric#
+VH2340,Car@,Ola#,Electric  
+VH2341,Car!,RAPIDO,Petrol
+VH2342,auto,Ola!,Electric
+VH2343,Auto,Rapido,Petrol  
+VH2344,Car@,Ola,PETROL
+VH2345,Bike,Ola@,Electric@
+VH2346,Bike,Rapido,diesel
+VH2347,C@r,Ola@,Diesel#
+VH2348,Auto!,OLA,Electric  
+VH2349,Auto!,Ola  ,PETROL
+VH2350,Bike!,ola,DIESEL
+VH2351,Auto#,Ola,Electric!
+VH2352,CAR,ola,Petrol#
+VH2353,CAR,Uber!,PETROL
+VH2354,C@r,Uber!,Diesel  
+VH2355,CAR,Ola,PETROL
+VH2356,Auto,Uber,Electric@
+VH2357,Car#,Rapido  ,Diesel@
+VH2358,CAR,Ola,Electric
+VH2359,Car#,RAPIDO,Electric
+VH2360,Auto,Rapido#,Petrol  
+VH2361,Car,Uber  ,Electric@
+VH2362,Auto  ,Ola#,Electric
+VH2363,Car#,Rapido#,petrol
+VH2364,Auto  ,Ola@,PETROL
+VH2365,Car  ,Rapido!,PETROL
+VH2366,Car!,Ola#,PETROL
+VH2367,auto,UBER,Electric
+VH2368,Auto#,Ol@,Petrol@
+VH2369,Car,Uber,Petrol!
+VH2370,Auto,RAPIDO,Electric
+VH2371,C@r,Rapido@,Petrol  
+VH2372,Auto#,Ola!,Diesel
+VH2373,AUTO,Ola  ,Diesel!
+VH2374,auto,OLA,Petrol!
+VH2375,Auto@,rapido,Diesel!
+VH2376,bike,Ola!,Electric
+VH2377,Auto@,Ola  ,electric
+VH2378,Bike!,Uber,diesel
+VH2379,Auto,Uber,Petrol!
+VH2380,Auto#,Rapido#,Electric!
+VH2381,Car  ,Rapido,ELECTRIC
+VH2382,car,Uber@,Electric#
+VH2383,Car,Uber  ,Electric
+VH2384,AUTO,Ola,DIESEL
+VH2385,Bike@,ola,Diesel!
+VH2386,Car!,Ola#,Electric@
+VH2387,Car@,UBER,Electric  
+VH2388,Auto  ,Ola@,Electric
+VH2389,Bike,uber,PETROL
+VH2390,Bike!,Rapido!,Diesel
+VH2391,car,Rapido  ,Petrol
+VH2392,Bike!,Uber,Electric
+VH2393,Car!,Uber  ,Diesel@
+VH2394,Car!,RAPIDO,Diesel
+VH2395,Car@,uber,Electric
+VH2396,auto,Ola,Electric
+VH2397,Bike!,OLA,Petrol  
+VH2398,Auto#,Rapido  ,Petrol#
+VH2399,Auto#,Ola,Electric@
+VH2400,Car  ,Ola  ,PETROL
+VH2401,Auto,Ola@,petrol
+VH2402,Car#,OLA,electric
+VH2403,car,Uber#,Diesel  
+VH2404,Auto,Rapido  ,Diesel  
+VH2405,auto,Ola@,Electric
+VH2406,Bike@,Ola!,Diesel@
+VH2407,Bike@,Ola@,petrol
+VH2408,Auto  ,RAPIDO,Diesel!
+VH2409,Auto#,Uber  ,Diesel
+VH2410,C@r,Uber@,electric
+VH2411,Car,Uber,Diesel@
+VH2412,Auto,Uber,Diesel@
+VH2413,Bike#,RAPIDO,Petrol
+VH2414,Car,Ol@,diesel
+VH2415,Auto,Uber#,Petrol  
+VH2416,Car@,Rapido  ,Petrol
+VH2417,AUTO,Uber,Diesel  
+VH2418,CAR,uber,Diesel!
+VH2419,Bike,Ola!,Electric
+VH2420,Bike@,OLA,diesel
+VH2421,Car@,Rapido#,Diesel!
+VH2422,Auto!,Rapido!,ELECTRIC
+VH2423,Car  ,rapido,Diesel!
+VH2424,AUTO,Rapido!,Diesel!
+VH2425,Bike  ,Rapido#,diesel
+VH2426,Car#,Uber#,electric
+VH2427,Auto  ,Uber  ,Electric
+VH2428,Car  ,R@pido,PETROL
+VH2429,Bike,Uber,Diesel@
+VH2430,CAR,Uber,Diesel
+VH2431,BIKE,uber,Electric#
+VH2432,Car#,Uber#,Diesel#
+VH2433,Bike!,Rapido,Electric
+VH2434,C@r,Uber,electric
+VH2435,Bike  ,Uber!,Diesel#
+VH2436,auto,R@pido,Petrol@
+VH2437,car,Rapido,ELECTRIC
+VH2438,Car,Ol@,PETROL
+VH2439,BIKE,ola,Electric  
+VH2440,Bike@,OLA,Petrol@
+VH2441,Bike!,Uber  ,Electric  
+VH2442,Car,Uber,DIESEL
+VH2443,C@r,Rapido@,Electric
+VH2444,Bike#,Rapido@,Electric
+VH2445,Auto#,Rapido!,Diesel!
+VH2446,Bike#,rapido,Petrol@
+VH2447,CAR,Ola#,Diesel
+VH2448,car,OLA,Petrol
+VH2449,Car  ,Uber  ,Diesel
+VH2450,Auto,Ola,Diesel
+VH2451,Auto#,Rapido@,Petrol@
+VH2452,bike,R@pido,Diesel@
+VH2453,Car!,UBER,petrol
+VH2454,Auto@,Uber#,Petrol!
+VH2455,Auto  ,ola,Electric  
+VH2456,Auto!,Ola#,Diesel  
+VH2457,Car!,Ola@,DIESEL
+VH2458,Bike  ,Uber  ,Electric@
+VH2459,Auto,rapido,Electric#
+VH2460,Car  ,Ola!,Diesel
+VH2461,Car  ,Uber#,electric
+VH2462,Bike  ,RAPIDO,Petrol  
+VH2463,bike,Rapido!,Diesel#
+VH2464,AUTO,Rapido,Petrol  
+VH2465,Bike@,Uber,Electric@
+VH2466,Bike!,Uber!,ELECTRIC
+VH2467,Bike!,Ola#,electric
+VH2468,Auto#,Uber@,Electric#
+VH2469,BIKE,Uber!,electric
+VH2470,AUTO,Ola,Electric
+VH2471,Bike#,uber,Electric
+VH2472,Bike  ,Rapido@,Petrol
+VH2473,Bike!,R@pido,Petrol
+VH2474,Bike,Ola,Electric
+VH2475,auto,Uber@,electric
+VH2476,Car@,RAPIDO,Diesel
+VH2477,Car@,Rapido  ,DIESEL
+VH2478,C@r,Ola#,Electric!
+VH2479,Bike!,Ola!,Petrol#
+VH2480,Car,rapido,Petrol  
+VH2481,Bike#,Uber,Diesel!
+VH2482,Bike,R@pido,Diesel#
+VH2483,C@r,RAPIDO,Electric
+VH2484,CAR,Ol@,Petrol@
+VH2485,Bike,Rapido,Diesel  
+VH2486,BIKE,Uber,diesel
+VH2487,CAR,Rapido!,Petrol
+VH2488,Bike  ,Ola#,Petrol@
+VH2489,Car,Rapido@,DIESEL
+VH2490,Auto@,Ola,Petrol  
+VH2491,Bike,Ola!,Petrol#
+VH2492,Car  ,Ola#,Electric  
+VH2493,Bike!,Ola#,Electric
+VH2494,Bike,Ola  ,Electric!
+VH2495,Auto@,Rapido@,Diesel
+VH2496,C@r,uber,Electric@
+VH2497,Auto,Ola,Electric@
+VH2498,Bike!,RAPIDO,Electric  
+VH2499,Auto@,Ola@,Diesel@
+VH2500,Car#,Uber,petrol
+VH2501,Car,Rapido  ,Diesel#
+VH2502,Bike@,R@pido,Petrol  
+VH2503,BIKE,R@pido,Petrol
+VH2504,Car@,UBER,Diesel#
+VH2505,Bike,Ola!,diesel
+VH2506,Car,RAPIDO,Diesel!
+VH2507,Auto!,Rapido#,Petrol
+VH2508,Auto@,RAPIDO,Petrol#
+VH2509,Bike#,Rapido@,Diesel
+VH2510,Bike,Uber@,Petrol!
+VH2511,bike,Rapido  ,Electric#
+VH2512,CAR,rapido,electric
+VH2513,CAR,Uber,Electric!
+VH2514,C@r,Uber#,PETROL
+VH2515,BIKE,Uber!,Petrol!
+VH2516,BIKE,UBER,Electric
+VH2517,Bike@,UBER,Electric
+VH2518,BIKE,OLA,Diesel  
+VH2519,Car#,rapido,petrol
+VH2520,Car#,Uber,Diesel  
+VH2521,BIKE,Rapido@,Petrol
+VH2522,Bike  ,Rapido!,Diesel
+VH2523,auto,uber,Electric
+VH2524,Bike#,Rapido#,Diesel  
+VH2525,car,Uber@,Petrol
+VH2526,Car@,Uber!,Diesel
+VH2527,Car#,ola,Petrol  
+VH2528,bike,Uber@,Electric#
+VH2529,Auto,Uber#,Diesel!
+VH2530,car,Uber  ,Petrol  
+VH2531,Car!,Rapido,Electric
+VH2532,BIKE,Ol@,diesel
+VH2533,Car!,Rapido#,Electric
+VH2534,Car!,ola,Diesel@
+VH2535,Car!,Uber!,Petrol@
+VH2536,Bike  ,Ola#,DIESEL
+VH2537,Auto,Rapido  ,Diesel  
+VH2538,Auto@,Ola!,Electric
+VH2539,bike,Ola,Electric
+VH2540,Bike,Rapido  ,PETROL
+VH2541,Bike!,Uber!,Electric
+VH2542,auto,Rapido  ,Electric#
+VH2543,Auto@,Uber@,ELECTRIC
+VH2544,C@r,Rapido@,PETROL
+VH2545,Auto  ,Ola@,Diesel#
+VH2546,Auto  ,Rapido  ,ELECTRIC
+VH2547,BIKE,Uber#,petrol
+VH2548,Auto,RAPIDO,Electric#
+VH2549,Auto,Rapido@,Petrol@
+VH2550,Car  ,Uber#,Petrol
+VH2551,Car!,rapido,Diesel@
+VH2552,CAR,Uber!,Electric  
+VH2553,Auto  ,Ola  ,electric
+VH2554,Auto#,Ola#,Petrol
+VH2555,Car!,Ola  ,Diesel!
+VH2556,BIKE,Rapido!,petrol
+VH2557,Bike,Ol@,DIESEL
+VH2558,Auto,Ola@,Electric
+VH2559,C@r,Uber,Electric
+VH2560,Bike,Rapido#,petrol
+VH2561,Car@,Rapido@,Diesel  
+VH2562,Auto@,Ola  ,DIESEL
+VH2563,Auto!,Ol@,Diesel@
+VH2564,Bike,ola,electric
+VH2565,CAR,OLA,Electric@
+VH2566,Car  ,Rapido!,Electric!
+VH2567,Car  ,UBER,Electric@
+VH2568,C@r,Rapido@,Electric
+VH2569,C@r,Uber,diesel
+VH2570,Bike,Rapido!,Diesel
+VH2571,Auto#,uber,DIESEL
+VH2572,Car  ,Ola  ,Diesel  
+VH2573,C@r,Uber,Electric!
+VH2574,Car!,Ola!,Diesel#
+VH2575,Bike,Ola  ,Diesel
+VH2576,C@r,OLA,Diesel
+VH2577,BIKE,Uber@,Electric
+VH2578,bike,OLA,Petrol!
+VH2579,Auto!,Ol@,Electric
+VH2580,car,Uber!,electric
+VH2581,Auto!,UBER,electric
+VH2582,Auto,Ola  ,petrol
+VH2583,Bike,Ol@,Diesel#
+VH2584,BIKE,Rapido  ,Electric  
+VH2585,auto,Ola,ELECTRIC
+VH2586,Bike  ,Ola,ELECTRIC
+VH2587,Car!,Uber,Diesel
+VH2588,auto,uber,diesel
+VH2589,Car@,Rapido#,Petrol@
+VH2590,Bike,R@pido,Electric@
+VH2591,Car!,Rapido#,Diesel  
+VH2592,Bike,Rapido#,Petrol#
+VH2593,car,Rapido@,PETROL
+VH2594,BIKE,Ol@,ELECTRIC
+VH2595,Auto@,Ola!,electric
+VH2596,AUTO,Ola,Diesel@
+VH2597,Bike  ,Uber@,DIESEL
+VH2598,CAR,OLA,Petrol#
+VH2599,Auto@,Rapido  ,Electric
+VH2600,Auto  ,rapido,Electric!
+VH2601,bike,Uber,Electric@
+VH2602,CAR,Rapido@,Diesel@
+VH2603,BIKE,RAPIDO,diesel
+VH2604,Bike,Ola!,ELECTRIC
+VH2605,Auto,Uber,Diesel#
+VH2606,CAR,R@pido,Petrol#
+VH2607,auto,Ola@,Electric#
+VH2608,Car@,Rapido#,Electric!
+VH2609,Bike,Rapido!,Electric!
+VH2610,Auto@,Ola!,Diesel!
+VH2611,Car!,Ola  ,diesel
+VH2612,Bike!,rapido,Diesel!
+VH2613,Bike,Rapido!,Petrol
+VH2614,CAR,Uber#,Electric  
+VH2615,CAR,Uber#,Diesel
+VH2616,Bike@,Uber#,Diesel
+VH2617,auto,Ola  ,Diesel
+VH2618,Bike@,uber,Electric#
+VH2619,CAR,Ola,Diesel#
+VH2620,AUTO,uber,Petrol#
+VH2621,Bike#,Ola,Electric
+VH2622,car,Rapido  ,Petrol!
+VH2623,Bike,Ola#,Diesel
+VH2624,bike,Uber!,Diesel#
+VH2625,Bike,Rapido#,Petrol#
+VH2626,Auto@,ola,Petrol#
+VH2627,Bike!,Ola!,Electric
+VH2628,C@r,Rapido!,diesel
+VH2629,Car#,Ola  ,Electric!
+VH2630,Bike,uber,Petrol
+VH2631,Auto  ,Uber#,Electric
+VH2632,Car,Ola,Diesel!
+VH2633,Auto#,Uber@,Electric
+VH2634,Bike!,Rapido,Diesel#
+VH2635,Auto,UBER,ELECTRIC
+VH2636,Car!,OLA,Petrol#
+VH2637,Bike@,uber,Electric
+VH2638,Auto#,UBER,Petrol
+VH2639,BIKE,Uber,Petrol
+VH2640,Car!,Rapido,Diesel!
+VH2641,car,Rapido  ,Electric
+VH2642,Bike,Ola#,Diesel#
+VH2643,Auto,Rapido#,Petrol  
+VH2644,AUTO,Rapido  ,Petrol  
+VH2645,Car  ,Rapido,Diesel
+VH2646,car,Rapido@,Electric@
+VH2647,Auto!,uber,Petrol@
+VH2648,Auto,ola,Diesel
+VH2649,BIKE,Ola@,Petrol
+VH2650,Bike#,Ola!,Electric@
+VH2651,Auto#,OLA,Petrol  
+VH2652,AUTO,Ola#,Electric!
+VH2653,Auto  ,Rapido  ,petrol
+VH2654,Auto,Uber,petrol
+VH2655,Bike#,Uber,Petrol@
+VH2656,BIKE,Uber!,ELECTRIC
+VH2657,Car,OLA,PETROL
+VH2658,C@r,Uber,DIESEL
+VH2659,BIKE,uber,Petrol@
+VH2660,Auto,Rapido  ,Diesel#
+VH2661,BIKE,Uber!,Electric
+VH2662,Car#,Uber  ,Petrol
+VH2663,Auto#,Uber!,Electric
+VH2664,Bike!,R@pido,Diesel
+VH2665,Bike@,ola,Petrol
+VH2666,auto,uber,Diesel
+VH2667,Bike#,Ola!,petrol
+VH2668,Auto!,Uber!,Electric
+VH2669,Auto,Uber,ELECTRIC
+VH2670,auto,Rapido,Petrol#
+VH2671,Bike@,rapido,Petrol
+VH2672,CAR,Uber@,electric
+VH2673,AUTO,Ola,Petrol  
+VH2674,Auto@,Uber,Diesel  
+VH2675,Auto  ,Rapido#,Petrol
+VH2676,car,Ola#,Diesel
+VH2677,C@r,Rapido@,petrol
+VH2678,Car#,R@pido,Electric#
+VH2679,Auto,Uber,Diesel  
+VH2680,Car#,Uber,Petrol@
+VH2681,Auto,uber,Diesel  
+VH2682,Car,Rapido@,Electric!
+VH2683,Auto,Ola,Diesel@
+VH2684,Auto  ,Ola  ,Electric!
+VH2685,CAR,OLA,Electric#
+VH2686,auto,Rapido#,Petrol
+VH2687,Car#,Ola@,electric
+VH2688,Auto,Uber  ,Petrol#
+VH2689,Auto  ,Uber#,Diesel
+VH2690,Bike,Rapido!,Petrol@
+VH2691,Auto,ola,Electric
+VH2692,Auto#,Rapido#,Diesel#
+VH2693,Car#,ola,Diesel
+VH2694,Car  ,Rapido  ,Diesel!
+VH2695,AUTO,ola,electric
+VH2696,Auto@,ola,Electric
+VH2697,Car#,OLA,Diesel!
+VH2698,Bike!,UBER,petrol
+VH2699,Auto,Rapido@,Petrol@
+VH2700,Car  ,UBER,Diesel  
+VH2701,auto,rapido,petrol
+VH2702,Car@,uber,ELECTRIC
+VH2703,Auto,Ola,Electric#
+VH2704,Car  ,Rapido!,Diesel
+VH2705,Auto,Rapido!,Petrol
+VH2706,AUTO,Rapido,DIESEL
+VH2707,C@r,Rapido@,electric
+VH2708,bike,Uber@,Electric  
+VH2709,Auto#,R@pido,Electric#
+VH2710,Car@,R@pido,diesel
+VH2711,AUTO,Uber@,Diesel  
+VH2712,Bike  ,rapido,ELECTRIC
+VH2713,Car  ,Rapido@,DIESEL
+VH2714,Car,Ola#,Electric
+VH2715,bike,Rapido#,Petrol
+VH2716,Bike,Ola  ,Electric@
+VH2717,Auto!,uber,Electric@
+VH2718,Bike,Uber  ,Diesel  
+VH2719,Car@,Ol@,Electric!
+VH2720,bike,Rapido!,Electric@
+VH2721,AUTO,R@pido,Petrol@
+VH2722,Bike@,UBER,Diesel  
+VH2723,Bike#,OLA,Electric#
+VH2724,Car#,Uber  ,Electric#
+VH2725,Auto!,Uber#,electric
+VH2726,bike,Uber,Petrol!
+VH2727,BIKE,Uber,Electric
+VH2728,bike,Uber  ,DIESEL
+VH2729,C@r,rapido,Petrol#
+VH2730,Auto  ,Rapido#,diesel
+VH2731,Car,Uber!,Diesel#
+VH2732,C@r,Uber  ,Electric  
+VH2733,Car,Ola@,Electric
+VH2734,Car@,ola,DIESEL
+VH2735,Bike,Rapido  ,Petrol  
+VH2736,Bike,OLA,Electric
+VH2737,Car!,Ola@,Petrol#
+VH2738,Auto,Ola#,Petrol#
+VH2739,CAR,Rapido#,diesel
+VH2740,C@r,RAPIDO,Diesel  
+VH2741,Bike,Ol@,Diesel@
+VH2742,CAR,Uber,Diesel@
+VH2743,Bike  ,Ola!,Electric@
+VH2744,Bike,Uber!,DIESEL
+VH2745,AUTO,Ola!,Petrol!
+VH2746,Car#,ola,Electric@
+VH2747,Auto,Uber,Petrol@
+VH2748,Auto,Rapido,diesel
+VH2749,Car@,Uber  ,Petrol
+VH2750,Bike,Ola#,Petrol
+VH2751,Auto,Uber#,PETROL
+VH2752,Car  ,Rapido!,Diesel@
+VH2753,BIKE,Uber  ,diesel
+VH2754,Bike@,Ola  ,Petrol  
+VH2755,Car!,Ol@,Electric
+VH2756,Car#,Ola#,Electric@
+VH2757,Auto,Rapido  ,ELECTRIC
+VH2758,BIKE,ola,Petrol  
+VH2759,CAR,Ola!,Electric  
+VH2760,Car!,ola,electric
+VH2761,car,ola,Diesel
+VH2762,Auto#,rapido,Electric#
+VH2763,Car@,ola,Petrol#
+VH2764,Auto@,Rapido  ,electric
+VH2765,bike,Rapido  ,PETROL
+VH2766,BIKE,Uber,Petrol#
+VH2767,Car@,Rapido  ,Petrol!
+VH2768,Auto,Rapido#,Petrol
+VH2769,bike,Ola  ,Electric#
+VH2770,Car@,ola,Diesel@
+VH2771,BIKE,Uber#,Petrol
+VH2772,Auto,Ola@,Petrol!
+VH2773,Auto!,Uber!,Electric  
+VH2774,Car#,Uber@,DIESEL
+VH2775,C@r,uber,petrol
+VH2776,bike,RAPIDO,petrol
+VH2777,Bike!,rapido,Petrol  
+VH2778,CAR,Rapido#,Diesel#
+VH2779,Car#,RAPIDO,Petrol  
+VH2780,Car@,R@pido,DIESEL
+VH2781,bike,RAPIDO,Petrol#
+VH2782,C@r,Uber,DIESEL
+VH2783,car,uber,petrol
+VH2784,Bike@,Ola#,Diesel
+VH2785,Auto!,Uber@,Electric!
+VH2786,Car@,Ola  ,Petrol  
+VH2787,Bike  ,Uber  ,Diesel@
+VH2788,bike,Ola@,Electric#
+VH2789,Auto,Ola#,DIESEL
+VH2790,auto,Ola  ,Diesel
+VH2791,auto,Ola,PETROL
+VH2792,Bike,Uber,Electric@
+VH2793,Bike!,Uber#,DIESEL
+VH2794,CAR,Uber  ,Electric#
+VH2795,Auto  ,OLA,Diesel
+VH2796,Car,Uber  ,Electric  
+VH2797,BIKE,Rapido!,Diesel
+VH2798,Auto,Ola#,DIESEL
+VH2799,Auto,Uber  ,Petrol@
+VH2800,Bike  ,Uber,Diesel  
+VH2801,Car!,OLA,DIESEL
+VH2802,Bike,Rapido  ,Electric@
+VH2803,Car,Rapido  ,DIESEL
+VH2804,BIKE,Ola@,Diesel
+VH2805,BIKE,Rapido  ,Petrol#
+VH2806,Car,Ola!,Electric#
+VH2807,Bike@,ola,Electric!
+VH2808,Auto  ,Ol@,Petrol#
+VH2809,car,Uber,Electric  
+VH2810,AUTO,Uber#,Electric!
+VH2811,car,Uber!,Electric  
+VH2812,Bike  ,Uber@,Petrol  
+VH2813,AUTO,RAPIDO,Diesel  
+VH2814,Auto!,Ola!,PETROL
+VH2815,Auto,Ola!,Diesel
+VH2816,car,ola,Diesel
+VH2817,Car@,Rapido!,Petrol
+VH2818,auto,Ola@,DIESEL
+VH2819,Bike#,UBER,DIESEL
+VH2820,Auto,Ol@,Petrol
+VH2821,Auto#,OLA,Petrol  
+VH2822,bike,rapido,Electric
+VH2823,bike,Rapido@,ELECTRIC
+VH2824,bike,Rapido@,Diesel
+VH2825,Bike,Ola  ,Diesel
+VH2826,Car!,Ola!,electric
+VH2827,car,Uber@,petrol
+VH2828,AUTO,Ola!,Electric
+VH2829,BIKE,Uber@,Electric
+VH2830,Bike  ,Ola  ,Petrol
+VH2831,Auto,Ola@,Diesel@
+VH2832,C@r,RAPIDO,Electric  
+VH2833,BIKE,R@pido,Petrol
+VH2834,Car,Ola  ,electric
+VH2835,BIKE,Rapido,diesel
+VH2836,Bike,Rapido  ,ELECTRIC
+VH2837,BIKE,Ola!,PETROL
+VH2838,Car  ,Ola!,Electric
+VH2839,Bike,rapido,Electric@
+VH2840,C@r,Ol@,Diesel#
+VH2841,car,Uber,Petrol
+VH2842,Bike,OLA,Petrol  
+VH2843,Car#,Rapido  ,PETROL
+VH2844,C@r,Rapido!,Electric
+VH2845,Car!,Uber,Electric@
+VH2846,CAR,Uber,Petrol
+VH2847,car,Rapido,Electric
+VH2848,Bike!,Uber,Petrol  
+VH2849,Bike  ,Uber@,Electric#
+VH2850,Auto#,Ola!,Electric#
+VH2851,Bike,UBER,Electric#
+VH2852,bike,Uber!,PETROL
+VH2853,Car@,Ola  ,petrol
+VH2854,Bike@,Ola@,Petrol#
+VH2855,Car@,OLA,diesel
+VH2856,Bike@,Rapido@,petrol
+VH2857,Bike,ola,Petrol!
+VH2858,BIKE,Uber@,Petrol  
+VH2859,Car  ,Uber#,electric
+VH2860,Auto#,Uber#,Diesel
+VH2861,car,UBER,Diesel@
+VH2862,car,Ol@,Electric@
+VH2863,Auto@,ola,Electric  
+VH2864,C@r,uber,Petrol!
+VH2865,Bike  ,Rapido@,Diesel  
+VH2866,Auto,UBER,Petrol
+VH2867,Bike!,Ol@,Electric#
+VH2868,Auto  ,Uber  ,Petrol#
+VH2869,CAR,OLA,Petrol#
+VH2870,Auto#,Ola!,Diesel@
+VH2871,Auto,Uber,Petrol!
+VH2872,Bike@,Uber!,electric
+VH2873,Bike,Ola!,Electric@
+VH2874,C@r,OLA,Electric#
+VH2875,CAR,Ol@,Electric@
+VH2876,bike,Rapido@,Electric
+VH2877,Auto,Rapido,Diesel  
+VH2878,car,uber,Diesel
+VH2879,Car,Rapido,DIESEL
+VH2880,Auto@,UBER,Electric
+VH2881,Auto!,RAPIDO,Petrol  
+VH2882,Bike!,rapido,Petrol!
+VH2883,auto,Rapido#,diesel
+VH2884,Auto!,rapido,Electric!
+VH2885,AUTO,Uber!,diesel
+VH2886,CAR,Rapido@,Petrol!
+VH2887,auto,R@pido,Diesel!
+VH2888,Car#,RAPIDO,Electric#
+VH2889,Bike#,Ola#,Petrol
+VH2890,C@r,ola,PETROL
+VH2891,C@r,Ola@,Diesel  
+VH2892,Bike  ,Rapido@,ELECTRIC
+VH2893,Bike,ola,Petrol  
+VH2894,Car#,RAPIDO,DIESEL
+VH2895,Bike@,Ola!,diesel
+VH2896,Bike@,Ola!,PETROL
+VH2897,AUTO,Uber@,Diesel@
+VH2898,bike,Uber,Diesel#
+VH2899,Bike,UBER,Petrol@
+VH2900,Car@,uber,Diesel
+VH2901,Auto@,Uber  ,PETROL
+VH2902,Car,Rapido  ,Petrol
+VH2903,Bike#,Ola#,Diesel@
+VH2904,C@r,Uber@,Diesel
+VH2905,Car  ,OLA,Petrol
+VH2906,Auto#,Uber,Diesel  
+VH2907,AUTO,Uber  ,electric
+VH2908,Auto,Ola  ,Electric  
+VH2909,Auto,Uber,Diesel
+VH2910,Car,OLA,Electric@
+VH2911,bike,Uber,Electric!
+VH2912,Auto#,OLA,Petrol  
+VH2913,Bike@,OLA,ELECTRIC
+VH2914,car,Uber,DIESEL
+VH2915,Car#,Ola@,petrol
+VH2916,Auto#,R@pido,Electric@
+VH2917,Bike#,Rapido  ,Electric!
+VH2918,AUTO,rapido,Electric  
+VH2919,CAR,Uber  ,Diesel  
+VH2920,Auto#,uber,ELECTRIC
+VH2921,car,OLA,Diesel@
+VH2922,Bike  ,Rapido!,Diesel#
+VH2923,auto,Uber@,Electric@
+VH2924,Car  ,Rapido@,ELECTRIC
+VH2925,CAR,UBER,Electric#
+VH2926,Auto,rapido,DIESEL
+VH2927,C@r,Uber  ,Petrol!
+VH2928,Bike,Uber#,Electric!
+VH2929,Bike#,Uber,Electric
+VH2930,Car@,UBER,Petrol  
+VH2931,Bike!,ola,Petrol@
+VH2932,Car  ,uber,Petrol
+VH2933,Auto#,ola,Electric@
+VH2934,Auto  ,Uber#,Electric#
+VH2935,Car!,Rapido@,Petrol
+VH2936,Car  ,Rapido#,PETROL
+VH2937,Car@,Uber,Diesel  
+VH2938,Bike,Ola,ELECTRIC
+VH2939,Car  ,rapido,Petrol#
+VH2940,Bike,rapido,Petrol  
+VH2941,CAR,uber,Electric
+VH2942,C@r,Ola,electric
+VH2943,Car  ,Uber@,Electric!
+VH2944,Car#,Uber!,Diesel#
+VH2945,C@r,Rapido@,Petrol
+VH2946,Bike  ,Rapido#,Diesel@
+VH2947,C@r,Ola  ,Electric@
+VH2948,Auto  ,Rapido#,DIESEL
+VH2949,Auto  ,UBER,Electric  
+VH2950,Car#,RAPIDO,petrol
+VH2951,auto,rapido,Diesel
+VH2952,Bike@,Ola,Electric  
+VH2953,BIKE,Ola@,Electric@
+VH2954,AUTO,UBER,Petrol  
+VH2955,Auto,Ola#,Electric!
+VH2956,C@r,uber,Diesel
+VH2957,BIKE,Rapido!,Petrol  
+VH2958,Bike#,Uber  ,Petrol!
+VH2959,Car@,Rapido,Petrol@
+VH2960,CAR,Rapido@,Petrol@
+VH2961,Auto!,RAPIDO,petrol
+VH2962,Auto,Rapido!,electric
+VH2963,bike,Uber#,Petrol#
+VH2964,Bike@,uber,Petrol@
+VH2965,Car@,Uber  ,diesel
+VH2966,Car@,Uber!,Electric!
+VH2967,Bike@,Rapido!,Petrol  
+VH2968,Car#,Rapido  ,Diesel!
+VH2969,BIKE,R@pido,Electric  
+VH2970,Bike,Ola,Petrol!
+VH2971,Auto!,R@pido,Diesel
+VH2972,Bike  ,Uber!,electric
+VH2973,Bike  ,uber,Electric@
+VH2974,Bike#,Ola!,DIESEL
+VH2975,Auto@,UBER,Petrol
+VH2976,Bike#,Ola#,Petrol@
+VH2977,AUTO,Ola!,Electric
+VH2978,Auto@,Uber,Electric
+VH2979,Bike,Ola  ,DIESEL
+VH2980,Car,Uber!,diesel
+VH2981,C@r,Uber,PETROL
+VH2982,C@r,UBER,Diesel#
+VH2983,auto,Uber,Diesel
+VH2984,Auto!,rapido,Diesel  
+VH2985,Car,ola,Petrol!
+VH2986,Auto#,Rapido,PETROL
+VH2987,Bike  ,rapido,Petrol
+VH2988,Bike@,R@pido,petrol
+VH2989,CAR,Uber  ,Petrol!
+VH2990,Bike  ,Ola!,Electric@
+VH2991,Bike#,rapido,DIESEL
+VH2992,Car@,Ola#,PETROL
+VH2993,BIKE,ola,ELECTRIC
+VH2994,C@r,uber,Petrol  
+VH2995,bike,Uber#,Diesel  
+VH2996,Car#,Uber!,Diesel#
+VH2997,Bike,Rapido  ,petrol
+VH2998,AUTO,OLA,Diesel@
+VH2999,C@r,Uber  ,Diesel
+VH3000,bike,Uber!,Petrol  
+VH3001,CAR,Ola!,electric
+VH3002,Car@,Uber,Diesel  
+VH3003,Auto@,Ola,electric
+VH3004,Car#,Ola@,Petrol@
+VH3005,Car,Uber@,Petrol
+VH3006,Bike!,uber,petrol
+VH3007,Auto  ,RAPIDO,Diesel!
+VH3008,Bike@,Uber#,Petrol  
+VH3009,BIKE,Ola!,Petrol#
+VH3010,Bike@,Ola!,Diesel#
+VH3011,Car!,Uber!,Diesel
+VH3012,car,UBER,Diesel
+VH3013,Bike!,Uber,diesel
+VH3014,BIKE,Rapido@,Petrol
+VH3015,bike,Rapido@,diesel
+VH3016,car,Uber#,Diesel
+VH3017,Auto!,UBER,Electric  
+VH3018,Car!,Uber@,Diesel
+VH3019,Car#,Uber@,diesel
+VH3020,Bike,Uber@,Electric@
+VH3021,Bike  ,Rapido  ,Petrol!
+VH3022,bike,Uber  ,Diesel!
+VH3023,Car#,Ola@,Diesel@
+VH3024,Auto@,Ola,Petrol@
+VH3025,Car,RAPIDO,diesel
+VH3026,Car#,Uber,diesel
+VH3027,Auto,Uber  ,diesel
+VH3028,C@r,OLA,Diesel  
+VH3029,Auto  ,Ol@,electric
+VH3030,Auto,UBER,ELECTRIC
+VH3031,Auto#,uber,Diesel!
+VH3032,AUTO,R@pido,petrol
+VH3033,Bike  ,Uber@,Electric#
+VH3034,Car#,Ola  ,Petrol
+VH3035,Bike@,Ol@,Diesel!
+VH3036,Bike,OLA,Petrol#
+VH3037,car,RAPIDO,Electric
+VH3038,Bike#,Ola#,Diesel@
+VH3039,C@r,UBER,Diesel@
+VH3040,Bike#,Rapido@,Petrol
+VH3041,Auto#,Rapido#,Petrol
+VH3042,BIKE,Uber@,Electric
+VH3043,AUTO,RAPIDO,Diesel#
+VH3044,Auto!,Ola,Petrol
+VH3045,CAR,Uber  ,Diesel#
+VH3046,Bike,Ola,Diesel#
+VH3047,Bike@,Ol@,Petrol@
+VH3048,Auto#,Uber  ,Petrol#
+VH3049,Auto!,Ola  ,diesel
+VH3050,Bike!,rapido,Diesel#
+VH3051,Car  ,Uber,Diesel  
+VH3052,Car#,Rapido  ,diesel
+VH3053,Auto@,rapido,Electric
+VH3054,Car!,Ola!,Petrol
+VH3055,car,Uber@,Petrol  
+VH3056,Auto,R@pido,Petrol@
+VH3057,Car!,Ola  ,Diesel!
+VH3058,Auto@,Ol@,PETROL
+VH3059,C@r,Uber  ,Electric!
+VH3060,Car#,Ola  ,Petrol#
+VH3061,Car@,rapido,Petrol!
+VH3062,Car#,Ol@,Petrol
+VH3063,Bike!,Rapido  ,Diesel!
+VH3064,Car,UBER,Electric
+VH3065,Bike,uber,Diesel#
+VH3066,Bike,Uber!,DIESEL
+VH3067,car,Uber,Petrol#
+VH3068,Auto,Ol@,Petrol  
+VH3069,Auto#,Rapido!,Electric
+VH3070,Auto,Rapido@,Petrol
+VH3071,Car  ,Rapido!,diesel
+VH3072,C@r,Ola@,Electric  
+VH3073,Auto!,Rapido,PETROL
+VH3074,Car#,Uber!,Diesel#
+VH3075,Bike  ,UBER,Diesel!
+VH3076,Auto,Ola  ,Electric#
+VH3077,Auto,Ola@,Petrol#
+VH3078,C@r,Ola,Diesel#
+VH3079,Auto,Uber,Diesel@
+VH3080,BIKE,Uber!,Petrol
+VH3081,Bike  ,Ola#,diesel
+VH3082,Car  ,Rapido#,Electric#
+VH3083,C@r,Rapido!,ELECTRIC
+VH3084,Car  ,Ola!,Petrol#
+VH3085,bike,Rapido,Electric#
+VH3086,BIKE,Ola!,Petrol
+VH3087,CAR,Uber,Diesel
+VH3088,Car@,Uber,Diesel  
+VH3089,car,UBER,Diesel
+VH3090,BIKE,Uber,PETROL
+VH3091,Auto!,Uber,Petrol
+VH3092,AUTO,Uber!,Petrol#
+VH3093,bike,Uber  ,Electric!
+VH3094,Bike,Ola@,Petrol!
+VH3095,BIKE,Rapido  ,Electric#
+VH3096,Car,Ola@,Diesel
+VH3097,Car#,RAPIDO,Petrol#
+VH3098,C@r,ola,Electric!
+VH3099,Bike!,Rapido#,diesel
+VH3100,Car  ,Ola  ,electric
+VH3101,Bike  ,UBER,Diesel  
+VH3102,Bike@,OLA,Petrol@
+VH3103,Bike,Rapido@,Petrol#
+VH3104,Car  ,Uber  ,Petrol  
+VH3105,Bike,Ola@,Electric  
+VH3106,C@r,Rapido,DIESEL
+VH3107,Auto!,Rapido@,Electric@
+VH3108,auto,Rapido,ELECTRIC
+VH3109,Bike@,UBER,Diesel!
+VH3110,AUTO,ola,Petrol#
+VH3111,auto,OLA,Petrol  
+VH3112,Bike#,Uber  ,Diesel@
+VH3113,Auto  ,Uber@,Electric@
+VH3114,Auto#,Uber,Diesel
+VH3115,Bike,Rapido,Electric
+VH3116,Car,uber,Diesel!
+VH3117,CAR,rapido,Electric
+VH3118,auto,Rapido  ,Electric
+VH3119,Auto@,Rapido#,Diesel!
+VH3120,Bike#,Rapido@,Petrol!
+VH3121,Auto,Uber@,Petrol!
+VH3122,Auto,uber,Petrol!
+VH3123,Bike  ,Ola#,Diesel  
+VH3124,bike,R@pido,Petrol  
+VH3125,Auto,Uber  ,ELECTRIC
+VH3126,bike,Rapido#,Petrol!
+VH3127,Bike,Ola,Electric!
+VH3128,Car  ,Rapido@,DIESEL
+VH3129,Car#,Uber,Petrol
+VH3130,Bike!,OLA,PETROL
+VH3131,Auto,ola,Electric!
+VH3132,C@r,Uber!,Petrol#
+VH3133,Auto,Ola!,Electric
+VH3134,Auto#,Rapido,electric
+VH3135,Bike#,Rapido#,Electric
+VH3136,Car#,OLA,Electric
+VH3137,Bike  ,Ola@,Diesel  
+VH3138,Auto,Uber@,Electric
+VH3139,Bike  ,Ol@,Petrol
+VH3140,auto,Rapido#,PETROL
+VH3141,AUTO,Rapido,electric
+VH3142,Car,Rapido#,Diesel!
+VH3143,Car@,R@pido,Petrol@
+VH3144,Bike@,Rapido,petrol
+VH3145,Car@,Uber,Petrol!
+VH3146,Car@,Uber,Petrol
+VH3147,Car@,Ola#,diesel
+VH3148,Bike  ,Uber,Diesel
+VH3149,Auto!,uber,Electric
+VH3150,AUTO,Ola#,Petrol@
+VH3151,Car!,uber,Diesel#
+VH3152,Bike!,Ola  ,DIESEL
+VH3153,Auto#,Uber!,diesel
+VH3154,Car#,Ola,Diesel@
+VH3155,Auto  ,Rapido#,Petrol  
+VH3156,Car!,Ola@,Electric!
+VH3157,Bike!,Uber,Petrol
+VH3158,Auto#,Uber,Electric
+VH3159,Auto  ,R@pido,Diesel#
+VH3160,Auto#,rapido,Petrol#
+VH3161,Car!,rapido,Electric@
+VH3162,Auto!,Rapido,Petrol!
+VH3163,Bike  ,R@pido,diesel
+VH3164,Bike!,Uber!,Diesel
+VH3165,Bike@,Uber!,Diesel
+VH3166,Car@,Rapido,electric
+VH3167,Car!,uber,Electric!
+VH3168,CAR,UBER,Petrol
+VH3169,C@r,Uber#,Electric!
+VH3170,C@r,Ola  ,ELECTRIC
+VH3171,Car@,ola,diesel
+VH3172,Bike,Ola#,Diesel  
+VH3173,Bike,ola,Diesel
+VH3174,Bike@,Uber!,Diesel!
+VH3175,CAR,R@pido,Petrol#
+VH3176,Auto  ,Ol@,PETROL
+VH3177,car,Rapido#,Electric#
+VH3178,bike,RAPIDO,Electric
+VH3179,auto,Rapido  ,Electric#
+VH3180,Bike  ,Ola!,Petrol  
+VH3181,Auto!,Ol@,PETROL
+VH3182,Bike,RAPIDO,Electric  
+VH3183,C@r,Ola@,Petrol  
+VH3184,Bike,Uber@,Electric  
+VH3185,BIKE,Uber!,Electric#
+VH3186,Car,RAPIDO,Electric!
+VH3187,Auto!,Ola@,diesel
+VH3188,AUTO,Uber,Electric
+VH3189,Bike!,ola,electric
+VH3190,Car#,Uber@,Diesel#
+VH3191,Car#,Ola  ,Petrol
+VH3192,auto,Ola@,Diesel!
+VH3193,Auto,UBER,DIESEL
+VH3194,Auto,Uber#,petrol
+VH3195,Bike,Rapido!,Diesel@
+VH3196,Bike!,Uber@,ELECTRIC
+VH3197,Bike,Ola@,Electric@
+VH3198,Car#,R@pido,Electric!
+VH3199,Car@,Ola  ,ELECTRIC
+VH3200,BIKE,Rapido  ,Diesel
+VH3201,Car@,Uber#,Diesel
+VH3202,Auto!,ola,Electric  
+VH3203,AUTO,RAPIDO,electric
+VH3204,Bike,Ola#,Electric!
+VH3205,Auto  ,Uber@,Electric
+VH3206,Bike  ,Uber#,Petrol!
+VH3207,Car@,Rapido  ,Diesel  
+VH3208,car,Uber,electric
+VH3209,CAR,R@pido,electric
+VH3210,BIKE,ola,electric
+VH3211,Car!,UBER,Petrol  
+VH3212,BIKE,Uber,Electric@
+VH3213,Auto!,Ol@,Diesel@
+VH3214,Car!,Rapido  ,diesel
+VH3215,auto,Ola!,Electric!
+VH3216,Auto  ,uber,PETROL
+VH3217,Car  ,Ola  ,Diesel!
+VH3218,C@r,Ola#,Electric#
+VH3219,Auto,Ola,diesel
+VH3220,Car!,rapido,Electric#
+VH3221,Auto  ,Uber#,diesel
+VH3222,BIKE,Rapido!,Petrol
+VH3223,auto,Ola,Diesel
+VH3224,Bike#,UBER,Electric#
+VH3225,Bike,Ola@,Petrol
+VH3226,Bike,Ola  ,Electric  
+VH3227,Bike!,Rapido  ,Diesel#
+VH3228,Auto#,Uber,ELECTRIC
+VH3229,bike,Rapido!,Diesel@
+VH3230,Car!,rapido,Petrol
+VH3231,Bike@,rapido,Electric  
+VH3232,AUTO,Rapido!,Diesel@
+VH3233,Car#,Uber  ,Electric!
+VH3234,Bike,ola,ELECTRIC
+VH3235,Bike!,rapido,Diesel!
+VH3236,car,Uber@,Electric!
+VH3237,Bike,Uber!,electric
+VH3238,Auto@,rapido,petrol
+VH3239,AUTO,uber,Electric!
+VH3240,Bike,Uber!,Diesel  
+VH3241,Auto#,Ola#,DIESEL
+VH3242,Auto@,Ol@,diesel
+VH3243,AUTO,Uber,Petrol
+VH3244,Auto,Ola!,Petrol@
+VH3245,Car!,Ola@,Electric@
+VH3246,Car!,OLA,Diesel#
+VH3247,Bike@,Rapido,Electric
+VH3248,Bike!,Rapido!,Petrol  
+VH3249,Bike  ,Rapido#,Electric@
+VH3250,Auto,Uber#,diesel
+VH3251,Car  ,Ola!,Electric  
+VH3252,AUTO,Rapido  ,Diesel!
+VH3253,C@r,Ola!,PETROL
+VH3254,bike,Ola,ELECTRIC
+VH3255,bike,R@pido,Diesel!
+VH3256,Car@,R@pido,Diesel@
+VH3257,Bike@,Ol@,Diesel@
+VH3258,Car  ,Ola!,DIESEL
+VH3259,C@r,RAPIDO,DIESEL
+VH3260,Bike!,Uber@,Electric@
+VH3261,Bike  ,rapido,Petrol
+VH3262,Car#,Uber!,petrol
+VH3263,auto,Uber#,Petrol
+VH3264,auto,Rapido,Petrol@
+VH3265,Car  ,RAPIDO,Electric@
+VH3266,Auto,Rapido#,Petrol@
+VH3267,Auto!,Rapido!,electric
+VH3268,Bike,Rapido  ,Diesel
+VH3269,bike,Ola!,electric
+VH3270,BIKE,Ola,Diesel  
+VH3271,Car,Uber@,Petrol
+VH3272,Bike,Rapido@,electric
+VH3273,Car#,Rapido#,Diesel@
+VH3274,auto,Uber#,Petrol  
+VH3275,Car!,Ol@,Petrol#
+VH3276,Car!,Ola#,petrol
+VH3277,Bike#,Rapido!,Petrol!
+VH3278,Bike  ,Rapido  ,Diesel  
+VH3279,Bike!,Uber,Diesel#
+VH3280,Car@,Rapido,Diesel
+VH3281,Bike@,Ola@,Petrol  
+VH3282,Auto#,Ola,Diesel
+VH3283,Bike,Ola!,Electric#
+VH3284,Car@,Uber  ,Electric
+VH3285,Bike,Uber!,Diesel#
+VH3286,AUTO,Uber  ,DIESEL
+VH3287,Car#,Rapido  ,Electric
+VH3288,Bike,Ola!,petrol
+VH3289,Bike!,Ola!,Petrol
+VH3290,AUTO,Ola@,Diesel
+VH3291,Car@,Ola#,Electric
+VH3292,CAR,Rapido@,Diesel@
+VH3293,car,rapido,Electric
+VH3294,Auto!,Uber!,Diesel  
+VH3295,Car@,R@pido,DIESEL
+VH3296,C@r,Uber@,Electric  
+VH3297,AUTO,UBER,Electric@
+VH3298,auto,OLA,Electric
+VH3299,Car,Rapido  ,Diesel
+VH3300,Car  ,Rapido,Diesel!
+VH3301,Car#,rapido,petrol
+VH3302,car,Rapido,electric
+VH3303,Bike,Rapido,DIESEL
+VH3304,Bike#,Uber#,Electric#
+VH3305,Auto,Ola#,Electric@
+VH3306,Bike!,Ola#,diesel
+VH3307,Bike,Ola!,Petrol@
+VH3308,Car!,Ola,Electric#
+VH3309,Auto!,Rapido!,Electric
+VH3310,Auto@,Uber  ,Petrol@
+VH3311,Bike!,Ola#,Petrol#
+VH3312,AUTO,uber,electric
+VH3313,C@r,Uber,DIESEL
+VH3314,BIKE,UBER,Diesel!
+VH3315,bike,Uber#,Diesel  
+VH3316,Auto#,RAPIDO,petrol
+VH3317,car,Ola@,Petrol  
+VH3318,Bike  ,Ola  ,diesel
+VH3319,car,Ola#,Electric
+VH3320,CAR,Ol@,Petrol  
+VH3321,Bike  ,Rapido,electric
+VH3322,car,Rapido,Petrol
+VH3323,auto,uber,Petrol
+VH3324,Auto,R@pido,DIESEL
+VH3325,Car,Uber  ,Petrol#
+VH3326,Car!,Rapido!,PETROL
+VH3327,C@r,Ola@,Diesel!
+VH3328,Bike  ,Ola@,Electric@
+VH3329,Car  ,UBER,Electric  
+VH3330,Car#,ola,Diesel#
+VH3331,Bike#,UBER,Electric@
+VH3332,Auto,OLA,Electric  
+VH3333,CAR,RAPIDO,Electric
+VH3334,CAR,UBER,Electric
+VH3335,Bike,Ol@,Petrol  
+VH3336,Auto  ,UBER,PETROL
+VH3337,Bike!,Ola#,Electric
+VH3338,CAR,RAPIDO,Electric  
+VH3339,Auto  ,R@pido,Electric
+VH3340,Auto,Uber  ,Petrol
+VH3341,Bike,UBER,Electric  
+VH3342,Auto,Ola  ,Electric
+VH3343,CAR,Rapido#,Diesel@
+VH3344,AUTO,Rapido  ,Diesel@
+VH3345,C@r,RAPIDO,DIESEL
+VH3346,bike,R@pido,ELECTRIC
+VH3347,Car@,Uber,Petrol#
+VH3348,bike,Rapido#,Diesel
+VH3349,car,R@pido,Petrol
+VH3350,Auto,Uber@,electric
+VH3351,Auto,Uber@,Electric
+VH3352,bike,Rapido  ,Electric!
+VH3353,Auto!,Ola,Diesel!
+VH3354,Auto!,Rapido@,Electric  
+VH3355,car,Ola#,diesel
+VH3356,Car!,Uber  ,Electric  
+VH3357,Auto@,Ola  ,diesel
+VH3358,Auto#,uber,Diesel!
+VH3359,Car  ,Rapido,Diesel
+VH3360,Auto,Rapido,Petrol  
+VH3361,Car@,Rapido#,electric
+VH3362,Bike  ,Ola,Diesel  
+VH3363,Auto#,Rapido@,Petrol@
+VH3364,Auto  ,Uber,electric
+VH3365,car,Ol@,Diesel
+VH3366,bike,Ola  ,Diesel!
+VH3367,BIKE,Rapido,petrol
+VH3368,CAR,Rapido,Petrol@
+VH3369,Bike  ,OLA,Diesel
+VH3370,Car,Ola,Petrol!
+VH3371,auto,OLA,Electric#
+VH3372,Auto,ola,Diesel  
+VH3373,Bike  ,Uber  ,Petrol!
+VH3374,bike,Rapido@,ELECTRIC
+VH3375,Bike,Uber  ,Petrol!
+VH3376,Auto,OLA,Petrol  
+VH3377,Car#,Ola  ,Diesel
+VH3378,AUTO,OLA,Electric
+VH3379,Car!,Rapido  ,electric
+VH3380,Car  ,Uber,Diesel
+VH3381,BIKE,rapido,Petrol!
+VH3382,Auto@,Uber!,Diesel!
+VH3383,bike,Rapido,ELECTRIC
+VH3384,Bike  ,Uber!,Diesel#
+VH3385,auto,Uber@,ELECTRIC
+VH3386,Auto  ,OLA,ELECTRIC
+VH3387,Bike,uber,Petrol
+VH3388,AUTO,Uber!,Electric
+VH3389,Car#,Ola  ,Petrol
+VH3390,Bike,Rapido#,Electric@
+VH3391,Auto  ,Ola@,PETROL
+VH3392,Auto  ,Uber!,Diesel
+VH3393,bike,Ol@,Petrol
+VH3394,Auto,Uber#,Electric
+VH3395,Bike@,Rapido!,Electric@
+VH3396,Auto@,Ola#,DIESEL
+VH3397,car,RAPIDO,Diesel
+VH3398,Car,Uber  ,Electric#
+VH3399,Car@,Ola,Diesel  
+VH3400,BIKE,Ola#,Petrol!
+VH3401,Bike!,ola,Diesel#
+VH3402,CAR,Rapido!,Petrol
+VH3403,C@r,UBER,electric
+VH3404,Auto@,ola,Petrol
+VH3405,Bike  ,Uber@,Diesel@
+VH3406,AUTO,Rapido  ,Petrol  
+VH3407,Bike  ,Uber  ,Diesel#
+VH3408,Bike!,Rapido!,Electric@
+VH3409,Bike!,Uber,PETROL
+VH3410,bike,Rapido!,Diesel
+VH3411,Car,Uber,Petrol
+VH3412,Car@,Ola@,Electric#
+VH3413,CAR,Uber@,electric
+VH3414,CAR,ola,DIESEL
+VH3415,Car#,UBER,Electric
+VH3416,auto,Rapido#,Diesel!
+VH3417,Bike#,Ola#,Diesel#
+VH3418,Car@,Ola!,Electric!
+VH3419,Car,Uber  ,Diesel
+VH3420,Car,Uber,Petrol  
+VH3421,Car!,RAPIDO,Diesel!
+VH3422,Car  ,R@pido,petrol
+VH3423,Bike,rapido,Diesel
+VH3424,Car#,Uber!,ELECTRIC
+VH3425,Bike@,Uber,Petrol@
+VH3426,CAR,ola,ELECTRIC
+VH3427,Car  ,Ola!,electric
+VH3428,Auto!,Uber!,Petrol  
+VH3429,auto,Uber  ,DIESEL
+VH3430,Auto#,Rapido,Petrol
+VH3431,Car  ,Uber,petrol
+VH3432,AUTO,Rapido#,Petrol!
+VH3433,Auto@,Uber#,Diesel@
+VH3434,AUTO,Ol@,ELECTRIC
+VH3435,Bike,Uber,Diesel
+VH3436,Auto!,OLA,Electric
+VH3437,Bike#,Uber,electric
+VH3438,Bike!,RAPIDO,ELECTRIC
+VH3439,Auto!,R@pido,Diesel
+VH3440,car,UBER,PETROL
+VH3441,Auto@,OLA,electric
+VH3442,Auto@,Ola  ,Electric
+VH3443,Auto!,Ola@,ELECTRIC
+VH3444,Bike#,Ola  ,Petrol  
+VH3445,Bike,Rapido,PETROL
+VH3446,Auto,Rapido#,diesel
+VH3447,Car,Ola!,Petrol!
+VH3448,Auto!,Ola@,Electric#
+VH3449,Bike!,Uber!,Petrol#
+VH3450,Auto@,Rapido@,Electric#
+VH3451,AUTO,Ola  ,Electric!
+VH3452,Auto  ,Ola@,PETROL
+VH3453,Auto@,uber,Electric!
+VH3454,Car,RAPIDO,petrol
+VH3455,Auto@,uber,Petrol
+VH3456,bike,Rapido  ,Electric
+VH3457,Car@,RAPIDO,Petrol  
+VH3458,Auto@,Uber!,Electric
+VH3459,Bike,Ol@,Petrol
+VH3460,Bike@,Uber#,Petrol  
+VH3461,CAR,Ola@,PETROL
+VH3462,Bike,Uber!,Diesel  
+VH3463,Auto#,Ol@,Diesel!
+VH3464,Bike  ,Rapido#,Electric
+VH3465,Bike!,Uber  ,Petrol!
+VH3466,BIKE,Rapido  ,Diesel#
+VH3467,Auto,Rapido!,Electric!
+VH3468,Car@,Rapido  ,Diesel  
+VH3469,Bike,Uber  ,Petrol!
+VH3470,Car  ,RAPIDO,Diesel  
+VH3471,BIKE,Uber,Electric
+VH3472,auto,Ola!,ELECTRIC
+VH3473,Auto#,rapido,Diesel
+VH3474,Bike#,Uber!,Petrol@
+VH3475,Auto,Ola  ,Petrol#
+VH3476,Car@,rapido,PETROL
+VH3477,Auto#,Uber@,PETROL
+VH3478,Bike@,Rapido  ,Diesel#
+VH3479,auto,R@pido,Diesel!
+VH3480,Bike  ,Uber  ,Electric
+VH3481,Auto@,rapido,Electric  
+VH3482,Auto  ,Uber  ,Diesel
+VH3483,Bike,Ol@,Diesel
+VH3484,CAR,uber,Electric@
+VH3485,Bike  ,Ola@,Petrol!
+VH3486,Car@,Rapido!,Electric
+VH3487,Car!,Uber@,petrol
+VH3488,Car#,Uber,Electric
+VH3489,AUTO,RAPIDO,PETROL
+VH3490,Bike#,Uber!,Petrol#
+VH3491,Car!,ola,Petrol@
+VH3492,Bike  ,Uber,PETROL
+VH3493,Auto,Uber!,Electric@
+VH3494,AUTO,Ola@,Electric#
+VH3495,Bike  ,Ola  ,petrol
+VH3496,Auto  ,Ol@,ELECTRIC
+VH3497,Bike  ,Ol@,Electric
+VH3498,Car@,Uber  ,Petrol!
+VH3499,Auto#,Uber!,Petrol
+VH3500,Auto@,ola,Diesel#
+VH3501,AUTO,Ola,PETROL
+VH3502,auto,rapido,Petrol#
+VH3503,Auto,Uber@,petrol
+VH3504,Auto,Ola,PETROL
+VH3505,Auto,Ola!,Diesel#
+VH3506,Bike  ,uber,Electric
+VH3507,bike,Rapido#,Electric
+VH3508,bike,Ola#,Petrol!
+VH3509,Car,R@pido,Diesel
+VH3510,Car  ,Uber,Electric@
+VH3511,Auto#,Uber,petrol
+VH3512,Car@,Ola@,Petrol@
+VH3513,Car@,Ola@,diesel
+VH3514,C@r,Rapido,Electric@
+VH3515,Auto@,Rapido  ,diesel
+VH3516,CAR,Rapido,Petrol  
+VH3517,Bike!,Uber  ,Petrol  
+VH3518,AUTO,Rapido#,Petrol#
+VH3519,Auto#,Uber,Petrol#
+VH3520,Bike,Ol@,Electric
+VH3521,Car@,OLA,Electric@
+VH3522,Bike  ,Ola@,Diesel#
+VH3523,CAR,Uber,Diesel  
+VH3524,Bike,Uber#,petrol
+VH3525,Bike#,Ola!,Diesel!
+VH3526,bike,Ola@,Electric
+VH3527,Auto,UBER,Diesel
+VH3528,Car!,RAPIDO,Electric  
+VH3529,CAR,Rapido,Petrol!
+VH3530,Auto,Rapido,Petrol
+VH3531,auto,Ola  ,Diesel#
+VH3532,Car#,Ola,Diesel  
+VH3533,Car#,Ol@,Electric#
+VH3534,auto,UBER,Electric#
+VH3535,auto,Rapido#,diesel
+VH3536,Car  ,Ol@,Electric#
+VH3537,Bike  ,Ola@,Petrol@
+VH3538,Auto  ,Rapido  ,Diesel#
+VH3539,Bike!,UBER,petrol
+VH3540,Bike#,Rapido  ,Electric#
+VH3541,Auto,Rapido  ,Petrol#
+VH3542,Bike,Rapido!,Diesel
+VH3543,Car  ,UBER,Diesel#
+VH3544,Car@,Rapido  ,ELECTRIC
+VH3545,Car  ,Uber  ,Diesel
+VH3546,Auto#,Ol@,Diesel!
+VH3547,Bike,ola,Diesel
+VH3548,C@r,Ola!,DIESEL
+VH3549,Bike@,uber,Diesel#
+VH3550,Bike#,Uber@,Electric  
+VH3551,bike,rapido,diesel
+VH3552,bike,Ola,Petrol
+VH3553,Auto#,ola,diesel
+VH3554,Auto,Rapido!,Petrol
+VH3555,Auto,Rapido#,Petrol@
+VH3556,Bike#,Ol@,Petrol#
+VH3557,AUTO,Ol@,Diesel
+VH3558,Auto,R@pido,Electric
+VH3559,BIKE,rapido,Diesel!
+VH3560,Car#,R@pido,Petrol  
+VH3561,Car,Ola,Petrol#
+VH3562,Auto!,Ola@,Diesel!
+VH3563,car,Uber  ,Electric
+VH3564,car,Uber!,petrol
+VH3565,Bike,rapido,Diesel!
+VH3566,bike,Uber#,Electric
+VH3567,Bike,rapido,Electric  
+VH3568,CAR,rapido,Petrol
+VH3569,Car@,Ol@,Electric@
+VH3570,Auto#,Uber  ,petrol
+VH3571,CAR,OLA,Electric!
+VH3572,Car#,ola,diesel
+VH3573,Bike,Ola@,Petrol  
+VH3574,Bike,Rapido#,DIESEL
+VH3575,car,Ola#,Electric#
+VH3576,CAR,Rapido!,Diesel!
+VH3577,Auto,Ola#,electric
+VH3578,bike,Ol@,Diesel@
+VH3579,bike,ola,diesel
+VH3580,Car@,Uber#,Diesel@
+VH3581,auto,Rapido@,Petrol@
+VH3582,auto,Ola#,Electric  
+VH3583,Bike,Rapido!,Petrol  
+VH3584,Bike@,RAPIDO,Diesel
+VH3585,bike,Ola  ,Diesel@
+VH3586,Car@,Ol@,Petrol
+VH3587,BIKE,Ola@,Diesel  
+VH3588,Bike,Uber@,Diesel!
+VH3589,Car#,UBER,Diesel
+VH3590,Auto@,Uber,Petrol!
+VH3591,Auto@,Uber!,Diesel#
+VH3592,Bike@,Rapido!,electric
+VH3593,Car@,ola,Diesel!
+VH3594,Bike,Uber#,Diesel!
+VH3595,AUTO,Ola#,Diesel
+VH3596,CAR,OLA,Diesel@
+VH3597,C@r,Rapido!,DIESEL
+VH3598,Bike#,Uber#,electric
+VH3599,Car@,Ol@,Diesel#
+VH3600,Car,Ola,Diesel
+VH3601,Car!,uber,Electric  
+VH3602,Auto,Uber#,petrol
+VH3603,Bike#,Rapido,Petrol
+VH3604,CAR,RAPIDO,Electric@
+VH3605,Bike@,Ola  ,Electric#
+VH3606,bike,Rapido  ,Petrol#
+VH3607,Bike@,Uber,PETROL
+VH3608,Bike#,OLA,electric
+VH3609,Auto,Uber  ,ELECTRIC
+VH3610,Auto  ,ola,Diesel
+VH3611,Car,Ola#,Electric
+VH3612,Car!,uber,Diesel
+VH3613,bike,Rapido  ,Petrol!
+VH3614,Auto  ,Ola  ,DIESEL
+VH3615,Bike@,Uber@,Electric@
+VH3616,Bike@,rapido,Petrol
+VH3617,AUTO,Rapido!,Electric@
+VH3618,Auto  ,Ol@,Petrol  
+VH3619,Bike  ,Uber!,Diesel  
+VH3620,Auto,RAPIDO,Petrol  
+VH3621,Auto@,Uber#,Petrol!
+VH3622,auto,Uber  ,Diesel!
+VH3623,AUTO,Uber@,electric
+VH3624,car,R@pido,Electric
+VH3625,C@r,UBER,Electric!
+VH3626,Car  ,rapido,Electric!
+VH3627,Car#,Ola!,Electric!
+VH3628,Bike@,R@pido,Diesel@
+VH3629,Car  ,Ola!,Electric
+VH3630,Car,Ola,DIESEL
+VH3631,BIKE,Ola!,Diesel!
+VH3632,Bike@,Ola#,diesel
+VH3633,Bike,Uber!,Petrol
+VH3634,Car#,ola,Diesel
+VH3635,Bike#,Uber  ,Petrol@
+VH3636,Auto,Rapido!,PETROL
+VH3637,Auto,R@pido,Electric!
+VH3638,car,Ola@,Petrol
+VH3639,Auto,Uber#,Diesel  
+VH3640,Auto#,Ola,Petrol
+VH3641,Car@,Ola,PETROL
+VH3642,auto,Uber  ,Electric  
+VH3643,Auto#,Ola#,Electric
+VH3644,Bike@,Ola  ,petrol
+VH3645,Bike#,Rapido!,Diesel!
+VH3646,auto,uber,Petrol@
+VH3647,Auto,UBER,Electric  
+VH3648,Bike,Uber#,Diesel
+VH3649,Auto@,R@pido,Diesel
+VH3650,Auto!,UBER,Petrol!
+VH3651,auto,Uber#,Petrol
+VH3652,CAR,UBER,ELECTRIC
+VH3653,Auto@,Uber@,Electric
+VH3654,Auto  ,Ola  ,Electric#
+VH3655,Car@,Uber#,diesel
+VH3656,Bike,OLA,diesel
+VH3657,Bike,Uber,electric
+VH3658,Bike@,Rapido,Diesel!
+VH3659,Bike,Uber,Diesel#
+VH3660,C@r,Uber  ,electric
+VH3661,Auto!,Rapido  ,Petrol@
+VH3662,Car@,Ola,Petrol
+VH3663,Car  ,Ola,Electric
+VH3664,Car#,Rapido  ,Petrol!
+VH3665,Bike,RAPIDO,diesel
+VH3666,Bike,Rapido#,Electric
+VH3667,Bike!,Ola,Electric@
+VH3668,C@r,Ola#,Diesel!
+VH3669,BIKE,Uber!,Diesel  
+VH3670,CAR,OLA,Electric
+VH3671,Car  ,Uber@,Electric
+VH3672,Bike  ,Ola!,Petrol
+VH3673,Auto@,ola,Diesel#
+VH3674,Car#,Uber#,Diesel
+VH3675,Auto,Ola!,Electric!
+VH3676,Car@,Rapido,DIESEL
+VH3677,Bike,UBER,Electric#
+VH3678,AUTO,Ola@,Petrol
+VH3679,Car!,Ol@,Electric
+VH3680,Car  ,Rapido#,Petrol#
+VH3681,auto,Uber!,Electric@
+VH3682,Bike  ,Ola#,Diesel@
+VH3683,Car@,UBER,Petrol@
+VH3684,Car  ,Rapido!,Electric
+VH3685,Auto!,Rapido  ,Diesel@
+VH3686,Auto@,Ola  ,Electric#
+VH3687,C@r,Uber#,Diesel  
+VH3688,Bike@,Rapido@,Diesel!
+VH3689,AUTO,Rapido!,petrol
+VH3690,AUTO,Rapido#,Petrol
+VH3691,Auto  ,Uber,DIESEL
+VH3692,Car#,Rapido,diesel
+VH3693,bike,Rapido  ,Diesel
+VH3694,C@r,Rapido@,Petrol@
+VH3695,Car@,UBER,Petrol  
+VH3696,Car@,OLA,Petrol!
+VH3697,Auto#,rapido,Diesel!
+VH3698,Auto!,Ola#,electric
+VH3699,C@r,Uber!,Electric@
+VH3700,Auto,Rapido,Diesel#
+VH3701,Auto,Uber#,Petrol#
+VH3702,Auto,Ola,ELECTRIC
+VH3703,CAR,Ola!,Diesel!
+VH3704,Bike,OLA,DIESEL
+VH3705,Car@,RAPIDO,DIESEL
+VH3706,Bike@,OLA,Electric#
+VH3707,Car,Rapido#,PETROL
+VH3708,car,Ola@,ELECTRIC
+VH3709,Car  ,Ol@,Electric
+VH3710,Auto  ,Uber#,Diesel@
+VH3711,Car,Rapido#,DIESEL
+VH3712,Auto!,Ola!,Petrol!
+VH3713,Bike#,Uber,Petrol#
+VH3714,car,Uber,Petrol
+VH3715,Auto!,Uber#,Petrol  
+VH3716,Car,Rapido!,Diesel!
+VH3717,Auto  ,Rapido  ,DIESEL
+VH3718,Car#,Uber#,Diesel  
+VH3719,Car@,Uber!,DIESEL
+VH3720,Bike@,R@pido,ELECTRIC
+VH3721,Bike,rapido,Petrol
+VH3722,C@r,Uber!,Electric@
+VH3723,Auto@,Rapido,Petrol  
+VH3724,bike,Uber  ,Electric@
+VH3725,Auto@,Uber  ,Diesel
+VH3726,auto,Rapido,PETROL
+VH3727,Bike  ,OLA,ELECTRIC
+VH3728,CAR,Rapido  ,DIESEL
+VH3729,AUTO,Ola#,Electric
+VH3730,Bike@,Rapido@,Electric
+VH3731,Car#,Rapido@,DIESEL
+VH3732,BIKE,Rapido  ,Diesel  
+VH3733,CAR,R@pido,Electric@
+VH3734,bike,UBER,Petrol@
+VH3735,Auto,Ola  ,Diesel!
+VH3736,C@r,Ola!,electric
+VH3737,Bike,Uber,Electric
+VH3738,CAR,ola,Electric#
+VH3739,Auto  ,OLA,Diesel
+VH3740,Auto,Uber#,Petrol
+VH3741,Car@,rapido,PETROL
+VH3742,Bike!,Rapido  ,Diesel
+VH3743,Auto#,Ola#,Petrol
+VH3744,Bike#,Rapido  ,Diesel  
+VH3745,Auto#,Rapido,Petrol!
+VH3746,Bike@,UBER,petrol
+VH3747,Car!,Uber!,Petrol
+VH3748,auto,uber,Petrol@
+VH3749,auto,RAPIDO,Diesel!
+VH3750,Bike#,Ola#,Petrol
+VH3751,Auto,Uber#,Electric
+VH3752,Auto,Uber@,Electric@
+VH3753,Car@,Ola@,Electric!
+VH3754,CAR,Uber@,Electric  
+VH3755,CAR,Uber,DIESEL
+VH3756,Auto,Ola  ,Petrol
+VH3757,Auto  ,Rapido#,ELECTRIC
+VH3758,Auto,Rapido#,Petrol
+VH3759,Bike!,Rapido  ,Electric
+VH3760,C@r,UBER,Petrol#
+VH3761,Bike#,Rapido#,Electric@
+VH3762,Bike,Rapido,Diesel@
+VH3763,BIKE,Ola,Electric@
+VH3764,auto,Uber,Electric
+VH3765,Car!,Uber@,Electric
+VH3766,CAR,rapido,petrol
+VH3767,C@r,Rapido,diesel
+VH3768,Bike#,Uber,Diesel@
+VH3769,bike,Rapido#,Petrol
+VH3770,Bike  ,Rapido  ,Electric
+VH3771,Car!,R@pido,electric
+VH3772,auto,Uber  ,Electric#
+VH3773,Bike,Uber!,Electric  
+VH3774,Auto,Uber#,Electric
+VH3775,AUTO,Uber#,Diesel
+VH3776,Bike@,Rapido,Petrol  
+VH3777,Car@,uber,Diesel!
+VH3778,auto,Rapido  ,Electric
+VH3779,Auto  ,Rapido@,PETROL
+VH3780,AUTO,Ola,Petrol#
+VH3781,Auto,Uber#,ELECTRIC
+VH3782,auto,Ola  ,petrol
+VH3783,Auto  ,Ola  ,Diesel!
+VH3784,Car  ,Uber#,Diesel
+VH3785,Car,Uber!,Petrol
+VH3786,Car,Uber!,Diesel!
+VH3787,Auto  ,ola,Petrol
+VH3788,car,RAPIDO,Petrol#
+VH3789,auto,Uber,Electric#
+VH3790,C@r,Uber  ,Diesel
+VH3791,Bike  ,uber,Diesel@
+VH3792,Car,Uber#,Diesel!
+VH3793,Car@,UBER,diesel
+VH3794,bike,Ola!,Diesel  
+VH3795,Bike,Ola!,Electric  
+VH3796,Bike,ola,Electric#
+VH3797,Car!,Ola,Petrol  
+VH3798,Car  ,Ola,Electric
+VH3799,Auto,Uber#,Diesel
+VH3800,Auto!,Rapido#,petrol
+VH3801,Bike  ,Rapido!,ELECTRIC
+VH3802,Bike@,Rapido@,electric
+VH3803,BIKE,Uber  ,Petrol!
+VH3804,car,OLA,Petrol
+VH3805,Bike,rapido,Petrol
+VH3806,Car@,Ola@,Petrol!
+VH3807,Bike  ,Rapido,Petrol#
+VH3808,Auto#,Ol@,Diesel
+VH3809,Car  ,Rapido@,Electric#
+VH3810,Bike@,Uber!,Electric@
+VH3811,auto,Uber,Petrol!
+VH3812,Bike,Rapido  ,ELECTRIC
+VH3813,CAR,Ola#,PETROL
+VH3814,bike,RAPIDO,Petrol
+VH3815,Car#,Uber@,Diesel  
+VH3816,auto,OLA,Electric
+VH3817,Car@,Rapido!,Diesel#
+VH3818,auto,Ol@,ELECTRIC
+VH3819,Car,Rapido@,diesel
+VH3820,Car@,Uber!,Electric
+VH3821,Bike  ,Uber@,Electric
+VH3822,C@r,Uber,Diesel  
+VH3823,Car@,Uber  ,Petrol
+VH3824,bike,R@pido,electric
+VH3825,Car@,Rapido!,Electric
+VH3826,Auto!,Uber#,Diesel  
+VH3827,Auto#,Rapido@,Electric!
+VH3828,Bike@,Uber!,ELECTRIC
+VH3829,Bike,Uber#,PETROL
+VH3830,Car,Uber  ,Electric
+VH3831,Auto@,Rapido@,Electric  
+VH3832,C@r,Rapido@,Electric!
+VH3833,Bike  ,Ola@,Diesel#
+VH3834,Auto,Uber!,Diesel#
+VH3835,Car!,Ola@,ELECTRIC
+VH3836,Auto,Uber,Electric!
+VH3837,Bike,UBER,Petrol
+VH3838,Auto,Ola  ,DIESEL
+VH3839,Car,Uber@,Electric#
+VH3840,Bike,Rapido,ELECTRIC
+VH3841,Auto!,Rapido,Diesel
+VH3842,Auto  ,Rapido#,Diesel!
+VH3843,car,Uber  ,Electric
+VH3844,C@r,ola,Diesel#
+VH3845,Bike@,Rapido,Petrol  
+VH3846,Car@,Rapido,Diesel#
+VH3847,Car,Ola#,Diesel!
+VH3848,Car!,Rapido,Electric@
+VH3849,Bike,Uber,Diesel
+VH3850,Bike,Rapido!,Electric#
+VH3851,car,Rapido@,Electric@
+VH3852,Car@,uber,Electric
+VH3853,Auto#,ola,Electric
+VH3854,bike,Uber!,Diesel#
+VH3855,CAR,uber,Electric@
+VH3856,Car,RAPIDO,Diesel#
+VH3857,C@r,UBER,Electric  
+VH3858,Auto!,Ola!,Electric@
+VH3859,Car,Ol@,Diesel  
+VH3860,Car!,RAPIDO,Electric!
+VH3861,Bike,rapido,Electric
+VH3862,Bike,Uber#,Electric
+VH3863,Bike!,Rapido  ,DIESEL
+VH3864,Car  ,Uber,Petrol#
+VH3865,Car@,UBER,PETROL
+VH3866,Auto,Uber#,Petrol#
+VH3867,Auto@,Rapido#,Diesel@
+VH3868,Car!,Uber#,ELECTRIC
+VH3869,Bike  ,Rapido  ,petrol
+VH3870,Auto!,Uber#,diesel
+VH3871,Auto,Uber  ,Diesel!
+VH3872,Auto!,R@pido,DIESEL
+VH3873,Bike#,Ola,Diesel#
+VH3874,Auto#,Rapido#,electric
+VH3875,Bike#,Rapido,diesel
+VH3876,Car  ,Uber,Diesel@
+VH3877,Auto!,Ola,petrol
+VH3878,Bike@,Ola,Electric!
+VH3879,Bike#,Uber,Diesel#
+VH3880,Bike  ,Ola!,Electric#
+VH3881,Bike  ,OLA,electric
+VH3882,Auto,rapido,Petrol@
+VH3883,Bike,Ola#,Electric!
+VH3884,Bike,Ola,Petrol
+VH3885,BIKE,Rapido!,petrol
+VH3886,Bike#,Uber#,Petrol#
+VH3887,Bike@,uber,PETROL
+VH3888,AUTO,Uber  ,petrol
+VH3889,AUTO,rapido,DIESEL
+VH3890,Auto  ,ola,Petrol!
+VH3891,C@r,OLA,Diesel!
+VH3892,Car,UBER,Electric!
+VH3893,Auto,R@pido,PETROL
+VH3894,Auto#,Rapido!,Electric
+VH3895,Auto#,RAPIDO,Petrol@
+VH3896,Car@,Ola,Petrol
+VH3897,AUTO,uber,petrol
+VH3898,Car#,Rapido#,Diesel!
+VH3899,auto,Ola  ,Diesel!
+VH3900,Bike!,Rapido,petrol
+VH3901,AUTO,Uber!,Petrol!
+VH3902,Auto@,Ola!,petrol
+VH3903,Auto,Uber@,Electric
+VH3904,Bike  ,Uber!,Petrol
+VH3905,Car!,OLA,ELECTRIC
+VH3906,CAR,rapido,Diesel
+VH3907,BIKE,Uber  ,Diesel!
+VH3908,auto,Ola,DIESEL
+VH3909,Car,Ola,Electric@
+VH3910,Bike@,Ola#,Electric  
+VH3911,Car@,RAPIDO,Electric  
+VH3912,Car!,Ola!,PETROL
+VH3913,Bike#,Uber@,Diesel  
+VH3914,Auto  ,ola,Petrol
+VH3915,Auto,Ola,Electric
+VH3916,Car#,R@pido,Diesel@
+VH3917,Bike@,Uber!,Diesel
+VH3918,Bike  ,Ola!,Electric
+VH3919,Car@,Ola  ,diesel
+VH3920,Car!,Ola@,Electric
+VH3921,Bike,Ola  ,diesel
+VH3922,CAR,Uber!,Electric  
+VH3923,Car,Rapido  ,PETROL
+VH3924,Auto,uber,DIESEL
+VH3925,auto,Rapido!,Petrol@
+VH3926,Bike!,Ola  ,Electric#
+VH3927,Bike#,Ola@,Petrol!
+VH3928,Car,UBER,Diesel  
+VH3929,AUTO,rapido,Petrol#
+VH3930,Car,Ola#,Diesel
+VH3931,C@r,Rapido#,Electric!
+VH3932,Car#,Ola  ,Electric!
+VH3933,Auto,RAPIDO,Diesel@
+VH3934,Auto,Ola#,Diesel#
+VH3935,Auto#,R@pido,DIESEL
+VH3936,Bike@,UBER,Electric@
+VH3937,Bike  ,Uber,Petrol@
+VH3938,Bike  ,Ola#,Petrol  
+VH3939,CAR,Uber,Petrol
+VH3940,BIKE,rapido,PETROL
+VH3941,Auto@,Rapido!,Petrol
+VH3942,car,Uber!,Electric
+VH3943,Bike,Rapido#,Diesel
+VH3944,AUTO,Uber,Electric  
+VH3945,AUTO,Ola,electric
+VH3946,Car!,Ola,DIESEL
+VH3947,Bike#,Rapido  ,electric
+VH3948,Bike,Rapido@,DIESEL
+VH3949,bike,Uber@,electric
+VH3950,C@r,Ola  ,DIESEL
+VH3951,BIKE,Rapido,Petrol  
+VH3952,Auto  ,Rapido#,Petrol
+VH3953,Bike@,Uber@,Petrol#
+VH3954,Bike#,Ola@,Diesel  
+VH3955,Bike@,Uber#,Diesel@
+VH3956,Bike#,OLA,Electric  
+VH3957,bike,rapido,ELECTRIC
+VH3958,Auto,R@pido,Petrol!
+VH3959,Car@,OLA,Diesel!
+VH3960,C@r,ola,ELECTRIC
+VH3961,Auto#,rapido,Electric#
+VH3962,Car!,Uber,Diesel
+VH3963,Bike,RAPIDO,Petrol
+VH3964,Bike#,Ola@,Petrol@
+VH3965,C@r,Uber#,Diesel  
+VH3966,Bike  ,Rapido,Diesel
+VH3967,Auto  ,OLA,DIESEL
+VH3968,AUTO,R@pido,DIESEL
+VH3969,Auto@,Uber  ,Electric
+VH3970,BIKE,OLA,Petrol
+VH3971,car,Ola,Diesel!
+VH3972,Car!,Uber@,Petrol@
+VH3973,AUTO,Uber,Petrol  
+VH3974,BIKE,Uber  ,Petrol
+VH3975,C@r,Ola  ,petrol
+VH3976,BIKE,Ola@,DIESEL
+VH3977,Auto,Ola,ELECTRIC
+VH3978,Car#,UBER,Diesel
+VH3979,Car!,RAPIDO,ELECTRIC
+VH3980,Car  ,Ola!,Petrol#
+VH3981,Bike  ,Uber  ,Petrol@
+VH3982,Car#,Rapido!,petrol
+VH3983,Auto,Rapido#,Diesel#
+VH3984,Bike!,Ola,Diesel@
+VH3985,C@r,Uber@,Electric#
+VH3986,Bike,Uber  ,Petrol  
+VH3987,bike,Rapido@,Electric
+VH3988,Car#,R@pido,electric
+VH3989,Auto@,Rapido,DIESEL
+VH3990,C@r,R@pido,Diesel
+VH3991,AUTO,R@pido,Electric#
+VH3992,Auto@,uber,Petrol  
+VH3993,CAR,Rapido  ,diesel
+VH3994,auto,Uber  ,Electric  
+VH3995,Auto,Rapido  ,Electric@
+VH3996,Bike#,OLA,Petrol  
+VH3997,Bike#,Uber,petrol
+VH3998,Car@,Ol@,Petrol#
+VH3999,CAR,OLA,Electric  
+VH4000,Bike!,Rapido,Diesel@
+VH4001,C@r,OLA,Electric@
+VH4002,Auto#,Rapido#,Electric#
+VH4003,Car@,Rapido!,Electric#
+VH4004,Auto  ,Rapido!,Diesel
+VH4005,Car#,Ola,Diesel
+VH4006,Bike  ,Rapido@,Electric
+VH4007,Car#,Ola@,Diesel
+VH4008,Bike,uber,Diesel
+VH4009,Auto  ,rapido,DIESEL
+VH4010,Car@,Rapido#,Electric!
+VH4011,Bike#,Uber,Electric#
+VH4012,Auto,Ola,ELECTRIC
+VH4013,C@r,Rapido!,Diesel#
+VH4014,auto,rapido,Electric
+VH4015,Car,rapido,electric
+VH4016,Bike!,Uber,Diesel
+VH4017,Auto@,Uber!,Electric#
+VH4018,AUTO,Uber,Electric  
+VH4019,Bike!,Ola,Diesel@
+VH4020,Auto#,ola,Diesel  
+VH4021,Auto#,OLA,Electric
+VH4022,Auto#,Rapido  ,Electric  
+VH4023,Bike,Uber#,Electric@
+VH4024,Auto#,UBER,Electric#
+VH4025,Bike,OLA,Electric#
+VH4026,Car@,Uber@,Electric
+VH4027,Bike,Ola!,Diesel@
+VH4028,auto,R@pido,electric
+VH4029,C@r,Ola#,ELECTRIC
+VH4030,CAR,Uber!,Diesel  
+VH4031,Bike,Ola  ,Electric@
+VH4032,Car@,uber,electric
+VH4033,auto,rapido,Electric#
+VH4034,Auto,Uber,Petrol#
+VH4035,Auto!,Uber,diesel
+VH4036,Auto,Rapido@,Petrol
+VH4037,Car  ,Ola@,ELECTRIC
+VH4038,Bike#,Rapido@,electric
+VH4039,C@r,Rapido  ,Diesel@
+VH4040,Auto,Uber!,Petrol!
+VH4041,car,Uber#,ELECTRIC
+VH4042,Car@,Ola  ,ELECTRIC
+VH4043,Auto,Ola,electric
+VH4044,car,Ola  ,petrol
+VH4045,Bike,Uber,Petrol
+VH4046,car,Rapido  ,PETROL
+VH4047,Bike,ola,Diesel@
+VH4048,AUTO,Ola!,Electric@
+VH4049,Bike,Uber  ,Diesel#
+VH4050,Auto#,R@pido,diesel
+VH4051,bike,Ola#,Petrol  
+VH4052,Car!,Rapido!,Diesel  
+VH4053,auto,UBER,Electric
+VH4054,Auto,Ola@,ELECTRIC
+VH4055,Car  ,Uber@,Electric@
+VH4056,car,Ola!,Petrol
+VH4057,auto,OLA,PETROL
+VH4058,Car#,Ol@,Diesel@
+VH4059,BIKE,Ol@,Petrol  
+VH4060,Auto,OLA,DIESEL
+VH4061,Car!,uber,ELECTRIC
+VH4062,Auto,Rapido  ,Diesel
+VH4063,Auto,Rapido!,Electric
+VH4064,Bike#,Uber,petrol
+VH4065,Car!,OLA,Diesel@
+VH4066,Bike!,UBER,electric
+VH4067,Car  ,OLA,Electric@
+VH4068,Auto#,Rapido,Electric!
+VH4069,Car!,RAPIDO,Diesel
+VH4070,Auto,Uber@,diesel
+VH4071,C@r,RAPIDO,electric
+VH4072,Auto,Uber@,DIESEL
+VH4073,auto,uber,Electric  
+VH4074,Car@,Uber@,Petrol@
+VH4075,BIKE,rapido,Electric@
+VH4076,auto,R@pido,Electric  
+VH4077,Auto#,Uber@,DIESEL
+VH4078,Bike@,Ol@,DIESEL
+VH4079,BIKE,uber,Petrol
+VH4080,Bike@,Uber,Diesel!
+VH4081,Auto#,uber,Petrol@
+VH4082,Auto!,UBER,petrol
+VH4083,Bike!,Uber!,Petrol
+VH4084,Auto@,Ola!,Diesel!
+VH4085,Bike@,Ola!,Diesel!
+VH4086,auto,Ola  ,Petrol
+VH4087,CAR,Uber,Electric#
+VH4088,Bike,Uber#,petrol
+VH4089,Car@,Rapido!,Diesel  
+VH4090,Auto#,Rapido#,Electric#
+VH4091,BIKE,Ola!,Electric@
+VH4092,Bike!,Ol@,Petrol#
+VH4093,Bike  ,Uber!,DIESEL
+VH4094,Auto,uber,Electric
+VH4095,Bike!,rapido,Petrol#
+VH4096,Bike!,Ola#,Diesel
+VH4097,CAR,Ola@,Petrol
+VH4098,Auto@,Ola  ,Petrol  
+VH4099,Auto@,R@pido,Diesel
+VH4100,Car,RAPIDO,PETROL
+VH4101,Bike#,uber,electric
+VH4102,Car!,OLA,Diesel  
+VH4103,Auto  ,Ola!,Electric  
+VH4104,C@r,Uber  ,Electric@
+VH4105,Bike!,rapido,Electric#
+VH4106,BIKE,rapido,Diesel@
+VH4107,Car!,Uber  ,Electric#
+VH4108,AUTO,R@pido,DIESEL
+VH4109,Auto,Uber#,DIESEL
+VH4110,Car@,Uber,Diesel  
+VH4111,Car!,Ola,diesel
+VH4112,Auto@,Rapido!,Diesel!
+VH4113,Bike!,uber,Petrol!
+VH4114,C@r,OLA,Electric  
+VH4115,Car  ,Ola  ,ELECTRIC
+VH4116,Bike@,rapido,ELECTRIC
+VH4117,auto,Rapido#,Electric
+VH4118,Auto  ,Rapido,Petrol  
+VH4119,Auto,OLA,Electric  
+VH4120,Auto,Uber!,Petrol
+VH4121,auto,Uber#,electric
+VH4122,Auto#,RAPIDO,Diesel
+VH4123,Bike@,UBER,Electric  
+VH4124,C@r,Ola!,DIESEL
+VH4125,Auto!,Ol@,DIESEL
+VH4126,bike,ola,PETROL
+VH4127,Auto!,Uber,diesel
+VH4128,car,Uber  ,Diesel
+VH4129,Bike#,Rapido@,PETROL
+VH4130,Auto  ,Uber,Diesel@
+VH4131,Bike,Ola,Petrol@
+VH4132,Bike  ,Rapido@,Petrol  
+VH4133,auto,Uber#,Electric
+VH4134,AUTO,Rapido  ,Electric
+VH4135,BIKE,R@pido,electric
+VH4136,Car  ,Rapido@,Diesel!
+VH4137,Bike,Ola  ,petrol
+VH4138,Bike@,Ol@,ELECTRIC
+VH4139,Auto!,RAPIDO,Diesel
+VH4140,Auto  ,Ol@,Diesel#
+VH4141,Bike!,Uber,PETROL
+VH4142,Auto,UBER,Diesel  
+VH4143,Car@,rapido,Petrol
+VH4144,Bike  ,Uber,Petrol  
+VH4145,Bike@,UBER,Petrol
+VH4146,BIKE,Ola,Diesel!
+VH4147,Auto  ,RAPIDO,Electric@
+VH4148,Bike,Rapido!,petrol
+VH4149,Car@,R@pido,Electric
+VH4150,Car,Ola!,ELECTRIC
+VH4151,Bike,Rapido,Diesel
+VH4152,Car  ,ola,PETROL
+VH4153,Bike,Rapido!,Diesel
+VH4154,BIKE,Uber  ,diesel
+VH4155,Auto,Ola  ,Petrol  
+VH4156,CAR,Ola@,Electric
+VH4157,C@r,Uber#,Petrol#
+VH4158,Car,Rapido#,Diesel!
+VH4159,Bike#,Uber,Petrol
+VH4160,Bike,Uber@,petrol
+VH4161,Car@,Rapido  ,petrol
+VH4162,CAR,R@pido,Petrol!
+VH4163,auto,RAPIDO,ELECTRIC
+VH4164,Bike#,Uber@,Petrol  
+VH4165,auto,Uber#,ELECTRIC
+VH4166,Auto@,Uber!,Petrol
+VH4167,Auto  ,Ola,Diesel@
+VH4168,Bike@,Uber#,electric
+VH4169,Bike!,Uber#,electric
+VH4170,Auto,Rapido  ,DIESEL
+VH4171,BIKE,rapido,Petrol  
+VH4172,Car#,Rapido  ,Diesel
+VH4173,CAR,Ola@,Diesel
+VH4174,Bike!,RAPIDO,Petrol
+VH4175,Bike#,Ola@,PETROL
+VH4176,Bike#,Uber,ELECTRIC
+VH4177,Bike!,ola,diesel
+VH4178,Auto,Ol@,DIESEL
+VH4179,Bike,Rapido#,Petrol!
+VH4180,Bike#,Uber  ,PETROL
+VH4181,Auto!,Ola#,Diesel
+VH4182,Car,Ola,Electric!
+VH4183,car,Ol@,Diesel
+VH4184,car,Uber#,Diesel!
+VH4185,bike,R@pido,Petrol!
+VH4186,Auto@,Ola@,Diesel!
+VH4187,Auto,Rapido#,Petrol
+VH4188,Bike  ,Uber!,Electric#
+VH4189,car,Rapido@,Diesel@
+VH4190,Car#,Ola  ,Petrol@
+VH4191,Auto#,Ola#,PETROL
+VH4192,Bike#,Uber!,Petrol
+VH4193,Car@,Rapido,Diesel
+VH4194,Car  ,rapido,Electric
+VH4195,Car#,R@pido,petrol
+VH4196,AUTO,Rapido  ,Electric#
+VH4197,Bike,Ol@,DIESEL
+VH4198,CAR,Rapido@,Petrol  
+VH4199,Bike@,rapido,ELECTRIC
+VH4200,CAR,Rapido  ,ELECTRIC
+VH4201,Car,uber,Electric@
+VH4202,auto,Ola  ,Diesel
+VH4203,Bike,UBER,Electric@
+VH4204,Auto  ,rapido,Petrol  
+VH4205,Bike!,Uber,Petrol#
+VH4206,Car  ,Uber!,Diesel@
+VH4207,auto,ola,Electric#
+VH4208,Auto,Rapido@,Petrol#
+VH4209,Auto#,Uber@,Diesel
+VH4210,Car@,ola,Petrol#
+VH4211,Car#,R@pido,Diesel  
+VH4212,Auto!,RAPIDO,ELECTRIC
+VH4213,Bike,OLA,Diesel
+VH4214,Auto@,Ola,Diesel
+VH4215,Car  ,Uber@,Petrol
+VH4216,Auto,OLA,PETROL
+VH4217,Car!,OLA,Diesel
+VH4218,Bike  ,Rapido@,Diesel@
+VH4219,AUTO,Ola  ,Petrol@
+VH4220,AUTO,OLA,Petrol!
+VH4221,auto,Uber  ,DIESEL
+VH4222,Auto#,Ola!,diesel
+VH4223,Auto@,Rapido,Diesel  
+VH4224,AUTO,Uber!,Petrol!
+VH4225,Bike,Rapido#,Diesel#
+VH4226,CAR,Uber!,Petrol@
+VH4227,Bike!,Ola#,Petrol
+VH4228,Auto  ,Uber!,Petrol#
+VH4229,Bike,Ola,Electric
+VH4230,Bike,ola,Electric!
+VH4231,Auto,rapido,Electric  
+VH4232,Car!,uber,Petrol!
+VH4233,Bike#,Rapido#,ELECTRIC
+VH4234,Auto,Ol@,Petrol@
+VH4235,Car#,Uber  ,Petrol#
+VH4236,Car  ,Uber#,Diesel  
+VH4237,Auto,Uber#,petrol
+VH4238,Car#,Ola  ,Diesel  
+VH4239,Car!,Uber!,Electric
+VH4240,bike,RAPIDO,petrol
+VH4241,C@r,Uber,Diesel
+VH4242,Bike!,R@pido,Diesel  
+VH4243,Car!,Rapido@,diesel
+VH4244,Auto#,uber,ELECTRIC
+VH4245,Auto#,Ol@,Electric
+VH4246,CAR,Ola,petrol
+VH4247,Car,UBER,Electric!
+VH4248,Bike,rapido,Electric@
+VH4249,Bike#,Uber#,Electric#
+VH4250,Auto!,Ola  ,electric
+VH4251,Auto  ,RAPIDO,Electric
+VH4252,Auto!,Uber  ,Electric@
+VH4253,Bike!,ola,diesel
+VH4254,Auto#,Rapido  ,DIESEL
+VH4255,BIKE,rapido,electric
+VH4256,Car  ,Uber#,Diesel@
+VH4257,Auto!,Ola#,Petrol@
+VH4258,Car!,OLA,Petrol@
+VH4259,Bike,rapido,Diesel  
+VH4260,bike,Ola  ,diesel
+VH4261,car,Uber!,Petrol
+VH4262,BIKE,Uber  ,electric
+VH4263,C@r,Rapido@,petrol
+VH4264,AUTO,Rapido#,electric
+VH4265,Car  ,Rapido@,electric
+VH4266,Car,Uber,Electric
+VH4267,Bike  ,RAPIDO,Electric@
+VH4268,Auto@,Ola,Electric
+VH4269,C@r,Uber@,ELECTRIC
+VH4270,bike,Uber#,ELECTRIC
+VH4271,Bike,Ol@,Electric@
+VH4272,car,Ola@,Electric!
+VH4273,Bike#,Uber  ,Diesel
+VH4274,Car#,rapido,Electric#
+VH4275,bike,Uber@,Diesel
+VH4276,Car  ,Uber!,PETROL
+VH4277,Car,ola,Diesel#
+VH4278,Car!,rapido,Petrol  
+VH4279,Auto@,ola,diesel
+VH4280,Auto#,UBER,Electric@
+VH4281,Auto  ,ola,Diesel@
+VH4282,car,Uber@,electric
+VH4283,Auto,RAPIDO,diesel
+VH4284,Auto,uber,Petrol!
+VH4285,Bike  ,RAPIDO,petrol
+VH4286,Car!,Uber  ,Electric!
+VH4287,bike,Uber,ELECTRIC
+VH4288,Bike#,Rapido  ,Electric  
+VH4289,CAR,Uber,Diesel#
+VH4290,Bike,UBER,Electric@
+VH4291,Auto,Uber,Diesel
+VH4292,Auto!,Uber,Electric
+VH4293,Auto#,Ol@,Petrol
+VH4294,Auto@,Ola@,electric
+VH4295,Car#,Uber  ,Electric  
+VH4296,C@r,Uber,Petrol@
+VH4297,C@r,Rapido!,Diesel#
+VH4298,Bike,Ola!,Petrol  
+VH4299,AUTO,Uber,Petrol!
+VH4300,Car@,Ola!,electric
+VH4301,Car,Rapido@,Electric
+VH4302,Car#,Ola#,Electric@
+VH4303,Bike@,RAPIDO,Diesel!
+VH4304,bike,Uber,Diesel#
+VH4305,Car,Ola  ,Diesel!
+VH4306,Bike#,Ola!,Electric!
+VH4307,Car,Ola,diesel
+VH4308,Bike,Ol@,PETROL
+VH4309,Bike,Uber,Diesel!
+VH4310,CAR,rapido,Diesel  
+VH4311,Bike,Uber#,Petrol  
+VH4312,AUTO,Rapido!,DIESEL
+VH4313,C@r,Ola  ,electric
+VH4314,Car!,Ola@,Petrol#
+VH4315,C@r,Uber#,Diesel
+VH4316,C@r,rapido,Petrol@
+VH4317,Bike,OLA,Diesel@
+VH4318,C@r,Uber@,Electric
+VH4319,bike,Uber!,Diesel
+VH4320,Auto,UBER,Petrol  
+VH4321,C@r,Ola#,Diesel  
+VH4322,Auto,ola,Electric
+VH4323,Bike!,ola,Diesel@
+VH4324,auto,Uber  ,Petrol
+VH4325,Auto@,Rapido,Electric!
+VH4326,Bike,RAPIDO,Diesel
+VH4327,Bike!,Ola!,Diesel@
+VH4328,Car@,Uber,Diesel!
+VH4329,Auto#,RAPIDO,diesel
+VH4330,Bike#,rapido,Electric!
+VH4331,Auto,Uber  ,Electric
+VH4332,Auto,uber,Electric!
+VH4333,Auto!,Ol@,Electric
+VH4334,Auto#,Uber#,DIESEL
+VH4335,Bike#,Ola  ,Petrol
+VH4336,bike,Ola@,Diesel
+VH4337,Car,uber,Diesel@
+VH4338,Auto,Ola  ,petrol
+VH4339,auto,Rapido!,Electric  
+VH4340,Auto#,ola,diesel
+VH4341,BIKE,Uber#,Diesel
+VH4342,Bike,Rapido@,Diesel  
+VH4343,Bike,Rapido  ,DIESEL
+VH4344,Car  ,Uber@,Diesel
+VH4345,Bike#,Ola#,Petrol  
+VH4346,Auto,R@pido,ELECTRIC
+VH4347,Auto,Ola@,ELECTRIC
+VH4348,Bike,Rapido!,DIESEL
+VH4349,Bike,uber,Electric
+VH4350,Bike!,ola,Diesel@
+VH4351,BIKE,Rapido#,diesel
+VH4352,Bike!,Rapido!,Diesel#
+VH4353,Auto,RAPIDO,diesel
+VH4354,Car  ,Ola!,petrol
+VH4355,Bike  ,Uber#,Electric#
+VH4356,Auto!,rapido,Electric
+VH4357,Bike  ,Rapido  ,Petrol  
+VH4358,Bike#,Rapido,Petrol
+VH4359,Bike@,Rapido!,petrol
+VH4360,Bike,Ola,ELECTRIC
+VH4361,Bike!,Rapido,Diesel#
+VH4362,CAR,Ola@,Petrol
+VH4363,Bike#,Ola  ,Diesel@
+VH4364,Auto!,Uber,Diesel@
+VH4365,Auto  ,Ola@,Petrol@
+VH4366,bike,OLA,Petrol@
+VH4367,Bike  ,Uber  ,diesel
+VH4368,bike,Ola@,diesel
+VH4369,Auto  ,Uber!,Diesel#
+VH4370,Car#,rapido,Electric#
+VH4371,Bike!,Uber,electric
+VH4372,Bike!,UBER,Diesel
+VH4373,Auto,Rapido!,Petrol  
+VH4374,AUTO,Ol@,Petrol!
+VH4375,CAR,Uber  ,Diesel
+VH4376,Bike,Rapido#,Petrol  
+VH4377,C@r,OLA,Petrol@
+VH4378,Bike@,Ola!,Electric
+VH4379,Bike,UBER,PETROL
+VH4380,Bike!,Uber  ,Diesel  
+VH4381,Auto#,OLA,diesel
+VH4382,Car  ,Ola!,Petrol@
+VH4383,Auto,Uber@,Electric
+VH4384,Bike!,UBER,Electric  
+VH4385,Car#,Ola@,Petrol#
+VH4386,Auto,Uber,Petrol!
+VH4387,Car,Uber@,Petrol
+VH4388,AUTO,Uber  ,Electric@
+VH4389,CAR,Rapido@,Diesel
+VH4390,Bike!,UBER,Petrol#
+VH4391,Auto,Ola  ,Electric#
+VH4392,Car  ,Uber  ,Petrol  
+VH4393,Car@,rapido,Petrol  
+VH4394,Bike  ,Rapido#,Petrol!
+VH4395,Car#,Uber#,Diesel@
+VH4396,Auto,Ol@,Electric@
+VH4397,AUTO,R@pido,Diesel#
+VH4398,Auto!,RAPIDO,Electric
+VH4399,Car#,rapido,Electric
+VH4400,Bike,Ola,Electric#
+VH4401,CAR,OLA,Petrol!
+VH4402,CAR,UBER,Petrol@
+VH4403,Bike  ,Rapido,Diesel
+VH4404,Car,R@pido,Diesel#
+VH4405,Auto!,Rapido@,Electric!
+VH4406,CAR,Uber  ,Diesel#
+VH4407,Car@,Rapido#,Petrol
+VH4408,Bike,Ol@,Diesel
+VH4409,Bike,Rapido!,Petrol!
+VH4410,Auto,Ola!,ELECTRIC
+VH4411,Auto,Uber!,Petrol@
+VH4412,Bike  ,Uber!,Electric
+VH4413,Auto!,Uber@,petrol
+VH4414,Car#,Uber  ,Petrol  
+VH4415,Car#,Uber#,Petrol#
+VH4416,Car  ,Ola@,Electric
+VH4417,Car@,Rapido  ,Diesel!
+VH4418,Car,Uber@,Electric!
+VH4419,bike,OLA,petrol
+VH4420,bike,rapido,Petrol
+VH4421,Auto#,Uber  ,Electric  
+VH4422,Auto#,Rapido@,Petrol#
+VH4423,Car#,Rapido@,Petrol  
+VH4424,Bike,Ola!,Petrol  
+VH4425,auto,RAPIDO,Diesel!
+VH4426,Bike  ,Uber#,Diesel  
+VH4427,BIKE,ola,Electric  
+VH4428,Auto,ola,Diesel#
+VH4429,Bike,Ola  ,Electric  
+VH4430,Auto,Rapido,Diesel@
+VH4431,CAR,Uber  ,Electric  
+VH4432,Auto!,Uber!,Petrol!
+VH4433,Car#,Rapido@,ELECTRIC
+VH4434,Car,Ola@,ELECTRIC
+VH4435,Auto  ,Ola#,Diesel#
+VH4436,Auto,Uber#,diesel
+VH4437,Bike!,rapido,Electric
+VH4438,Bike#,ola,Petrol#
+VH4439,Bike,Ola  ,Diesel  
+VH4440,Car,Ola  ,Petrol  
+VH4441,Car!,RAPIDO,ELECTRIC
+VH4442,Bike@,Uber!,Electric#
+VH4443,Car  ,Uber#,Petrol
+VH4444,Bike#,Ola#,Electric  
+VH4445,Auto#,Ola  ,Petrol
+VH4446,AUTO,OLA,Petrol  
+VH4447,Car  ,Uber#,PETROL
+VH4448,auto,RAPIDO,Diesel
+VH4449,Bike@,ola,Petrol!
+VH4450,Auto@,Uber,Petrol
+VH4451,Bike#,RAPIDO,Petrol
+VH4452,Bike#,Uber,Diesel  
+VH4453,Auto,Ola@,PETROL
+VH4454,Bike  ,Uber,Electric
+VH4455,Auto,Rapido,ELECTRIC
+VH4456,Auto,Rapido!,Diesel
+VH4457,Bike!,rapido,Electric#
+VH4458,C@r,UBER,Petrol!
+VH4459,Car#,Uber,Petrol#
+VH4460,car,R@pido,Electric  
+VH4461,bike,Rapido,diesel
+VH4462,Auto#,rapido,Diesel!
+VH4463,Auto@,Rapido@,Petrol  
+VH4464,Car#,rapido,Diesel@
+VH4465,Auto#,Ol@,Petrol  
+VH4466,Car  ,RAPIDO,Diesel!
+VH4467,BIKE,Rapido  ,Diesel#
+VH4468,Auto  ,ola,Petrol
+VH4469,Bike  ,ola,Petrol  
+VH4470,Bike!,Uber!,electric
+VH4471,Car!,Rapido@,petrol
+VH4472,Bike!,Rapido#,Electric!
+VH4473,Car@,Rapido@,Petrol@
+VH4474,Bike@,Rapido@,PETROL
+VH4475,car,Rapido#,Electric  
+VH4476,Auto  ,Uber,Diesel#
+VH4477,Auto@,Rapido!,Diesel!
+VH4478,Bike@,OLA,Diesel@
+VH4479,Bike  ,OLA,Electric
+VH4480,Bike  ,Ola,ELECTRIC
+VH4481,Bike,UBER,Electric@
+VH4482,Auto!,Ola  ,Diesel
+VH4483,Bike,Uber@,Petrol@
+VH4484,Auto,Rapido!,Diesel!
+VH4485,AUTO,Rapido,Petrol@
+VH4486,Bike  ,Rapido!,Electric
+VH4487,car,Uber#,Electric
+VH4488,Bike@,OLA,Electric  
+VH4489,Bike@,Rapido!,petrol
+VH4490,Auto!,UBER,Diesel!
+VH4491,Bike!,rapido,Petrol
+VH4492,Bike@,ola,Petrol@
+VH4493,Auto@,Rapido@,diesel
+VH4494,Auto,Ola  ,Diesel#
+VH4495,Car,Uber  ,PETROL
+VH4496,Bike@,rapido,DIESEL
+VH4497,Bike@,R@pido,Diesel
+VH4498,Bike,Uber@,Petrol
+VH4499,Auto!,Ola!,Diesel!
+VH4500,BIKE,Ola,Diesel@
+VH4501,Auto!,Uber!,Petrol
+VH4502,Car,Ola,petrol
+VH4503,Auto  ,Rapido!,Petrol#
+VH4504,Car#,Ola!,Electric!
+VH4505,Car  ,uber,Diesel@
+VH4506,CAR,Uber#,PETROL
+VH4507,Bike,Rapido  ,Petrol
+VH4508,Bike,Ola@,Electric
+VH4509,Auto,Ola@,Petrol  
+VH4510,Car!,Ola@,petrol
+VH4511,Auto@,R@pido,Diesel!
+VH4512,CAR,Rapido!,Electric!
+VH4513,Car#,Uber!,Electric  
+VH4514,Car@,ola,Diesel
+VH4515,car,Ola  ,Electric@
+VH4516,Bike,rapido,Diesel@
+VH4517,auto,Uber!,PETROL
+VH4518,Bike!,rapido,Petrol@
+VH4519,Bike!,Rapido#,DIESEL
+VH4520,Car#,Ola  ,DIESEL
+VH4521,Bike,Ola,ELECTRIC
+VH4522,Car@,Uber@,DIESEL
+VH4523,bike,Uber#,Electric!
+VH4524,CAR,Rapido@,Electric
+VH4525,Auto#,OLA,Petrol
+VH4526,CAR,UBER,ELECTRIC
+VH4527,Bike!,Ol@,Petrol!
+VH4528,Bike!,Rapido  ,ELECTRIC
+VH4529,C@r,R@pido,Diesel
+VH4530,Auto!,Uber,Petrol
+VH4531,Car@,uber,Electric!
+VH4532,Auto  ,UBER,Petrol!
+VH4533,Auto  ,Uber,Electric#
+VH4534,Auto#,Uber  ,ELECTRIC
+VH4535,car,ola,Diesel  
+VH4536,Auto#,Uber  ,Diesel
+VH4537,Car@,Uber#,ELECTRIC
+VH4538,Car  ,OLA,Petrol!
+VH4539,Car!,Ola,DIESEL
+VH4540,Auto!,Uber,ELECTRIC
+VH4541,Car#,UBER,electric
+VH4542,Auto,Rapido#,Petrol
+VH4543,Car@,Uber,petrol
+VH4544,Bike#,ola,Petrol!
+VH4545,Auto@,Uber#,ELECTRIC
+VH4546,C@r,OLA,Diesel  
+VH4547,Auto#,RAPIDO,Electric  
+VH4548,Car  ,Rapido,DIESEL
+VH4549,Bike#,Ola  ,Diesel!
+VH4550,Car#,ola,DIESEL
+VH4551,Car@,RAPIDO,Electric@
+VH4552,Car!,Rapido#,petrol
+VH4553,Car  ,Rapido@,Petrol@
+VH4554,CAR,Rapido!,Petrol#
+VH4555,Auto,OLA,Electric#
+VH4556,AUTO,Ola,Electric  
+VH4557,Car  ,Rapido#,Diesel
+VH4558,Bike@,R@pido,Diesel#
+VH4559,BIKE,Uber#,DIESEL
+VH4560,Bike,Rapido,ELECTRIC
+VH4561,Car!,UBER,Electric!
+VH4562,Bike!,ola,Electric#
+VH4563,Bike,Uber,diesel
+VH4564,Bike!,ola,Electric@
+VH4565,Car,Rapido!,Diesel
+VH4566,bike,R@pido,Electric!
+VH4567,CAR,Rapido  ,Electric
+VH4568,Car,Ola,ELECTRIC
+VH4569,Bike,Ola,Diesel
+VH4570,Bike@,Rapido#,DIESEL
+VH4571,Car  ,R@pido,Diesel
+VH4572,C@r,R@pido,Diesel
+VH4573,Bike,Ola@,Petrol
+VH4574,Car!,UBER,electric
+VH4575,Auto,Uber  ,Petrol#
+VH4576,Car@,Rapido@,diesel
+VH4577,CAR,Ola!,Electric
+VH4578,Bike@,R@pido,PETROL
+VH4579,Car!,Ola@,ELECTRIC
+VH4580,BIKE,Ola@,Electric  
+VH4581,BIKE,R@pido,PETROL
+VH4582,C@r,OLA,Petrol@
+VH4583,Bike#,Rapido@,Electric@
+VH4584,Car@,Ola,Electric#
+VH4585,Auto#,rapido,Electric
+VH4586,Bike#,Uber  ,diesel
+VH4587,car,Rapido!,petrol
+VH4588,Auto,Ola  ,Diesel@
+VH4589,Bike  ,OLA,Petrol
+VH4590,Bike#,Rapido,Diesel@
+VH4591,C@r,ola,petrol
+VH4592,C@r,Rapido@,Petrol  
+VH4593,CAR,R@pido,petrol
+VH4594,Auto#,R@pido,Petrol#
+VH4595,car,Ola#,petrol
+VH4596,C@r,Uber,Petrol
+VH4597,Car,Rapido!,PETROL
+VH4598,Bike#,Uber,Electric!
+VH4599,Car#,Rapido!,electric
+VH4600,bike,uber,Petrol
+VH4601,Bike@,Rapido@,Electric@
+VH4602,Car!,Ola#,Diesel  
+VH4603,Bike!,Ola@,Petrol
+VH4604,Bike,Uber@,Electric!
+VH4605,Auto#,Rapido#,Petrol@
+VH4606,bike,Rapido!,Electric@
+VH4607,Auto!,UBER,Electric#
+VH4608,Car!,Uber@,Electric
+VH4609,bike,Ola  ,Diesel
+VH4610,Bike!,ola,Electric#
+VH4611,Bike!,Uber,Petrol
+VH4612,Car!,Rapido@,Electric
+VH4613,Bike#,ola,DIESEL
+VH4614,Auto,rapido,diesel
+VH4615,Car#,R@pido,Diesel#
+VH4616,C@r,Uber#,Electric
+VH4617,Car  ,Rapido@,Electric  
+VH4618,Car  ,Uber!,Electric
+VH4619,bike,Uber@,Diesel@
+VH4620,AUTO,Uber!,petrol
+VH4621,Bike#,OLA,Petrol@
+VH4622,Car!,OLA,Petrol
+VH4623,Auto,Ola!,Electric@
+VH4624,Bike,rapido,Petrol@
+VH4625,Bike@,Ola,Diesel@
+VH4626,Bike  ,Uber,Electric!
+VH4627,Auto,Ola!,Electric  
+VH4628,bike,Uber,Petrol
+VH4629,Bike@,RAPIDO,diesel
+VH4630,Bike,Ola@,Diesel!
+VH4631,Bike,Ola#,Diesel
+VH4632,Auto!,Rapido  ,Diesel  
+VH4633,Auto!,R@pido,Electric
+VH4634,Bike#,UBER,Electric#
+VH4635,AUTO,ola,Electric@
+VH4636,Bike!,Uber!,Electric@
+VH4637,Car#,R@pido,Petrol
+VH4638,BIKE,Rapido  ,Electric#
+VH4639,Bike,R@pido,Diesel#
+VH4640,Bike  ,Uber,Electric
+VH4641,Car  ,rapido,Petrol
+VH4642,Auto,Ol@,petrol
+VH4643,CAR,R@pido,Petrol#
+VH4644,Car!,OLA,Petrol  
+VH4645,Car!,OLA,Petrol@
+VH4646,CAR,RAPIDO,Electric  
+VH4647,Car#,rapido,Petrol
+VH4648,Auto!,R@pido,Electric
+VH4649,Car@,rapido,Diesel  
+VH4650,Auto#,Rapido@,Petrol@
+VH4651,Bike!,Ola@,Diesel!
+VH4652,Auto#,OLA,Diesel  
+VH4653,Auto!,uber,Diesel!
+VH4654,Auto,R@pido,Electric
+VH4655,Bike  ,Ola#,Petrol  
+VH4656,Auto,Rapido#,Diesel!
+VH4657,Auto  ,R@pido,petrol
+VH4658,Car#,Ola  ,Diesel
+VH4659,Auto,Rapido#,Diesel#
+VH4660,Bike@,RAPIDO,PETROL
+VH4661,Car#,Uber  ,Electric#
+VH4662,AUTO,Uber  ,Petrol  
+VH4663,Auto,Uber#,Electric
+VH4664,Bike!,ola,ELECTRIC
+VH4665,AUTO,UBER,Diesel#
+VH4666,Bike  ,ola,Electric@
+VH4667,bike,Ol@,Petrol#
+VH4668,Bike,OLA,Electric!
+VH4669,Car  ,Rapido#,Electric@
+VH4670,CAR,Rapido  ,Petrol@
+VH4671,Auto@,Uber  ,Petrol@
+VH4672,bike,Ola  ,Electric
+VH4673,Auto  ,Uber@,Petrol  
+VH4674,Bike!,Rapido#,Diesel!
+VH4675,Auto  ,Ola@,petrol
+VH4676,Car#,Uber,DIESEL
+VH4677,Auto,Uber,petrol
+VH4678,Auto,Ola!,Electric!
+VH4679,Car#,Ola!,Diesel
+VH4680,Auto#,Ola!,PETROL
+VH4681,Car  ,Uber,Petrol
+VH4682,Car#,Uber,Petrol!
+VH4683,Bike,R@pido,Diesel  
+VH4684,Bike#,Rapido  ,Electric
+VH4685,Car!,rapido,Electric!
+VH4686,Car  ,Ola@,Electric!
+VH4687,Auto  ,Rapido!,Electric
+VH4688,C@r,Rapido,DIESEL
+VH4689,C@r,rapido,PETROL
+VH4690,Car#,RAPIDO,electric
+VH4691,BIKE,uber,Petrol@
+VH4692,Auto!,Rapido  ,diesel
+VH4693,AUTO,uber,electric
+VH4694,BIKE,R@pido,electric
+VH4695,Car!,Uber#,Diesel@
+VH4696,AUTO,Rapido@,Diesel#
+VH4697,Bike,OLA,Electric
+VH4698,Auto,RAPIDO,electric
+VH4699,Auto#,Ol@,Petrol
+VH4700,Car  ,Uber#,Petrol!
+VH4701,Car,Uber  ,electric
+VH4702,Bike,Uber#,Petrol!
+VH4703,Car  ,Ola,ELECTRIC
+VH4704,Auto@,OLA,Petrol
+VH4705,car,ola,Electric#
+VH4706,Bike,uber,Electric
+VH4707,Auto@,Rapido!,Electric
+VH4708,Auto#,Uber  ,Petrol  
+VH4709,Bike,Ola!,Diesel!
+VH4710,CAR,Rapido@,Diesel  
+VH4711,Bike#,Ola,Diesel@
+VH4712,Car@,Ola!,Diesel!
+VH4713,Car  ,Ola!,Diesel#
+VH4714,auto,Uber@,ELECTRIC
+VH4715,auto,Rapido!,Diesel
+VH4716,Car!,Uber,PETROL
+VH4717,Car,Ola,Electric!
+VH4718,Auto,OLA,Petrol
+VH4719,bike,OLA,Diesel!
+VH4720,Auto!,R@pido,Diesel#
+VH4721,Auto!,Rapido!,Petrol
+VH4722,Bike@,Ola  ,Diesel@
+VH4723,Bike!,OLA,Diesel
+VH4724,Bike  ,Ola!,Diesel
+VH4725,Car@,R@pido,Diesel  
+VH4726,Bike!,Rapido#,Diesel@
+VH4727,Bike!,Ola#,Diesel!
+VH4728,Car  ,ola,Diesel@
+VH4729,Car,Rapido  ,Diesel!
+VH4730,Bike!,Rapido#,Petrol
+VH4731,CAR,Uber#,DIESEL
+VH4732,Bike@,Rapido  ,Diesel
+VH4733,C@r,Uber,Electric@
+VH4734,Bike#,Rapido,Petrol
+VH4735,Car@,Uber#,Petrol@
+VH4736,Car#,Ola,Diesel
+VH4737,Bike,Uber,Petrol  
+VH4738,BIKE,OLA,electric
+VH4739,bike,Uber,Petrol
+VH4740,BIKE,ola,Diesel
+VH4741,Auto#,OLA,ELECTRIC
+VH4742,Auto@,RAPIDO,Petrol#
+VH4743,AUTO,Rapido!,Electric
+VH4744,Auto  ,Uber!,ELECTRIC
+VH4745,Bike#,Rapido  ,petrol
+VH4746,C@r,Uber  ,ELECTRIC
+VH4747,Car@,Uber,Electric  
+VH4748,Car,Uber,Electric#
+VH4749,Car#,ola,Petrol
+VH4750,Car#,Ol@,Petrol@
+VH4751,Auto#,Rapido#,Petrol#
+VH4752,C@r,Ola!,electric
+VH4753,Bike  ,Ola  ,electric
+VH4754,Car,Ola#,PETROL
+VH4755,Car!,Uber#,petrol
+VH4756,Car,Uber,DIESEL
+VH4757,Car!,Uber,Electric  
+VH4758,Bike,Uber#,Petrol
+VH4759,Auto#,uber,electric
+VH4760,Auto,rapido,diesel
+VH4761,Bike,Uber!,Diesel  
+VH4762,Auto!,OLA,Electric!
+VH4763,C@r,R@pido,Electric!
+VH4764,AUTO,rapido,Diesel
+VH4765,car,Rapido!,Petrol#
+VH4766,Auto@,Ola,ELECTRIC
+VH4767,CAR,Ola!,diesel
+VH4768,Auto#,rapido,ELECTRIC
+VH4769,Bike@,uber,electric
+VH4770,Auto#,Uber  ,Petrol#
+VH4771,Bike!,rapido,PETROL
+VH4772,Bike!,Rapido#,Electric
+VH4773,bike,Ola  ,DIESEL
+VH4774,Car  ,Ola#,Electric
+VH4775,Car,Ol@,Petrol  
+VH4776,Bike,Uber#,Electric
+VH4777,Auto,Ola!,Diesel@
+VH4778,Bike@,Rapido  ,Diesel@
+VH4779,Auto  ,Ola!,Diesel!
+VH4780,Bike,rapido,Petrol
+VH4781,Bike@,Rapido!,DIESEL
+VH4782,auto,Uber#,Petrol  
+VH4783,Car#,Rapido  ,petrol
+VH4784,Auto,Ol@,petrol
+VH4785,Car@,Ola@,diesel
+VH4786,Auto!,R@pido,Petrol!
+VH4787,car,Uber@,Petrol!
+VH4788,Bike,ola,Petrol#
+VH4789,Auto,Ol@,DIESEL
+VH4790,Car@,Ola  ,Electric
+VH4791,Auto#,Uber@,Diesel  
+VH4792,Bike#,rapido,Diesel  
+VH4793,Car#,Uber#,Petrol@
+VH4794,CAR,Ola  ,Diesel@
+VH4795,Car  ,Uber#,Diesel#
+VH4796,Car,Uber#,electric
+VH4797,Auto,Uber  ,Petrol
+VH4798,Car  ,Ola  ,Electric#
+VH4799,Auto!,Uber,Diesel
+VH4800,auto,Ola#,Petrol#
+VH4801,CAR,ola,Petrol
+VH4802,Bike  ,Ola,Diesel
+VH4803,Car!,Uber  ,Petrol#
+VH4804,Auto,Uber,Petrol@
+VH4805,Bike,uber,Petrol  
+VH4806,Car,Ol@,Electric#
+VH4807,Auto,OLA,Electric@
+VH4808,BIKE,Uber!,Diesel!
+VH4809,AUTO,Ola!,Diesel  
+VH4810,Auto,R@pido,Diesel
+VH4811,Auto#,Ol@,Diesel
+VH4812,Auto  ,UBER,ELECTRIC
+VH4813,Car@,Rapido!,Petrol@
+VH4814,Bike  ,Uber#,Petrol@
+VH4815,Bike@,Ola@,Diesel
+VH4816,Auto@,R@pido,Petrol
+VH4817,Car#,Uber  ,electric
+VH4818,AUTO,Rapido#,Diesel  
+VH4819,Bike@,Rapido,diesel
+VH4820,Car#,Ola  ,Petrol#
+VH4821,Auto!,Ola!,DIESEL
+VH4822,Bike#,UBER,Electric
+VH4823,Car!,R@pido,Petrol@
+VH4824,C@r,rapido,petrol
+VH4825,bike,R@pido,Petrol
+VH4826,Bike!,OLA,Petrol#
+VH4827,Auto!,Uber  ,Electric!
+VH4828,Auto#,Ol@,Petrol
+VH4829,CAR,Rapido#,electric
+VH4830,Bike  ,Ol@,diesel
+VH4831,Auto  ,Rapido  ,Petrol
+VH4832,Bike,RAPIDO,PETROL
+VH4833,Bike!,Uber,diesel
+VH4834,Bike#,Ola#,Electric@
+VH4835,BIKE,Uber#,petrol
+VH4836,auto,Uber@,Electric!
+VH4837,Auto,Uber,Petrol#
+VH4838,Auto,Uber#,Petrol@
+VH4839,auto,Uber  ,Electric!
+VH4840,Car@,Ol@,Petrol@
+VH4841,Bike#,Ola,Petrol
+VH4842,bike,Rapido!,Petrol
+VH4843,Auto!,Rapido  ,Petrol!
+VH4844,Car!,uber,electric
+VH4845,Car  ,Uber#,petrol
+VH4846,Auto!,RAPIDO,Electric
+VH4847,CAR,Rapido,Electric@
+VH4848,Bike!,Rapido#,Electric@
+VH4849,Bike!,Ola!,Electric
+VH4850,Car,ola,petrol
+VH4851,auto,Rapido@,Petrol!
+VH4852,Car#,Uber@,diesel
+VH4853,Car@,RAPIDO,diesel
+VH4854,Auto!,Uber!,Diesel#
+VH4855,CAR,uber,Petrol
+VH4856,C@r,Uber#,Electric
+VH4857,C@r,Uber  ,ELECTRIC
+VH4858,Bike!,Ola!,petrol
+VH4859,Auto#,Uber  ,Electric
+VH4860,Car@,Rapido  ,Electric@
+VH4861,BIKE,Rapido#,Electric  
+VH4862,Bike@,Uber  ,DIESEL
+VH4863,Bike!,Ola  ,petrol
+VH4864,C@r,Ola!,Electric#
+VH4865,Bike,Uber@,petrol
+VH4866,Car@,Uber,DIESEL
+VH4867,Auto,Ola  ,Diesel#
+VH4868,Car@,Rapido!,Diesel!
+VH4869,AUTO,Ola!,Petrol@
+VH4870,auto,rapido,petrol
+VH4871,Car!,Ola,Diesel!
+VH4872,AUTO,Uber,Electric@
+VH4873,Auto!,rapido,Diesel
+VH4874,Bike#,uber,Petrol!
+VH4875,Auto!,Rapido@,Petrol!
+VH4876,Car#,Rapido!,Petrol  
+VH4877,AUTO,Ola@,ELECTRIC
+VH4878,Car!,ola,Electric#
+VH4879,bike,Ola!,Electric#
+VH4880,BIKE,Ola  ,petrol
+VH4881,Auto@,Ola  ,ELECTRIC
+VH4882,BIKE,Rapido,ELECTRIC
+VH4883,Bike,Uber,Electric
+VH4884,Car@,Ola@,Diesel
+VH4885,Auto@,Rapido  ,Electric@
+VH4886,Auto  ,uber,Electric!
+VH4887,AUTO,Ola#,Petrol#
+VH4888,Bike  ,Ola!,Petrol!
+VH4889,Auto!,Ola  ,Electric!
+VH4890,Auto,Ola#,Petrol
+VH4891,Bike,rapido,petrol
+VH4892,Auto,Uber,Petrol
+VH4893,Bike,Ol@,PETROL
+VH4894,car,Ola  ,Petrol
+VH4895,Auto  ,Ola@,Electric@
+VH4896,bike,Uber  ,Diesel@
+VH4897,Auto!,uber,Petrol
+VH4898,bike,Rapido#,Electric
+VH4899,C@r,Rapido!,Electric#
+VH4900,Auto@,Uber@,diesel
+VH4901,Bike  ,RAPIDO,Diesel
+VH4902,Bike,Ola@,Diesel
+VH4903,Bike  ,UBER,Petrol@
+VH4904,Bike!,Ol@,Electric!
+VH4905,C@r,R@pido,Petrol
+VH4906,Car@,Ola!,Diesel!
+VH4907,bike,Uber,diesel
+VH4908,Auto@,Uber,Petrol
+VH4909,Car  ,Uber@,PETROL
+VH4910,CAR,Rapido,Petrol!
+VH4911,Bike#,Ola#,Diesel
+VH4912,Car,Rapido,Diesel
+VH4913,AUTO,Ola,Electric#
+VH4914,Auto  ,Uber@,Petrol
+VH4915,Car@,Rapido#,Petrol#
+VH4916,car,Uber@,Petrol
+VH4917,Car@,uber,Electric  
+VH4918,Car  ,rapido,Electric
+VH4919,Car@,Rapido,DIESEL
+VH4920,Car,Ol@,PETROL
+VH4921,BIKE,Uber  ,Electric
+VH4922,Car  ,uber,petrol
+VH4923,Bike#,Rapido@,Petrol  
+VH4924,car,Rapido#,DIESEL
+VH4925,Car!,Rapido  ,Electric!
+VH4926,Auto,Ol@,Petrol
+VH4927,Auto  ,Rapido@,diesel
+VH4928,car,Uber!,DIESEL
+VH4929,Car!,Rapido!,Electric
+VH4930,Car@,Uber#,Petrol@
+VH4931,Bike,Rapido#,diesel
+VH4932,Auto!,Rapido#,Petrol
+VH4933,Auto#,Ola!,diesel
+VH4934,bike,Rapido,Diesel@
+VH4935,Car@,OLA,PETROL
+VH4936,Auto,Uber  ,Electric  
+VH4937,Bike#,Uber!,Petrol@
+VH4938,Car#,Ola  ,electric
+VH4939,BIKE,rapido,ELECTRIC
+VH4940,Auto  ,UBER,Petrol!
+VH4941,Auto  ,Ola#,Electric
+VH4942,auto,Uber@,Petrol  
+VH4943,Bike#,R@pido,diesel
+VH4944,Auto  ,Rapido,Petrol
+VH4945,auto,Ola#,Electric  
+VH4946,Car,OLA,Diesel#
+VH4947,Auto,Uber  ,DIESEL
+VH4948,Bike#,Rapido  ,Electric  
+VH4949,Car  ,Ola#,Diesel!
+VH4950,Car#,Ola#,petrol
+VH4951,Car,Rapido@,Petrol
+VH4952,car,Ola!,PETROL
+VH4953,car,Ola  ,Petrol
+VH4954,Auto!,Uber,Electric#
+VH4955,Bike@,Uber!,ELECTRIC
+VH4956,Auto  ,OLA,Electric#
+VH4957,Car  ,Rapido,Diesel!
+VH4958,Bike#,Ol@,Electric#
+VH4959,Car  ,Uber,Diesel@
+VH4960,car,Uber!,Electric#
+VH4961,car,UBER,diesel
+VH4962,Bike,R@pido,Electric!
+VH4963,Bike  ,Uber#,Petrol
+VH4964,Bike  ,Ola,Electric!
+VH4965,auto,Rapido#,Electric
+VH4966,Bike#,RAPIDO,DIESEL
+VH4967,CAR,Rapido,Diesel
+VH4968,Bike@,Ola  ,Petrol
+VH4969,Bike  ,Uber  ,Diesel!
+VH4970,Bike!,Uber@,Petrol#
+VH4971,Bike,Ola,Petrol@
+VH4972,Bike!,Uber,DIESEL
+VH4973,Car,ola,Diesel
+VH4974,Car!,Uber@,DIESEL
+VH4975,Auto,uber,Petrol
+VH4976,BIKE,UBER,Electric
+VH4977,Bike@,Ola,electric
+VH4978,auto,ola,Petrol
+VH4979,Auto  ,rapido,electric
+VH4980,Bike@,R@pido,Petrol
+VH4981,Auto#,Ola@,Diesel#
+VH4982,Auto@,Rapido#,Electric!
+VH4983,Car#,Ola#,Diesel
+VH4984,Car#,ola,Electric#
+VH4985,Auto#,Ola  ,Electric
+VH4986,Car  ,Uber  ,Petrol
+VH4987,Bike#,Uber,Petrol@
+VH4988,CAR,Uber  ,Electric  
+VH4989,Auto!,OLA,electric
+VH4990,Auto,Rapido,Petrol#
+VH4991,Auto!,Uber,Electric@
+VH4992,BIKE,Uber,Diesel!
+VH4993,auto,Uber!,Electric!
+VH4994,C@r,Uber,Electric!
+VH4995,Bike#,Rapido,Diesel#
+VH4996,Auto  ,R@pido,Petrol@
+VH4997,Car@,Uber@,petrol
+VH4998,Auto,Uber,Diesel@
+VH4999,Auto  ,Ola#,Petrol#
+VH5000,Bike  ,Uber,Petrol!
+VH5001,AUTO,Uber,Electric
+VH5002,Auto!,UBER,Diesel
+VH5003,Car!,Ol@,Electric
+VH5004,AUTO,Ola#,Diesel#
+VH5005,Car  ,Rapido,Electric!
+VH5006,Bike#,Rapido#,Electric!
+VH5007,car,RAPIDO,Petrol
+VH5008,BIKE,Ola#,Electric  
+VH5009,Car@,Rapido,PETROL
+VH5010,Bike@,RAPIDO,Electric@
+VH5011,Car#,Ola!,DIESEL
+VH5012,Bike@,Ola@,Petrol
+VH5013,Car@,OLA,Diesel#
+VH5014,car,Rapido#,petrol
+VH5015,Auto!,Uber  ,petrol
+VH5016,Bike,UBER,Petrol!
+VH5017,AUTO,Rapido#,Diesel@
+VH5018,Car,Rapido,PETROL
+VH5019,Auto!,Rapido#,Electric@
+VH5020,Car!,Ola#,Petrol  
+VH5021,Bike,Ola#,Electric  
+VH5022,Bike!,RAPIDO,Electric
+VH5023,Bike!,Rapido,Petrol!
+VH5024,Bike  ,Uber  ,Diesel
+VH5025,Bike,RAPIDO,diesel
+VH5026,auto,Rapido!,Diesel  
+VH5027,bike,Ol@,Petrol#
+VH5028,car,Uber  ,Petrol@
+VH5029,Auto,Uber,DIESEL
+VH5030,Auto,Ola,Petrol
+VH5031,C@r,Ol@,Diesel
+VH5032,Bike,Uber#,Diesel
+VH5033,Auto,Ola@,Diesel
+VH5034,Auto@,Rapido#,DIESEL
+VH5035,Bike!,uber,Electric#
+VH5036,Bike,Uber#,Petrol  
+VH5037,CAR,Rapido!,Electric  
+VH5038,AUTO,Ola@,Electric
+VH5039,Auto,uber,Diesel
+VH5040,Bike!,Ola  ,diesel
+VH5041,BIKE,R@pido,Petrol
+VH5042,Car!,Ola,Electric!
+VH5043,AUTO,RAPIDO,Diesel  
+VH5044,Auto  ,Rapido#,petrol
+VH5045,Bike#,Uber  ,Diesel#
+VH5046,Auto,Uber!,Petrol  
+VH5047,Car  ,Ola@,PETROL
+VH5048,Car  ,R@pido,Diesel
+VH5049,Auto#,Ola  ,Diesel
+VH5050,Bike!,Ola!,Diesel@
+VH5051,Bike#,Rapido#,Electric!
+VH5052,Car  ,Ola,Electric
+VH5053,AUTO,Rapido#,Diesel  
+VH5054,Auto@,uber,Diesel
+VH5055,Car!,Ola!,Petrol  
+VH5056,Car!,Uber#,Diesel
+VH5057,Car@,Uber  ,Electric  
+VH5058,AUTO,Rapido,Petrol  
+VH5059,Auto#,Uber  ,Petrol!
+VH5060,Auto,Ola#,diesel
+VH5061,BIKE,Uber  ,DIESEL
+VH5062,BIKE,Ola!,Petrol
+VH5063,Car!,Ola,DIESEL
+VH5064,Bike!,Rapido  ,Electric#
+VH5065,Auto#,Uber#,Electric#
+VH5066,AUTO,R@pido,Electric
+VH5067,Bike,Uber@,Electric!
+VH5068,Car  ,RAPIDO,Electric#
+VH5069,C@r,Rapido#,Diesel
+VH5070,Car#,Uber,ELECTRIC
+VH5071,Auto#,Uber  ,ELECTRIC
+VH5072,Auto  ,Ola#,Diesel@
+VH5073,BIKE,UBER,Electric
+VH5074,bike,OLA,Diesel#
+VH5075,Bike,Uber!,Diesel
+VH5076,Bike@,OLA,Petrol
+VH5077,Car,OLA,Petrol!
+VH5078,Auto,Rapido@,Electric#
+VH5079,Auto#,Ola!,Electric
+VH5080,CAR,Rapido!,Petrol@
+VH5081,Auto,Rapido!,Electric
+VH5082,Bike  ,Uber!,Electric  
+VH5083,Bike,Ola!,Petrol
+VH5084,bike,R@pido,Petrol#
+VH5085,Car,OLA,ELECTRIC
+VH5086,car,RAPIDO,Diesel#
+VH5087,Bike@,ola,Electric#
+VH5088,Car,UBER,Diesel  
+VH5089,BIKE,Ola,Electric
+VH5090,Auto@,Rapido@,ELECTRIC
+VH5091,Auto@,RAPIDO,Petrol#
+VH5092,bike,Ola,Petrol#
+VH5093,car,rapido,Electric  
+VH5094,Auto@,Uber,petrol
+VH5095,Car@,Ola#,Petrol!
+VH5096,Car  ,rapido,Diesel@
+VH5097,Bike!,Rapido@,Petrol
+VH5098,Car@,Uber,Electric
+VH5099,Bike@,Rapido#,petrol
+VH5100,Auto,Rapido,electric
+VH5101,bike,Uber  ,DIESEL
+VH5102,Bike,Ola!,Petrol@
+VH5103,Auto@,Rapido,PETROL
+VH5104,Bike  ,UBER,Diesel  
+VH5105,Car!,Uber,Diesel#
+VH5106,Auto,Uber,Diesel
+VH5107,BIKE,Ola,Diesel
+VH5108,BIKE,Uber@,DIESEL
+VH5109,Car@,Ola,Petrol
+VH5110,Auto@,Uber,Petrol#
+VH5111,Bike@,UBER,petrol
+VH5112,Auto  ,Ola#,Electric
+VH5113,CAR,Ola  ,Electric  
+VH5114,Auto!,Uber#,Electric@
+VH5115,BIKE,Rapido@,ELECTRIC
+VH5116,Auto!,Uber!,PETROL
+VH5117,Car,Rapido#,PETROL
+VH5118,bike,Uber,Petrol
+VH5119,auto,Ola,Electric@
+VH5120,Auto,uber,Petrol#
+VH5121,Car@,rapido,Diesel#
+VH5122,Auto@,Uber,Diesel
+VH5123,Bike  ,UBER,Electric  
+VH5124,Auto  ,Uber@,Diesel
+VH5125,Bike,Ola@,petrol
+VH5126,auto,Ola!,Diesel
+VH5127,BIKE,Uber!,petrol
+VH5128,Car#,Uber,Diesel#
+VH5129,Car#,Ola,Petrol@
+VH5130,bike,Ola!,Electric  
+VH5131,CAR,RAPIDO,Petrol
+VH5132,Bike  ,Rapido!,Petrol@
+VH5133,Auto,Ola#,PETROL
+VH5134,CAR,ola,petrol
+VH5135,C@r,rapido,Diesel
+VH5136,BIKE,rapido,Electric@
+VH5137,Car!,rapido,Electric#
+VH5138,C@r,rapido,ELECTRIC
+VH5139,Bike,Uber#,Petrol  
+VH5140,Bike#,RAPIDO,Electric#
+VH5141,Car#,Ola  ,Electric@
+VH5142,Car#,OLA,Electric
+VH5143,Car#,uber,Electric
+VH5144,CAR,UBER,Diesel
+VH5145,Bike,OLA,Diesel
+VH5146,Bike#,Ola!,PETROL
+VH5147,Bike@,R@pido,Petrol@
+VH5148,Auto#,Ola!,ELECTRIC
+VH5149,Car@,Uber,Diesel  
+VH5150,bike,Rapido  ,Petrol
+VH5151,Bike,uber,DIESEL
+VH5152,CAR,R@pido,Diesel
+VH5153,Auto  ,uber,Petrol@
+VH5154,Car!,Uber  ,Electric  
+VH5155,Auto#,ola,DIESEL
+VH5156,Auto,Uber@,Diesel#
+VH5157,Car  ,Uber!,Electric
+VH5158,auto,Rapido,PETROL
+VH5159,Auto  ,Uber,Electric#
+VH5160,Bike!,Ol@,diesel
+VH5161,Car@,Ola@,petrol
+VH5162,Bike,Rapido@,Diesel
+VH5163,Bike@,Ol@,Petrol!
+VH5164,Bike  ,uber,Petrol  
+VH5165,auto,Rapido#,Diesel
+VH5166,Bike  ,Rapido#,Electric!
+VH5167,bike,rapido,Diesel  
+VH5168,Car@,Ol@,Diesel#
+VH5169,Bike,Rapido,petrol
+VH5170,Bike  ,rapido,Diesel
+VH5171,CAR,Ola  ,Petrol  
+VH5172,Car@,Uber,Diesel#
+VH5173,Bike@,Ola!,Diesel@
+VH5174,car,Uber!,Diesel  
+VH5175,Auto,Rapido#,diesel
+VH5176,Bike,Ola,Petrol
+VH5177,Car@,R@pido,Electric#
+VH5178,Car,Ol@,Diesel  
+VH5179,Auto  ,rapido,electric
+VH5180,Auto  ,RAPIDO,Diesel
+VH5181,Car@,RAPIDO,ELECTRIC
+VH5182,Bike#,Uber#,Petrol@
+VH5183,C@r,Ola,Diesel
+VH5184,bike,uber,Petrol!
+VH5185,Bike!,ola,Diesel@
+VH5186,C@r,Ola  ,Petrol
+VH5187,Car@,Rapido!,Electric
+VH5188,Bike,uber,petrol
+VH5189,car,Uber,Petrol
+VH5190,Bike,Rapido  ,Electric
+VH5191,Bike#,Ola@,Diesel#
+VH5192,Car#,Rapido@,Diesel#
+VH5193,car,Rapido!,Petrol
+VH5194,CAR,Ola#,Diesel#
+VH5195,Bike#,Ola,Electric!
+VH5196,AUTO,Ola,Diesel#
+VH5197,Auto!,Rapido  ,Diesel!
+VH5198,CAR,OLA,Petrol@
+VH5199,Bike!,ola,diesel
+VH5200,BIKE,Uber  ,Petrol  
+VH5201,Car,Rapido!,Petrol#
+VH5202,Auto@,Ola,DIESEL
+VH5203,car,Uber,Diesel#
+VH5204,Auto@,rapido,Diesel  
+VH5205,Car@,RAPIDO,Diesel!
+VH5206,Car#,R@pido,Diesel
+VH5207,Car#,Rapido,Petrol#
+VH5208,auto,RAPIDO,Petrol
+VH5209,Car!,UBER,ELECTRIC
+VH5210,Car  ,OLA,Petrol  
+VH5211,BIKE,OLA,Diesel
+VH5212,Auto  ,Rapido,Diesel
+VH5213,AUTO,Ola  ,Electric
+VH5214,Bike@,Rapido@,Electric@
+VH5215,Auto@,RAPIDO,Petrol  
+VH5216,Auto,Uber,ELECTRIC
+VH5217,Auto#,RAPIDO,Diesel
+VH5218,BIKE,Ola  ,Diesel#
+VH5219,Auto,R@pido,Diesel#
+VH5220,Car  ,Rapido#,Diesel@
+VH5221,Bike@,Rapido,Petrol  
+VH5222,Auto!,Uber  ,Diesel@
+VH5223,Bike!,Rapido#,Electric@
+VH5224,Auto#,ola,Electric#
+VH5225,Bike#,Uber,Electric  
+VH5226,Bike!,Rapido  ,Diesel
+VH5227,Bike,Uber@,Electric!
+VH5228,Bike,Ola  ,Diesel#
+VH5229,Bike,OLA,PETROL
+VH5230,Bike,UBER,DIESEL
+VH5231,Car!,Uber,Petrol!
+VH5232,Bike!,Uber,ELECTRIC
+VH5233,Bike  ,R@pido,Diesel#
+VH5234,AUTO,OLA,Electric
+VH5235,BIKE,R@pido,Petrol
+VH5236,Bike#,OLA,Petrol
+VH5237,AUTO,ola,Diesel@
+VH5238,Car#,Rapido,Petrol  
+VH5239,Car  ,Uber  ,Diesel
+VH5240,Auto  ,UBER,Petrol
+VH5241,Bike#,rapido,Electric!
+VH5242,Auto,uber,Electric  
+VH5243,BIKE,OLA,Diesel  
+VH5244,Auto@,Rapido!,petrol
+VH5245,BIKE,Ola!,Petrol#
+VH5246,Bike#,UBER,PETROL
+VH5247,Auto@,RAPIDO,Diesel  
+VH5248,Bike#,Rapido@,Diesel#
+VH5249,Bike@,Ola!,Electric
+VH5250,Auto@,ola,Electric#
+VH5251,Car  ,OLA,Electric
+VH5252,Bike,Ola@,Diesel@
+VH5253,Auto!,Rapido  ,Electric#
+VH5254,Bike@,Uber!,Diesel
+VH5255,Car,Ola#,Diesel!
+VH5256,Auto!,Ola  ,Electric
+VH5257,C@r,Uber,Electric
+VH5258,Bike#,Ola  ,DIESEL
+VH5259,Bike  ,Uber,Diesel#
+VH5260,Auto  ,UBER,PETROL
+VH5261,bike,Uber,Electric  
+VH5262,Bike!,Ola  ,Electric@
+VH5263,CAR,RAPIDO,Electric@
+VH5264,Auto  ,Rapido!,Electric#
+VH5265,Bike!,Ola,DIESEL
+VH5266,Bike,Rapido  ,Petrol
+VH5267,Car!,Ola#,Electric@
+VH5268,CAR,RAPIDO,Diesel@
+VH5269,BIKE,Ola,Petrol#
+VH5270,Auto,Rapido,Electric
+VH5271,Car,Uber,Electric
+VH5272,bike,Uber@,electric
+VH5273,Car,RAPIDO,Diesel@
+VH5274,Auto#,Uber,Diesel
+VH5275,Bike  ,Uber  ,Electric@
+VH5276,Auto@,Rapido!,Diesel
+VH5277,CAR,Rapido#,Electric#
+VH5278,BIKE,Rapido@,Electric@
+VH5279,Car#,Rapido#,Electric@
+VH5280,Car!,UBER,Electric
+VH5281,BIKE,RAPIDO,electric
+VH5282,CAR,Uber,Petrol
+VH5283,Bike,Ol@,Electric@
+VH5284,Auto,Ola  ,Diesel#
+VH5285,Auto#,Uber!,Diesel
+VH5286,Car#,Rapido,Petrol#
+VH5287,car,UBER,Petrol!
+VH5288,Car!,OLA,Electric!
+VH5289,Auto,Uber#,Electric
+VH5290,Bike,Ola!,Petrol!
+VH5291,Bike  ,Uber  ,Diesel  
+VH5292,CAR,Ola  ,ELECTRIC
+VH5293,Auto#,Uber,Diesel#
+VH5294,Bike#,Rapido  ,diesel
+VH5295,Car!,Uber,Electric!
+VH5296,car,Uber,Electric#
+VH5297,Bike#,Uber@,diesel
+VH5298,Car,RAPIDO,Diesel#
+VH5299,Auto!,Uber  ,Petrol#
+VH5300,Car,OLA,Electric#
+VH5301,Car!,Rapido,Petrol!
+VH5302,Bike#,Ola@,Petrol@
+VH5303,Bike,Uber,Diesel@
+VH5304,Car@,Ola  ,Electric
+VH5305,BIKE,Ola@,Petrol
+VH5306,Auto,Ola!,Petrol
+VH5307,Auto  ,Uber!,Diesel!
+VH5308,Auto!,UBER,Diesel!
+VH5309,Bike!,uber,Diesel  
+VH5310,auto,Uber  ,Electric!
+VH5311,Bike@,Rapido@,Petrol
+VH5312,Bike!,Ol@,Electric  
+VH5313,Bike@,Uber,Electric
+VH5314,Car@,OLA,Diesel@
+VH5315,Auto#,Rapido#,Electric#
+VH5316,Auto  ,Uber#,Petrol
+VH5317,Auto!,Uber  ,Electric  
+VH5318,Car@,Rapido#,Petrol  
+VH5319,Bike!,Ola#,DIESEL
+VH5320,Auto  ,Uber#,electric
+VH5321,car,Uber  ,DIESEL
+VH5322,Bike  ,Ola  ,Electric#
+VH5323,Bike  ,Uber@,Electric!
+VH5324,bike,RAPIDO,Electric!
+VH5325,Auto!,R@pido,Diesel@
+VH5326,Car@,Ola  ,Diesel!
+VH5327,Car,Rapido#,petrol
+VH5328,Car  ,R@pido,PETROL
+VH5329,Bike!,Ola,Electric  
+VH5330,Bike,Uber,Petrol  
+VH5331,C@r,Uber#,diesel
+VH5332,BIKE,Ol@,Diesel
+VH5333,BIKE,Rapido#,Diesel!
+VH5334,Auto,UBER,Electric!
+VH5335,AUTO,Rapido@,Diesel#
+VH5336,auto,Rapido,Petrol@
+VH5337,Bike,Ola  ,Diesel  
+VH5338,Auto,Uber#,Electric@
+VH5339,AUTO,Uber  ,diesel
+VH5340,Auto!,RAPIDO,Electric
+VH5341,BIKE,Rapido@,Electric@
+VH5342,Auto!,RAPIDO,Electric#
+VH5343,Auto#,Ola@,Petrol#
+VH5344,Bike!,Uber,Electric
+VH5345,Bike!,UBER,Petrol!
+VH5346,Bike!,Rapido@,Electric@
+VH5347,Bike!,Ola!,Diesel  
+VH5348,Car,Rapido!,PETROL
+VH5349,Car@,Uber  ,Petrol!
+VH5350,Bike  ,Ola@,Diesel  
+VH5351,Bike@,Uber!,Petrol!
+VH5352,Car,Rapido!,Diesel#
+VH5353,Auto#,Uber@,Diesel  
+VH5354,Auto#,Uber@,ELECTRIC
+VH5355,bike,Ola@,Diesel
+VH5356,auto,Rapido#,Electric@
+VH5357,Car!,Uber!,diesel
+VH5358,auto,ola,Petrol  
+VH5359,Bike!,OLA,Diesel!
+VH5360,Car!,rapido,Petrol#
+VH5361,Auto  ,Uber,DIESEL
+VH5362,AUTO,ola,Petrol@
+VH5363,Auto#,Rapido@,petrol
+VH5364,Car,Uber,Diesel
+VH5365,Auto@,Uber  ,Petrol@
+VH5366,Car!,Ola  ,petrol
+VH5367,Bike#,UBER,Petrol#
+VH5368,car,Rapido@,Electric
+VH5369,Car!,Uber@,Electric  
+VH5370,Auto@,Rapido#,petrol
+VH5371,Auto  ,Ola!,diesel
+VH5372,Auto#,Rapido  ,electric
+VH5373,C@r,Ola!,petrol
+VH5374,Car#,Uber,petrol
+VH5375,C@r,Rapido#,Petrol  
+VH5376,Car,Rapido@,PETROL
+VH5377,Auto#,RAPIDO,Electric
+VH5378,Bike!,uber,Electric@
+VH5379,Auto  ,Ola,Diesel@
+VH5380,Bike#,Rapido  ,Diesel
+VH5381,Bike,R@pido,Diesel  
+VH5382,Auto  ,Ola@,Petrol  
+VH5383,Car!,RAPIDO,ELECTRIC
+VH5384,bike,Uber!,Diesel
+VH5385,Auto@,Rapido!,Diesel#
+VH5386,Bike,Uber!,PETROL
+VH5387,Car  ,UBER,Electric
+VH5388,bike,OLA,Electric#
+VH5389,Bike#,Rapido@,Electric
+VH5390,auto,Rapido!,Electric!
+VH5391,Car  ,rapido,Electric@
+VH5392,Car,Ola@,Electric  
+VH5393,Auto#,OLA,ELECTRIC
+VH5394,Bike#,R@pido,Electric
+VH5395,C@r,Uber  ,Petrol
+VH5396,Car!,Uber,PETROL
+VH5397,BIKE,Ol@,Electric
+VH5398,Bike  ,OLA,ELECTRIC
+VH5399,BIKE,rapido,Diesel
+VH5400,Car  ,Rapido  ,Petrol#
+VH5401,Car#,RAPIDO,diesel
+VH5402,car,Ola,PETROL
+VH5403,Bike,Ola,DIESEL
+VH5404,bike,Ol@,Diesel@
+VH5405,Auto  ,Uber#,Electric@
+VH5406,Auto,Uber#,Petrol#
+VH5407,bike,Uber@,Diesel!
+VH5408,Car  ,Rapido#,ELECTRIC
+VH5409,auto,ola,DIESEL
+VH5410,Auto  ,Rapido#,Diesel!
+VH5411,Auto!,Uber,Electric  
+VH5412,Bike  ,ola,Diesel@
+VH5413,Bike#,Rapido!,Petrol!
+VH5414,Auto,Rapido#,Petrol@
+VH5415,Auto#,rapido,Electric@
+VH5416,Car#,R@pido,Petrol
+VH5417,C@r,Uber#,Petrol@
+VH5418,Car@,Ol@,Electric#
+VH5419,CAR,Uber,PETROL
+VH5420,auto,Rapido#,Petrol@
+VH5421,Bike,rapido,Petrol@
+VH5422,Bike  ,Uber,Electric@
+VH5423,Bike  ,Ola!,DIESEL
+VH5424,Auto#,Ol@,Electric
+VH5425,Auto,Ola@,Diesel@
+VH5426,auto,Rapido#,Diesel
+VH5427,Bike  ,Ola#,Diesel@
+VH5428,AUTO,OLA,Diesel#
+VH5429,car,UBER,Electric#
+VH5430,Car  ,ola,Petrol!
+VH5431,Auto#,Rapido#,Diesel
+VH5432,Auto,Ola#,PETROL
+VH5433,car,Uber,Electric  
+VH5434,AUTO,Ola@,Diesel#
+VH5435,Car!,Rapido@,Electric#
+VH5436,Auto#,R@pido,diesel
+VH5437,Auto!,Uber!,Electric#
+VH5438,Bike#,Rapido@,Electric#
+VH5439,Car@,Uber!,electric
+VH5440,Auto#,Uber,ELECTRIC
+VH5441,Car!,ola,Electric!
+VH5442,Auto#,Ol@,electric
+VH5443,Car!,Ola#,Electric
+VH5444,Bike@,Uber,Electric@
+VH5445,Auto,uber,Electric
+VH5446,Car,Ol@,Petrol@
+VH5447,auto,OLA,Diesel
+VH5448,Bike@,RAPIDO,Diesel  
+VH5449,auto,Rapido  ,Diesel  
+VH5450,Auto@,Rapido  ,PETROL
+VH5451,Auto,Ola#,Diesel!
+VH5452,Bike#,Ola!,Petrol
+VH5453,BIKE,rapido,Diesel
+VH5454,Bike,Ola,ELECTRIC
+VH5455,Bike,Uber#,electric
+VH5456,car,Uber,Electric
+VH5457,auto,Uber  ,Diesel@
+VH5458,Bike#,UBER,Petrol!
+VH5459,BIKE,uber,Electric@
+VH5460,Car,Ola,Diesel  
+VH5461,Auto,R@pido,DIESEL
+VH5462,Auto!,Ola#,DIESEL
+VH5463,Car,R@pido,petrol
+VH5464,Bike#,Ola@,Petrol!
+VH5465,Bike@,Rapido@,Petrol
+VH5466,Car  ,UBER,Electric
+VH5467,Bike  ,rapido,Diesel
+VH5468,bike,Rapido!,Electric
+VH5469,auto,RAPIDO,Electric
+VH5470,Bike,Rapido,Diesel#
+VH5471,Auto,UBER,Electric@
+VH5472,Car#,Uber!,electric
+VH5473,Auto#,UBER,Electric
+VH5474,Bike!,ola,PETROL
+VH5475,bike,Uber,PETROL
+VH5476,Auto@,OLA,Diesel
+VH5477,auto,Rapido#,Diesel#
+VH5478,Car  ,Rapido@,DIESEL
+VH5479,Bike,Rapido  ,Diesel  
+VH5480,Auto#,Uber!,Electric
+VH5481,Auto,RAPIDO,Diesel!
+VH5482,BIKE,R@pido,diesel
+VH5483,CAR,Uber@,Electric
+VH5484,Auto,OLA,Diesel@
+VH5485,Car,Ola#,Petrol#
+VH5486,Bike,Uber!,Electric!
+VH5487,BIKE,Ola@,petrol
+VH5488,car,OLA,Petrol#
+VH5489,BIKE,OLA,Diesel!
+VH5490,Bike,Uber  ,Electric!
+VH5491,Auto!,Ola,Petrol
+VH5492,Car#,OLA,Electric@
+VH5493,Auto!,Uber#,Diesel
+VH5494,AUTO,ola,Diesel#
+VH5495,Auto  ,Ola#,diesel
+VH5496,Bike!,Ola@,PETROL
+VH5497,C@r,Ola@,Electric@
+VH5498,Car  ,Uber,DIESEL
+VH5499,bike,UBER,Diesel  
+VH5500,BIKE,Uber@,Electric@
+VH5501,Bike  ,Rapido@,diesel
+VH5502,Car#,ola,Petrol  
+VH5503,Bike,Rapido@,Diesel
+VH5504,Bike@,R@pido,Diesel@
+VH5505,Auto@,Uber#,Diesel  
+VH5506,Car@,Uber!,Electric@
+VH5507,bike,uber,Electric
+VH5508,BIKE,Ola#,Petrol@
+VH5509,AUTO,Rapido!,petrol
+VH5510,Auto@,Rapido  ,petrol
+VH5511,auto,UBER,electric
+VH5512,car,ola,Electric#
+VH5513,car,Rapido,Diesel@
+VH5514,Auto,OLA,Petrol  
+VH5515,Auto,Uber@,Petrol!
+VH5516,Auto#,Rapido!,Petrol
+VH5517,AUTO,OLA,petrol
+VH5518,Car#,Ola#,PETROL
+VH5519,Auto  ,Ol@,Petrol@
+VH5520,auto,Uber@,ELECTRIC
+VH5521,Car,UBER,Petrol
+VH5522,auto,Uber#,electric
+VH5523,Auto#,uber,Diesel  
+VH5524,Bike  ,Uber#,Diesel#
+VH5525,Auto#,Uber,Diesel@
+VH5526,Bike,Ol@,Petrol
+VH5527,Auto#,Uber  ,diesel
+VH5528,Auto#,RAPIDO,Electric
+VH5529,Auto!,rapido,electric
+VH5530,C@r,Rapido!,Electric  
+VH5531,BIKE,Uber!,Petrol  
+VH5532,Bike  ,Uber!,Electric
+VH5533,Car#,UBER,diesel
+VH5534,Bike,ola,Petrol  
+VH5535,auto,uber,DIESEL
+VH5536,Car,Rapido,Petrol  
+VH5537,Auto  ,Rapido#,Diesel  
+VH5538,C@r,Uber@,Electric#
+VH5539,Car!,uber,Electric!
+VH5540,Auto@,Rapido#,Petrol
+VH5541,Bike!,Uber,Electric@
+VH5542,AUTO,Ola  ,DIESEL
+VH5543,Car@,OLA,Electric
+VH5544,Car,Rapido,electric
+VH5545,AUTO,Rapido  ,Petrol
+VH5546,Bike,Ola  ,Petrol!
+VH5547,Auto#,Rapido,Electric  
+VH5548,Bike!,rapido,Diesel
+VH5549,Bike#,RAPIDO,Diesel  
+VH5550,Car@,Rapido!,Petrol  
+VH5551,Bike,Uber,Petrol#
+VH5552,Auto,R@pido,Electric
+VH5553,Auto#,rapido,Electric!
+VH5554,Car  ,Rapido@,PETROL
+VH5555,Car!,UBER,Petrol!
+VH5556,Auto,Ola#,Electric@
+VH5557,Auto  ,Ola  ,Diesel#
+VH5558,Bike#,Uber@,Petrol#
+VH5559,C@r,Ola@,Electric!
+VH5560,auto,Uber  ,Electric
+VH5561,Auto,RAPIDO,Electric@
+VH5562,Auto,Rapido  ,Diesel@
+VH5563,CAR,Uber#,Petrol  
+VH5564,BIKE,Rapido#,Petrol#
+VH5565,Auto!,Uber!,Electric@
+VH5566,Auto#,Uber@,Diesel
+VH5567,Car#,Uber!,Electric@
+VH5568,Car,Uber!,Petrol@
+VH5569,Car  ,ola,Petrol#
+VH5570,bike,Rapido,DIESEL
+VH5571,Bike,Ola,Diesel  
+VH5572,Bike@,Rapido@,Diesel
+VH5573,Car  ,Ola!,electric
+VH5574,Car,Uber,diesel
+VH5575,AUTO,Uber!,diesel
+VH5576,BIKE,Ola,Petrol@
+VH5577,Auto!,Rapido@,Diesel@
+VH5578,bike,R@pido,Electric  
+VH5579,Car#,ola,Electric
+VH5580,Auto,Rapido,Diesel
+VH5581,AUTO,Ola#,Petrol!
+VH5582,Bike#,Rapido#,Petrol  
+VH5583,Bike,Ola#,electric
+VH5584,Bike@,OLA,Petrol
+VH5585,Bike!,Uber#,Diesel@
+VH5586,Auto!,Ol@,Diesel  
+VH5587,Car@,RAPIDO,Petrol!
+VH5588,Bike  ,uber,Petrol
+VH5589,Auto!,Uber#,Diesel!
+VH5590,car,Ola!,PETROL
+VH5591,Auto,rapido,Petrol#
+VH5592,Auto,RAPIDO,Petrol@
+VH5593,Car,Ola@,petrol
+VH5594,BIKE,Ola#,Electric!
+VH5595,Bike,Uber  ,Electric#
+VH5596,bike,OLA,petrol
+VH5597,Car@,Uber!,Electric#
+VH5598,car,Ol@,petrol
+VH5599,Car#,rapido,DIESEL
+VH5600,Car#,Ola#,Electric#
+VH5601,AUTO,Rapido  ,Petrol  
+VH5602,Auto  ,Ol@,Diesel
+VH5603,Auto!,Uber,Electric
+VH5604,Car  ,rapido,Diesel@
+VH5605,Bike,UBER,Diesel#
+VH5606,Bike  ,Uber#,PETROL
+VH5607,BIKE,Ola@,Petrol@
+VH5608,Car#,Uber,Electric@
+VH5609,Auto,rapido,petrol
+VH5610,Bike#,ola,Petrol#
+VH5611,AUTO,uber,electric
+VH5612,AUTO,RAPIDO,diesel
+VH5613,Bike@,Uber  ,Diesel
+VH5614,CAR,Rapido#,Diesel
+VH5615,bike,Uber#,Diesel
+VH5616,Auto!,Rapido#,Petrol!
+VH5617,Auto  ,Ola  ,Electric#
+VH5618,AUTO,Ola@,Diesel
+VH5619,Car,ola,Electric
+VH5620,Bike  ,Uber#,Petrol!
+VH5621,Car  ,ola,Electric#
+VH5622,BIKE,Uber,Electric@
+VH5623,Auto  ,Rapido  ,Petrol
+VH5624,Bike!,rapido,Electric@
+VH5625,Bike!,Ola!,electric
+VH5626,Bike@,rapido,Petrol@
+VH5627,Auto,Rapido,ELECTRIC
+VH5628,auto,Ola  ,Diesel@
+VH5629,Bike,ola,Electric@
+VH5630,AUTO,Rapido,ELECTRIC
+VH5631,Car#,UBER,Diesel
+VH5632,Car  ,Uber@,Diesel#
+VH5633,Bike!,Uber  ,Electric@
+VH5634,Auto,Uber@,DIESEL
+VH5635,Car#,Uber!,Diesel
+VH5636,Auto,Uber,Diesel#
+VH5637,Auto,OLA,Electric
+VH5638,Bike,Uber,diesel
+VH5639,auto,Uber!,Electric  
+VH5640,Car  ,Ola  ,Diesel  
+VH5641,CAR,Uber!,Electric
+VH5642,Car  ,Rapido,Electric
+VH5643,C@r,Rapido#,Petrol  
+VH5644,Auto,Ol@,Petrol
+VH5645,Bike@,Rapido@,Petrol@
+VH5646,Auto!,Ola#,Diesel#
+VH5647,auto,OLA,Diesel@
+VH5648,Auto@,R@pido,ELECTRIC
+VH5649,auto,Uber,Petrol
+VH5650,Bike#,Uber,Petrol  
+VH5651,Auto!,Ola@,Diesel  
+VH5652,Car@,Uber!,Diesel
+VH5653,Auto,ola,Electric
+VH5654,Car!,ola,Electric
+VH5655,CAR,Uber,Electric
+VH5656,CAR,Ola@,Petrol#
+VH5657,Bike,Uber,Petrol
+VH5658,Bike  ,Uber!,diesel
+VH5659,Auto@,Rapido,Petrol#
+VH5660,Auto,Ola@,Electric  
+VH5661,Auto#,Ol@,Diesel#
+VH5662,Bike@,uber,Petrol  
+VH5663,Car,Uber,Diesel
+VH5664,Auto  ,Rapido!,Petrol!
+VH5665,Car#,Ola#,Electric!
+VH5666,Car@,Rapido@,Petrol  
+VH5667,Auto,R@pido,Diesel#
+VH5668,car,Rapido#,electric
+VH5669,car,UBER,PETROL
+VH5670,CAR,Ol@,Petrol@
+VH5671,AUTO,R@pido,Electric
+VH5672,Bike!,rapido,Petrol
+VH5673,Bike,Ola!,Diesel#
+VH5674,Car!,Ol@,PETROL
+VH5675,BIKE,Rapido,Electric
+VH5676,C@r,R@pido,Diesel
+VH5677,Car@,Ola  ,ELECTRIC
+VH5678,BIKE,Uber@,Petrol!
+VH5679,Car!,Uber!,Petrol
+VH5680,Auto@,R@pido,DIESEL
+VH5681,Bike,Rapido#,Electric
+VH5682,Bike  ,Rapido!,Petrol
+VH5683,Car@,Uber,petrol
+VH5684,auto,uber,Electric#
+VH5685,Car  ,Ol@,Electric!
+VH5686,car,Rapido#,Diesel
+VH5687,Auto#,Rapido#,Diesel#
+VH5688,Auto,Ola  ,Petrol  
+VH5689,Car,Ola  ,ELECTRIC
+VH5690,Auto  ,Uber,petrol
+VH5691,bike,Uber  ,Electric
+VH5692,Car,Rapido#,ELECTRIC
+VH5693,Bike  ,Rapido  ,Petrol
+VH5694,Car,Rapido@,Petrol!
+VH5695,Bike@,Ola!,Electric
+VH5696,Bike@,Ol@,ELECTRIC
+VH5697,Auto#,Rapido!,Diesel!
+VH5698,Bike,rapido,Petrol@
+VH5699,Auto@,OLA,diesel
+VH5700,CAR,Uber!,PETROL
+VH5701,Car  ,Rapido#,ELECTRIC
+VH5702,Car#,Ola  ,Diesel  
+VH5703,Car!,Uber@,petrol
+VH5704,Bike!,Ol@,Petrol#
+VH5705,bike,Rapido,Petrol
+VH5706,Car!,UBER,Petrol  
+VH5707,Bike,uber,Petrol@
+VH5708,Auto!,Uber,Electric
+VH5709,Car@,Rapido,Petrol#
+VH5710,Bike  ,uber,Petrol@
+VH5711,Auto@,Uber  ,Diesel  
+VH5712,Bike  ,R@pido,Petrol@
+VH5713,Bike,Uber,Diesel@
+VH5714,car,Ola  ,PETROL
+VH5715,Car!,Ol@,Electric!
+VH5716,Auto@,Uber  ,Electric
+VH5717,Auto#,Uber,Diesel  
+VH5718,Car!,Rapido#,ELECTRIC
+VH5719,Auto!,Rapido!,Electric@
+VH5720,Auto!,OLA,Electric@
+VH5721,Bike  ,Rapido,Diesel!
+VH5722,Car  ,Uber@,Diesel  
+VH5723,Auto,rapido,Electric@
+VH5724,auto,Rapido  ,Diesel!
+VH5725,Auto  ,uber,electric
+VH5726,Car,Rapido  ,Diesel
+VH5727,Car@,RAPIDO,DIESEL
+VH5728,Auto  ,UBER,Diesel@
+VH5729,CAR,OLA,Petrol!
+VH5730,Auto,Uber@,petrol
+VH5731,Bike,rapido,Diesel@
+VH5732,BIKE,Uber#,Diesel!
+VH5733,Car@,rapido,Diesel
+VH5734,Auto!,R@pido,Petrol
+VH5735,bike,RAPIDO,Petrol#
+VH5736,bike,Ola@,Diesel!
+VH5737,C@r,Uber,diesel
+VH5738,Car@,Rapido,petrol
+VH5739,Car@,Ola,Electric  
+VH5740,auto,Rapido@,Electric
+VH5741,Car#,Rapido,Diesel
+VH5742,C@r,uber,Petrol  
+VH5743,Auto,Ola,PETROL
+VH5744,Auto!,RAPIDO,petrol
+VH5745,Bike@,Ola  ,Diesel  
+VH5746,C@r,UBER,Diesel!
+VH5747,Car!,Uber,Diesel  
+VH5748,Car,Rapido  ,Electric  
+VH5749,Car,Uber!,Diesel
+VH5750,AUTO,Ola#,PETROL
+VH5751,C@r,Rapido  ,Diesel  
+VH5752,Car,Ol@,Petrol@
+VH5753,C@r,Ola@,Electric@
+VH5754,Car,Rapido@,Electric  
+VH5755,Auto,Ola  ,Electric  
+VH5756,Bike  ,Uber,Diesel@
+VH5757,car,Rapido@,Electric
+VH5758,Car!,Uber  ,Diesel@
+VH5759,Car!,Rapido!,Diesel#
+VH5760,Auto,R@pido,Diesel@
+VH5761,Car@,Uber  ,Electric!
+VH5762,car,uber,diesel
+VH5763,C@r,uber,Diesel  
+VH5764,Auto!,Rapido  ,Diesel
+VH5765,Car  ,UBER,Petrol  
+VH5766,Car  ,Rapido  ,electric
+VH5767,Car,R@pido,petrol
+VH5768,bike,Uber,Diesel@
+VH5769,C@r,Ola  ,Petrol#
+VH5770,Bike,uber,Diesel
+VH5771,CAR,Uber,Electric
+VH5772,car,UBER,Diesel@
+VH5773,Bike,Ol@,electric
+VH5774,bike,UBER,Diesel!
+VH5775,Auto,Rapido@,Diesel#
+VH5776,Bike!,Ola,Electric
+VH5777,Car@,Ola!,Diesel#
+VH5778,Auto  ,Uber,Electric@
+VH5779,auto,uber,Petrol
+VH5780,Car@,Ola,DIESEL
+VH5781,auto,RAPIDO,ELECTRIC
+VH5782,Bike  ,Rapido#,Petrol  
+VH5783,Auto#,UBER,Diesel#
+VH5784,Bike!,UBER,Electric  
+VH5785,Bike#,RAPIDO,petrol
+VH5786,Auto,Ola  ,Electric!
+VH5787,Car  ,Ola#,Electric@
+VH5788,CAR,uber,Electric#
+VH5789,Auto!,Ola,Petrol@
+VH5790,Bike@,Rapido@,Petrol
+VH5791,Auto  ,Ola!,ELECTRIC
+VH5792,CAR,UBER,PETROL
+VH5793,Bike@,Uber#,DIESEL
+VH5794,Car!,Uber  ,petrol
+VH5795,Car  ,R@pido,petrol
+VH5796,Car  ,OLA,PETROL
+VH5797,Auto!,R@pido,diesel
+VH5798,bike,rapido,Diesel
+VH5799,Bike,Uber  ,Electric#
+VH5800,Auto#,Uber,electric
+VH5801,Car,rapido,Petrol#
+VH5802,Auto#,R@pido,Electric
+VH5803,Car@,Rapido@,PETROL
+VH5804,Car#,Ola@,Petrol!
+VH5805,Car@,uber,petrol
+VH5806,Bike,Uber,Petrol
+VH5807,Bike!,Uber  ,Petrol!
+VH5808,Car,Rapido#,ELECTRIC
+VH5809,C@r,Rapido  ,Electric
+VH5810,CAR,rapido,DIESEL
+VH5811,Auto#,Rapido@,Diesel  
+VH5812,Car#,Uber  ,diesel
+VH5813,Auto,Ola#,Diesel  
+VH5814,car,Ola@,Diesel#
+VH5815,Bike#,Rapido  ,diesel
+VH5816,auto,Uber,Diesel
+VH5817,car,rapido,Petrol  
+VH5818,bike,OLA,Petrol
+VH5819,BIKE,Rapido  ,electric
+VH5820,Car#,Rapido,Electric@
+VH5821,C@r,Ola  ,Petrol
+VH5822,Car@,Uber  ,electric
+VH5823,Auto@,Uber,Electric
+VH5824,BIKE,Uber,Diesel
+VH5825,Auto  ,Uber!,Diesel#
+VH5826,Bike,uber,Diesel#
+VH5827,bike,Ola  ,Diesel
+VH5828,Bike  ,uber,Diesel
+VH5829,Car,Uber!,DIESEL
+VH5830,Bike,Rapido,Diesel!
+VH5831,Car#,R@pido,diesel
+VH5832,Car,Uber,diesel
+VH5833,AUTO,Ola@,electric
+VH5834,Auto,Uber!,Electric#
+VH5835,Car#,Rapido,Electric
+VH5836,Auto,Ola!,Petrol
+VH5837,BIKE,Uber,DIESEL
+VH5838,Bike!,Uber  ,electric
+VH5839,Bike!,RAPIDO,Petrol#
+VH5840,Auto,Ola,petrol
+VH5841,BIKE,Ola,Diesel  
+VH5842,auto,UBER,DIESEL
+VH5843,Bike,Rapido!,Diesel
+VH5844,Bike!,Ol@,DIESEL
+VH5845,Auto  ,Uber,Petrol  
+VH5846,C@r,Rapido@,Petrol#
+VH5847,Auto#,UBER,Diesel@
+VH5848,Auto#,Uber!,Petrol!
+VH5849,Auto,ola,Electric  
+VH5850,Bike,Ola  ,Diesel
+VH5851,Auto!,uber,Diesel
+VH5852,Car@,Ola@,PETROL
+VH5853,bike,Rapido!,Diesel
+VH5854,Car  ,R@pido,diesel
+VH5855,CAR,Rapido@,Petrol  
+VH5856,Car  ,Ola#,Diesel@
+VH5857,Auto,Rapido,Petrol#
+VH5858,Auto,Ol@,Diesel#
+VH5859,CAR,Rapido!,Diesel
+VH5860,Bike!,Rapido  ,Electric!
+VH5861,Auto  ,rapido,Diesel
+VH5862,Car!,OLA,Diesel@
+VH5863,AUTO,uber,Electric!
+VH5864,auto,Rapido#,Diesel  
+VH5865,Auto,Uber,Diesel
+VH5866,Bike#,UBER,Petrol  
+VH5867,Bike#,Rapido@,electric
+VH5868,Bike@,Ola@,Diesel@
+VH5869,Bike#,Ola#,Petrol#
+VH5870,Auto,Rapido@,Electric@
+VH5871,Bike#,Ola  ,Diesel#
+VH5872,Car!,Rapido#,Electric!
+VH5873,AUTO,Rapido,Electric
+VH5874,car,RAPIDO,Diesel#
+VH5875,Car@,RAPIDO,Diesel
+VH5876,Auto,OLA,Diesel#
+VH5877,car,OLA,Electric  
+VH5878,Bike  ,Uber,Electric  
+VH5879,auto,Ola!,Electric
+VH5880,Car!,Uber  ,Electric!
+VH5881,Car@,Uber,Petrol
+VH5882,Bike!,R@pido,Petrol
+VH5883,car,Ola  ,electric
+VH5884,Auto,rapido,DIESEL
+VH5885,Auto!,OLA,Electric
+VH5886,BIKE,Uber,Petrol#
+VH5887,Bike@,UBER,Diesel
+VH5888,Bike#,Rapido#,Diesel
+VH5889,Bike,Rapido@,Petrol
+VH5890,Auto@,UBER,Diesel!
+VH5891,Bike,Uber  ,Diesel#
+VH5892,Bike,Uber,PETROL
+VH5893,auto,Ola#,Electric
+VH5894,Auto#,Rapido@,Diesel
+VH5895,Bike@,Uber  ,diesel
+VH5896,Auto#,Ola,Electric#
+VH5897,Bike  ,Rapido#,Petrol!
+VH5898,Car!,Ola,ELECTRIC
+VH5899,Car,ola,Diesel
+VH5900,Auto  ,ola,ELECTRIC
+VH5901,Bike@,OLA,Petrol!
+VH5902,CAR,Uber!,ELECTRIC
+VH5903,Car@,uber,Diesel
+VH5904,Auto#,Rapido#,Electric
+VH5905,Auto@,OLA,Petrol
+VH5906,Auto#,Uber  ,Diesel#
+VH5907,Bike,Rapido  ,Petrol!
+VH5908,Car  ,RAPIDO,Diesel
+VH5909,Auto,Uber#,DIESEL
+VH5910,Car  ,Rapido#,Petrol
+VH5911,Car@,Rapido,Diesel  
+VH5912,Auto,OLA,Diesel#
+VH5913,Bike  ,RAPIDO,Petrol
+VH5914,Car#,Uber,Diesel#
+VH5915,Bike!,Rapido#,Petrol
+VH5916,Bike,Uber#,Diesel
+VH5917,Bike,Ola,Petrol  
+VH5918,Bike#,Rapido,Petrol!
+VH5919,Car#,UBER,Diesel!
+VH5920,Bike!,Uber,Diesel@
+VH5921,car,Uber@,Diesel  
+VH5922,BIKE,Uber  ,Electric@
+VH5923,Auto,rapido,DIESEL
+VH5924,AUTO,R@pido,diesel
+VH5925,Auto  ,Rapido#,petrol
+VH5926,Car  ,Rapido!,Petrol  
+VH5927,Bike@,ola,diesel
+VH5928,Auto,OLA,Diesel@
+VH5929,Bike!,Uber  ,Diesel  
+VH5930,Bike,Ola!,Electric@
+VH5931,BIKE,Rapido  ,Diesel  
+VH5932,Auto@,Rapido  ,Petrol
+VH5933,Bike,Ol@,Petrol@
+VH5934,Bike  ,ola,Diesel#
+VH5935,Auto,rapido,Electric@
+VH5936,C@r,Uber@,Petrol#
+VH5937,Auto@,Rapido#,Electric
+VH5938,C@r,Rapido#,Petrol!
+VH5939,Bike!,Rapido#,Diesel@
+VH5940,Car  ,ola,Electric!
+VH5941,Auto  ,Uber#,Petrol@
+VH5942,Bike,ola,Petrol
+VH5943,AUTO,Ola#,Diesel  
+VH5944,Auto,Ola@,Diesel#
+VH5945,Auto#,Uber!,Electric!
+VH5946,auto,UBER,Diesel
+VH5947,Auto  ,Uber!,Electric!
+VH5948,BIKE,Uber!,Electric
+VH5949,BIKE,Ola@,Diesel  
+VH5950,Auto,Uber,Diesel
+VH5951,BIKE,Uber#,PETROL
+VH5952,Car@,Rapido#,Petrol  
+VH5953,auto,Uber,Electric
+VH5954,car,Uber#,Diesel@
+VH5955,AUTO,UBER,Electric
+VH5956,Auto  ,Ola  ,ELECTRIC
+VH5957,Car,Rapido#,Diesel!
+VH5958,Bike,Rapido#,Electric  
+VH5959,bike,ola,Petrol!
+VH5960,Auto@,Uber!,PETROL
+VH5961,Bike  ,RAPIDO,Electric  
+VH5962,BIKE,UBER,petrol
+VH5963,Bike#,Rapido@,Electric
+VH5964,Car,ola,ELECTRIC
+VH5965,C@r,OLA,electric
+VH5966,Car#,OLA,Diesel  
+VH5967,Auto!,Uber!,Electric
+VH5968,CAR,Ola@,ELECTRIC
+VH5969,Car!,Ola@,Diesel  
+VH5970,Bike@,Uber,Electric
+VH5971,car,ola,petrol
+VH5972,Auto#,Uber@,Diesel
+VH5973,Bike  ,Ola@,Electric!
+VH5974,Auto,Rapido!,petrol
+VH5975,BIKE,ola,Diesel  
+VH5976,Bike,R@pido,ELECTRIC
+VH5977,Bike,Uber,Petrol  
+VH5978,car,OLA,Petrol!
+VH5979,Auto  ,ola,ELECTRIC
+VH5980,bike,Uber@,PETROL
+VH5981,Auto  ,Ola#,Diesel  
+VH5982,Bike!,Ola@,Diesel#
+VH5983,BIKE,Ola  ,Electric#
+VH5984,auto,Ola  ,Petrol!
+VH5985,Car  ,uber,ELECTRIC
+VH5986,CAR,Uber  ,diesel
+VH5987,Bike  ,Ola!,Petrol@
+VH5988,Auto  ,Ol@,Electric  
+VH5989,Bike!,Ola#,Diesel
+VH5990,bike,OLA,Diesel#
+VH5991,Bike!,Ola#,Electric@
+VH5992,Auto!,uber,Diesel@
+VH5993,Bike  ,Rapido@,Petrol!
+VH5994,auto,Uber!,Diesel#
+VH5995,Car  ,Uber!,Petrol#
+VH5996,car,uber,Petrol  
+VH5997,Auto  ,Uber@,Electric
+VH5998,Auto@,Rapido#,Diesel
+VH5999,Car@,OLA,Electric  
+VH6000,Auto#,RAPIDO,Diesel
+VH6001,Bike#,Ola#,DIESEL
+VH6002,Auto,ola,ELECTRIC
+VH6003,Bike,Ola,Petrol
+VH6004,C@r,Ola,Diesel  
+VH6005,Auto,ola,ELECTRIC
+VH6006,Auto#,UBER,Diesel
+VH6007,C@r,Uber  ,Electric!
+VH6008,BIKE,Uber  ,DIESEL
+VH6009,Auto#,Rapido,Diesel@
+VH6010,Auto  ,Ola#,Diesel
+VH6011,Bike,Uber  ,Electric
+VH6012,car,Uber  ,electric
+VH6013,Auto,uber,Electric
+VH6014,Bike  ,Ola,Electric
+VH6015,bike,rapido,DIESEL
+VH6016,Bike!,Uber#,ELECTRIC
+VH6017,AUTO,Uber,Diesel
+VH6018,Auto,uber,Electric
+VH6019,Bike  ,Uber  ,ELECTRIC
+VH6020,Bike  ,Uber#,Petrol  
+VH6021,Car!,RAPIDO,Diesel@
+VH6022,Auto#,OLA,Petrol  
+VH6023,BIKE,Uber!,Petrol!
+VH6024,BIKE,Ola#,PETROL
+VH6025,Car@,rapido,Diesel  
+VH6026,C@r,Ol@,Petrol
+VH6027,Auto,Uber,ELECTRIC
+VH6028,AUTO,Rapido#,Petrol
+VH6029,Auto  ,Uber!,PETROL
+VH6030,car,Uber#,petrol
+VH6031,BIKE,R@pido,Diesel  
+VH6032,AUTO,ola,ELECTRIC
+VH6033,Auto,Rapido,ELECTRIC
+VH6034,Auto,Uber@,Petrol
+VH6035,Bike,Ola  ,Petrol!
+VH6036,Bike@,UBER,Electric#
+VH6037,Car,Rapido  ,Diesel  
+VH6038,Bike!,Ola#,Petrol!
+VH6039,Bike!,rapido,electric
+VH6040,car,UBER,PETROL
+VH6041,auto,Ola,DIESEL
+VH6042,Bike,Uber#,electric
+VH6043,Auto!,Ola#,Diesel#
+VH6044,Bike  ,OLA,Petrol#
+VH6045,BIKE,Ola,DIESEL
+VH6046,Car  ,Rapido!,Diesel
+VH6047,Car#,Ola!,Diesel
+VH6048,Auto,Ola  ,electric
+VH6049,auto,RAPIDO,Diesel#
+VH6050,Auto  ,Rapido#,Diesel
+VH6051,CAR,Ola#,Petrol
+VH6052,Auto#,RAPIDO,DIESEL
+VH6053,bike,Uber,Diesel
+VH6054,AUTO,Uber  ,ELECTRIC
+VH6055,CAR,Ola  ,Petrol#
+VH6056,Car!,Uber!,Electric!
+VH6057,Car,Rapido  ,Diesel
+VH6058,Auto#,Rapido,electric
+VH6059,AUTO,uber,Diesel  
+VH6060,Bike,Ola#,Petrol@
+VH6061,Auto,Uber,Petrol  
+VH6062,Auto  ,Ola#,Petrol
+VH6063,Car,Rapido,Petrol#
+VH6064,Car@,RAPIDO,Petrol  
+VH6065,auto,Ola  ,DIESEL
+VH6066,C@r,rapido,Electric
+VH6067,auto,Uber#,Electric@
+VH6068,Car!,Rapido#,Diesel#
+VH6069,Car!,Uber  ,Diesel!
+VH6070,AUTO,Rapido@,Petrol
+VH6071,Car!,Uber!,Diesel
+VH6072,car,rapido,Electric
+VH6073,BIKE,Rapido@,Electric
+VH6074,BIKE,rapido,Electric@
+VH6075,Auto  ,Ola,Petrol@
+VH6076,Car!,Uber!,Diesel
+VH6077,Auto!,ola,Electric  
+VH6078,Bike#,OLA,Diesel@
+VH6079,Car#,R@pido,Petrol#
+VH6080,Auto!,Uber  ,Electric#
+VH6081,auto,Rapido  ,Diesel  
+VH6082,Bike@,Uber#,Diesel!
+VH6083,Bike!,Uber@,Diesel@
+VH6084,Auto#,Ola  ,Diesel@
+VH6085,bike,Ola,diesel
+VH6086,Auto,Rapido  ,Diesel!
+VH6087,Auto,Ol@,PETROL
+VH6088,auto,Ola#,diesel
+VH6089,Bike  ,Ola#,Petrol  
+VH6090,C@r,Rapido!,Electric@
+VH6091,Auto,Ola@,Diesel  
+VH6092,Car  ,uber,Electric!
+VH6093,Car  ,Ola,Electric#
+VH6094,Car#,Ola,Petrol
+VH6095,Bike  ,Rapido@,Diesel!
+VH6096,Auto,Ola  ,Electric@
+VH6097,bike,Rapido!,Electric#
+VH6098,Car@,ola,Diesel
+VH6099,CAR,Uber!,Petrol@
+VH6100,bike,Rapido,Petrol  
+VH6101,Car#,Rapido  ,Electric@
+VH6102,Bike!,Rapido  ,Electric!
+VH6103,bike,Uber,Diesel
+VH6104,Car!,Ola!,Petrol#
+VH6105,AUTO,Ol@,Petrol#
+VH6106,Bike@,ola,Diesel#
+VH6107,Bike@,Uber@,diesel
+VH6108,Car,Rapido,Electric#
+VH6109,Auto!,rapido,diesel
+VH6110,Auto#,Rapido@,petrol
+VH6111,C@r,Uber@,Diesel!
+VH6112,C@r,Ola#,diesel
+VH6113,Bike,Rapido!,petrol
+VH6114,AUTO,Uber  ,Electric  
+VH6115,Auto,Uber  ,diesel
+VH6116,Bike  ,ola,Diesel
+VH6117,Auto!,Rapido#,Diesel!
+VH6118,Auto!,Rapido!,Diesel
+VH6119,bike,OLA,Electric  
+VH6120,BIKE,Uber  ,Petrol#
+VH6121,CAR,Ol@,diesel
+VH6122,Bike  ,Rapido#,Petrol#
+VH6123,Bike@,UBER,Petrol
+VH6124,Bike!,Rapido,Petrol
+VH6125,BIKE,Uber#,Electric!
+VH6126,Car  ,Uber,Diesel  
+VH6127,Car@,Uber!,Electric
+VH6128,Auto,ola,Electric#
+VH6129,Bike,Uber#,electric
+VH6130,Auto@,Rapido,Diesel#
+VH6131,Bike#,rapido,diesel
+VH6132,car,Ola,DIESEL
+VH6133,CAR,Rapido#,Diesel@
+VH6134,C@r,ola,Petrol!
+VH6135,Car@,ola,DIESEL
+VH6136,auto,Ola!,Electric
+VH6137,Bike#,Ola!,diesel
+VH6138,BIKE,RAPIDO,DIESEL
+VH6139,AUTO,Uber,Diesel  
+VH6140,Bike  ,R@pido,Petrol
+VH6141,Bike  ,Ola@,Electric!
+VH6142,Car  ,Ol@,Diesel!
+VH6143,car,Ola@,Diesel!
+VH6144,Car#,Ol@,Petrol!
+VH6145,Bike  ,Ola@,Electric#
+VH6146,Bike  ,ola,Diesel  
+VH6147,CAR,Uber#,Diesel@
+VH6148,Auto  ,ola,diesel
+VH6149,CAR,Ola!,Petrol@
+VH6150,Auto@,Ola,Petrol!
+VH6151,Auto!,RAPIDO,Petrol  
+VH6152,Auto  ,Ol@,Electric#
+VH6153,Car!,Ola!,PETROL
+VH6154,Bike!,Ola!,Diesel!
+VH6155,CAR,OLA,Electric!
+VH6156,Bike,Ola#,Electric
+VH6157,CAR,Uber@,Diesel!
+VH6158,C@r,Uber@,diesel
+VH6159,Auto!,ola,Electric  
+VH6160,Bike  ,uber,Diesel  
+VH6161,C@r,rapido,petrol
+VH6162,Auto  ,Uber,Petrol@
+VH6163,Bike#,ola,Diesel
+VH6164,Car  ,Rapido!,Diesel  
+VH6165,Bike#,Uber,PETROL
+VH6166,Bike!,Uber  ,Electric@
+VH6167,Bike,Uber!,Petrol#
+VH6168,C@r,OLA,Petrol
+VH6169,Bike!,Uber!,ELECTRIC
+VH6170,AUTO,Ola@,Electric#
+VH6171,Car,Rapido  ,Petrol
+VH6172,Car  ,R@pido,Diesel
+VH6173,Auto,rapido,ELECTRIC
+VH6174,Auto  ,Ola!,Electric!
+VH6175,Bike,ola,Diesel@
+VH6176,Car#,Rapido!,Electric@
+VH6177,Auto#,rapido,Electric#
+VH6178,Auto#,OLA,Petrol!
+VH6179,Bike!,RAPIDO,Electric
+VH6180,CAR,Ola!,Diesel!
+VH6181,Car#,uber,Electric  
+VH6182,AUTO,Ola#,PETROL
+VH6183,Bike!,Rapido  ,Electric@
+VH6184,Auto@,R@pido,Diesel!
+VH6185,AUTO,Ola@,DIESEL
+VH6186,bike,UBER,electric
+VH6187,Bike#,Ola#,Electric
+VH6188,Car#,Ola#,Diesel
+VH6189,Car  ,Ola!,ELECTRIC
+VH6190,Car#,Uber  ,DIESEL
+VH6191,Car,Uber@,Petrol!
+VH6192,Auto!,Uber,DIESEL
+VH6193,Auto#,UBER,Diesel#
+VH6194,Bike!,Ola,DIESEL
+VH6195,Bike@,Ola#,electric
+VH6196,bike,Rapido@,Electric@
+VH6197,auto,Rapido!,petrol
+VH6198,Bike#,Ola#,Diesel@
+VH6199,Bike@,Uber,Diesel@
+VH6200,Bike,Ola@,Diesel  
+VH6201,Bike@,Uber@,Diesel
+VH6202,CAR,Ol@,ELECTRIC
+VH6203,C@r,Uber#,Diesel
+VH6204,Car  ,Rapido  ,Petrol
+VH6205,bike,Ola  ,PETROL
+VH6206,Bike,Rapido,ELECTRIC
+VH6207,Auto,OLA,Electric#
+VH6208,BIKE,Ola#,Diesel
+VH6209,Bike,Uber  ,Diesel
+VH6210,CAR,OLA,Petrol
+VH6211,CAR,Uber  ,Electric#
+VH6212,BIKE,ola,Diesel#
+VH6213,BIKE,Uber@,Petrol
+VH6214,Bike#,Rapido@,Electric!
+VH6215,Car  ,Rapido  ,DIESEL
+VH6216,Car@,R@pido,Petrol#
+VH6217,Car!,R@pido,Petrol
+VH6218,bike,OLA,Diesel  
+VH6219,Bike!,Rapido  ,Electric
+VH6220,Bike@,Uber  ,Diesel#
+VH6221,C@r,Uber,Petrol
+VH6222,Bike,Ol@,electric
+VH6223,Car,Ola@,Diesel
+VH6224,Car  ,Uber  ,Diesel!
+VH6225,Bike@,uber,Electric
+VH6226,Auto,Ola,Diesel
+VH6227,Auto#,Rapido!,Petrol@
+VH6228,BIKE,Ola!,Electric#
+VH6229,Auto,Rapido#,Electric  
+VH6230,Bike#,Ola  ,Electric
+VH6231,Auto#,ola,Diesel#
+VH6232,Car#,UBER,Petrol
+VH6233,Car  ,Uber  ,Electric#
+VH6234,Auto!,Rapido#,Diesel
+VH6235,Auto,Rapido,Electric#
+VH6236,C@r,RAPIDO,Petrol!
+VH6237,Auto,Ol@,Electric#
+VH6238,CAR,Rapido#,Diesel#
+VH6239,Car!,Ola@,Petrol#
+VH6240,Auto!,Rapido!,Electric  
+VH6241,Car,Ola  ,Diesel
+VH6242,Auto,R@pido,Electric!
+VH6243,Car#,Uber@,diesel
+VH6244,bike,Rapido  ,PETROL
+VH6245,Bike!,Uber#,Petrol@
+VH6246,Bike@,Rapido!,Petrol!
+VH6247,Car  ,Rapido#,DIESEL
+VH6248,C@r,uber,Petrol  
+VH6249,Auto  ,Rapido!,Electric!
+VH6250,Bike!,Ola,Diesel
+VH6251,C@r,Rapido@,Diesel#
+VH6252,Bike!,ola,Electric@
+VH6253,Auto,Ola  ,Diesel!
+VH6254,car,Ola!,Diesel
+VH6255,auto,Uber  ,petrol
+VH6256,bike,UBER,Diesel  
+VH6257,Bike,Uber!,Petrol  
+VH6258,Auto,Rapido@,PETROL
+VH6259,Bike  ,Rapido@,Petrol
+VH6260,CAR,Uber,PETROL
+VH6261,Car  ,Rapido,Electric  
+VH6262,Auto,Rapido,petrol
+VH6263,Auto#,Ola,Petrol  
+VH6264,Bike!,Uber#,Electric  
+VH6265,Auto!,rapido,ELECTRIC
+VH6266,Auto,Ola!,Electric@
+VH6267,Bike#,Rapido@,Petrol@
+VH6268,Car  ,Rapido,Electric@
+VH6269,Car@,Uber#,Electric!
+VH6270,Car#,R@pido,DIESEL
+VH6271,AUTO,Rapido@,Diesel  
+VH6272,Car#,RAPIDO,Petrol  
+VH6273,bike,R@pido,Petrol@
+VH6274,Auto@,uber,Diesel
+VH6275,Auto  ,uber,Electric!
+VH6276,Car  ,Ola,electric
+VH6277,Auto,Rapido#,DIESEL
+VH6278,AUTO,Uber,Diesel#
+VH6279,Bike,RAPIDO,Petrol#
+VH6280,Auto#,Ola  ,Petrol
+VH6281,C@r,Uber,Petrol#
+VH6282,Bike!,Uber  ,Electric  
+VH6283,Auto  ,Ola#,Electric#
+VH6284,bike,UBER,Electric  
+VH6285,Auto!,Uber!,Diesel@
+VH6286,Bike,uber,Diesel
+VH6287,Bike  ,R@pido,Petrol  
+VH6288,CAR,Uber,Petrol
+VH6289,Bike#,Uber@,petrol
+VH6290,Auto,Uber@,petrol
+VH6291,Car  ,R@pido,Diesel@
+VH6292,Bike!,ola,Diesel  
+VH6293,Auto#,Rapido!,DIESEL
+VH6294,Car@,Uber,Electric  
+VH6295,auto,Uber  ,Electric  
+VH6296,CAR,Ola  ,Petrol
+VH6297,car,Ola,ELECTRIC
+VH6298,CAR,OLA,PETROL
+VH6299,Car!,Ola#,electric
+VH6300,Auto!,rapido,Diesel@
+VH6301,auto,Uber#,Electric  
+VH6302,BIKE,rapido,Petrol!
+VH6303,BIKE,OLA,petrol
+VH6304,BIKE,Ola,Electric  
+VH6305,Car  ,Uber#,PETROL
+VH6306,Bike  ,Uber  ,Electric#
+VH6307,C@r,Ola@,Electric
+VH6308,Bike#,Rapido  ,Petrol  
+VH6309,Car!,Uber  ,Electric!
+VH6310,Car#,Ola,Diesel!
+VH6311,Bike@,Rapido#,Petrol#
+VH6312,Car,Uber#,Electric
+VH6313,Bike!,Rapido,Electric!
+VH6314,Bike  ,Ol@,Electric
+VH6315,Bike,R@pido,Diesel
+VH6316,Auto,Ol@,petrol
+VH6317,car,Rapido,diesel
+VH6318,bike,Uber,Diesel
+VH6319,Car!,Rapido@,Diesel@
+VH6320,Bike  ,Rapido@,petrol
+VH6321,Bike  ,Ola!,Diesel@
+VH6322,car,ola,Petrol  
+VH6323,Auto@,Uber  ,DIESEL
+VH6324,Bike#,Ola@,Electric  
+VH6325,Bike#,rapido,Electric
+VH6326,C@r,OLA,Electric#
+VH6327,auto,Rapido#,Petrol  
+VH6328,Auto,OLA,Diesel
+VH6329,Bike,UBER,Electric#
+VH6330,Bike  ,Uber#,Electric!
+VH6331,Car  ,Uber,DIESEL
+VH6332,Auto,Uber!,electric
+VH6333,Bike@,Uber,Electric@
+VH6334,Bike,Uber!,Diesel
+VH6335,Auto  ,R@pido,Petrol@
+VH6336,Bike!,Uber,Diesel  
+VH6337,Bike#,Uber#,Electric
+VH6338,Bike!,Rapido,Diesel
+VH6339,Auto,Ola,Diesel!
+VH6340,Bike,Ola  ,Electric!
+VH6341,Bike@,Ola#,petrol
+VH6342,Bike,Rapido  ,Diesel#
+VH6343,BIKE,Uber,Petrol
+VH6344,C@r,OLA,Electric!
+VH6345,Bike  ,Uber,DIESEL
+VH6346,car,Uber!,Electric
+VH6347,Auto#,R@pido,ELECTRIC
+VH6348,Bike#,R@pido,Petrol  
+VH6349,BIKE,R@pido,Diesel
+VH6350,Bike@,Ola@,electric
+VH6351,BIKE,Uber,ELECTRIC
+VH6352,bike,Rapido!,Petrol@
+VH6353,Auto,Uber!,Electric
+VH6354,bike,Uber#,Diesel
+VH6355,Auto@,Ola!,Electric
+VH6356,Car@,Ola!,DIESEL
+VH6357,auto,OLA,Diesel@
+VH6358,Auto#,Ola  ,petrol
+VH6359,Auto  ,Rapido  ,Electric!
+VH6360,bike,Ol@,Diesel
+VH6361,Auto,Ola,Electric
+VH6362,Bike#,Uber,Petrol  
+VH6363,Auto  ,Rapido#,Electric#
+VH6364,Auto#,OLA,Petrol
+VH6365,Bike!,Uber  ,Electric@
+VH6366,Bike@,Uber!,Electric#
+VH6367,Auto,Rapido@,Electric
+VH6368,Bike#,Ola#,Petrol  
+VH6369,Auto!,R@pido,diesel
+VH6370,Bike,Rapido,Petrol
+VH6371,Bike#,OLA,Electric!
+VH6372,AUTO,Uber,Diesel
+VH6373,CAR,uber,Petrol!
+VH6374,Car#,Uber@,Electric#
+VH6375,Bike,Ola@,Petrol#
+VH6376,Auto,Uber@,ELECTRIC
+VH6377,CAR,UBER,DIESEL
+VH6378,auto,Ol@,ELECTRIC
+VH6379,C@r,rapido,Electric@
+VH6380,Auto  ,Uber,PETROL
+VH6381,AUTO,OLA,diesel
+VH6382,bike,Ola@,diesel
+VH6383,car,Rapido  ,PETROL
+VH6384,Car#,Ol@,Electric
+VH6385,car,Ola@,Electric@
+VH6386,Auto!,R@pido,Diesel  
+VH6387,Auto@,UBER,Diesel
+VH6388,Car@,ola,Electric
+VH6389,auto,Rapido!,DIESEL
+VH6390,Bike,Uber#,electric
+VH6391,CAR,Uber#,Petrol#
+VH6392,Car@,uber,Diesel#
+VH6393,Auto!,Uber#,DIESEL
+VH6394,Auto,Rapido!,ELECTRIC
+VH6395,Car!,OLA,Electric
+VH6396,Car#,Uber!,Diesel#
+VH6397,CAR,Rapido#,electric
+VH6398,Auto!,ola,Diesel#
+VH6399,Car@,RAPIDO,Diesel#
+VH6400,bike,Uber!,Diesel@
+VH6401,bike,Rapido#,Electric!
+VH6402,Bike!,Uber#,Electric#
+VH6403,Auto@,Ola,Petrol  
+VH6404,Auto  ,Ola  ,Electric
+VH6405,Auto,Ola@,Electric!
+VH6406,Car#,Ola!,Electric!
+VH6407,bike,Ola,electric
+VH6408,Car#,Uber@,Petrol#
+VH6409,Bike,Ol@,Diesel  
+VH6410,BIKE,rapido,Electric@
+VH6411,Auto@,Rapido  ,Electric
+VH6412,Car#,Uber  ,ELECTRIC
+VH6413,Auto@,Rapido,ELECTRIC
+VH6414,AUTO,Ola!,Petrol  
+VH6415,Car,uber,Electric!
+VH6416,Auto  ,ola,Electric#
+VH6417,Bike,ola,Electric
+VH6418,car,Uber,Diesel
+VH6419,Bike  ,Uber@,Electric@
+VH6420,Car  ,uber,Petrol!
+VH6421,Auto  ,Uber!,Petrol!
+VH6422,BIKE,Rapido@,petrol
+VH6423,C@r,UBER,Petrol@
+VH6424,Bike,Uber,Electric  
+VH6425,Bike,Rapido#,PETROL
+VH6426,Car@,Ola!,Electric  
+VH6427,CAR,Rapido!,Petrol@
+VH6428,Car#,Uber#,Diesel@
+VH6429,Auto  ,R@pido,Electric
+VH6430,BIKE,Uber  ,PETROL
+VH6431,C@r,Uber#,Diesel
+VH6432,BIKE,UBER,DIESEL
+VH6433,Car#,Ola@,Diesel!
+VH6434,Car@,Rapido#,Diesel  
+VH6435,Car@,Ola@,Electric!
+VH6436,Auto  ,rapido,Electric
+VH6437,CAR,Rapido,petrol
+VH6438,Bike#,Ol@,electric
+VH6439,car,Ola,Diesel  
+VH6440,Auto,Ola,Diesel
+VH6441,BIKE,UBER,Petrol#
+VH6442,Auto#,uber,Diesel!
+VH6443,Car#,uber,electric
+VH6444,Bike,Rapido  ,Petrol#
+VH6445,BIKE,UBER,Electric  
+VH6446,car,Uber!,Petrol#
+VH6447,Car  ,R@pido,ELECTRIC
+VH6448,Car  ,R@pido,Diesel  
+VH6449,BIKE,Uber  ,Petrol
+VH6450,Bike,OLA,Diesel
+VH6451,auto,OLA,ELECTRIC
+VH6452,auto,Uber  ,PETROL
+VH6453,Bike  ,Rapido,Petrol@
+VH6454,Auto  ,rapido,Diesel@
+VH6455,Auto  ,rapido,Diesel  
+VH6456,Bike,Uber  ,Electric!
+VH6457,Bike,Uber!,Petrol  
+VH6458,AUTO,Uber  ,diesel
+VH6459,Bike,Uber!,Diesel
+VH6460,BIKE,uber,Petrol!
+VH6461,Car!,Uber  ,Electric@
+VH6462,Bike  ,OLA,Petrol  
+VH6463,Bike@,Uber  ,Petrol  
+VH6464,Bike#,Ol@,Petrol
+VH6465,Auto@,Rapido#,Electric#
+VH6466,car,rapido,Petrol@
+VH6467,Car  ,Rapido@,Petrol#
+VH6468,Auto  ,Rapido!,Electric
+VH6469,bike,Ola#,petrol
+VH6470,Bike!,rapido,Electric
+VH6471,Bike  ,Rapido!,Diesel@
+VH6472,Auto  ,RAPIDO,Electric@
+VH6473,Car!,RAPIDO,electric
+VH6474,BIKE,Ol@,Petrol!
+VH6475,Bike,Rapido,DIESEL
+VH6476,Bike!,rapido,electric
+VH6477,Car#,Ola@,Diesel
+VH6478,Bike@,Rapido  ,Diesel!
+VH6479,car,ola,Petrol@
+VH6480,C@r,rapido,Petrol
+VH6481,Auto,Uber,electric
+VH6482,Auto#,Rapido!,Petrol
+VH6483,Bike!,OLA,Electric
+VH6484,Auto@,rapido,Petrol  
+VH6485,auto,Rapido#,Diesel#
+VH6486,Auto!,Rapido@,Electric  
+VH6487,Bike!,Uber@,Diesel#
+VH6488,Car!,uber,Electric!
+VH6489,Auto,ola,Diesel#
+VH6490,Car!,Ol@,DIESEL
+VH6491,Auto,rapido,Electric
+VH6492,Bike,Rapido  ,DIESEL
+VH6493,Bike,Ola  ,Electric
+VH6494,Auto#,Uber,Petrol!
+VH6495,Bike,UBER,Diesel#
+VH6496,Car@,rapido,PETROL
+VH6497,Car@,Ola!,Diesel  
+VH6498,car,Rapido@,Electric@
+VH6499,Bike,Uber,Electric  
+VH6500,car,UBER,Electric!
+VH6501,Bike,Ol@,Petrol  
+VH6502,Car  ,Rapido@,Electric
+VH6503,Bike  ,Uber#,Diesel
+VH6504,Car@,Uber#,Diesel  
+VH6505,Auto,Uber#,Diesel  
+VH6506,Bike#,RAPIDO,Diesel
+VH6507,Bike@,Ola#,Petrol@
+VH6508,Auto,Rapido#,Diesel
+VH6509,Bike!,Uber,electric
+VH6510,Bike@,Uber  ,Electric!
+VH6511,Bike  ,R@pido,Petrol
+VH6512,Bike,Uber@,Diesel!
+VH6513,Auto!,Ola  ,Petrol
+VH6514,Car  ,Ola#,PETROL
+VH6515,Bike#,Ola  ,Electric#
+VH6516,Car#,RAPIDO,ELECTRIC
+VH6517,car,Rapido,Petrol
+VH6518,Auto@,rapido,Petrol
+VH6519,Car  ,Rapido,Electric  
+VH6520,car,Rapido@,Electric#
+VH6521,Bike,Ol@,Petrol  
+VH6522,Car#,Rapido,PETROL
+VH6523,Car!,ola,Electric@
+VH6524,Car,Rapido  ,Diesel@
+VH6525,Car!,Ola,Electric
+VH6526,bike,Uber#,Diesel  
+VH6527,Bike@,Ola#,Electric
+VH6528,Car#,Ola,Electric!
+VH6529,Bike  ,Ola  ,ELECTRIC
+VH6530,Auto#,Ola,Electric@
+VH6531,Bike!,Uber!,Electric#
+VH6532,Bike  ,Rapido@,DIESEL
+VH6533,Auto@,Ol@,Petrol!
+VH6534,Auto,uber,Petrol  
+VH6535,CAR,Ol@,PETROL
+VH6536,Car  ,RAPIDO,Electric
+VH6537,Auto  ,R@pido,Electric#
+VH6538,Auto@,Uber!,Diesel@
+VH6539,Car!,Ola!,Electric@
+VH6540,Auto,Uber@,petrol
+VH6541,Auto  ,Rapido,Diesel@
+VH6542,Bike,Uber!,Electric
+VH6543,Car  ,Ol@,Diesel
+VH6544,Car!,Ola@,Electric
+VH6545,Auto,Rapido  ,Electric#
+VH6546,C@r,rapido,diesel
+VH6547,Bike,Rapido,Electric
+VH6548,Auto  ,Rapido#,DIESEL
+VH6549,Bike@,Rapido,Petrol  
+VH6550,CAR,uber,electric
+VH6551,AUTO,Uber  ,electric
+VH6552,auto,uber,Petrol#
+VH6553,Bike  ,Ola#,Petrol
+VH6554,Auto@,RAPIDO,Petrol!
+VH6555,Car  ,RAPIDO,Electric@
+VH6556,Car#,Rapido,Diesel#
+VH6557,Bike!,Uber  ,Electric#
+VH6558,car,Uber,PETROL
+VH6559,Auto@,RAPIDO,Electric  
+VH6560,Auto#,RAPIDO,Electric  
+VH6561,C@r,ola,Diesel
+VH6562,Car@,ola,electric
+VH6563,Bike  ,Uber  ,Petrol#
+VH6564,CAR,ola,Diesel#
+VH6565,Auto!,Uber#,Petrol!
+VH6566,auto,Rapido@,Electric#
+VH6567,Auto#,uber,DIESEL
+VH6568,Auto!,Rapido#,DIESEL
+VH6569,bike,Uber#,Petrol!
+VH6570,Car,Rapido!,Diesel@
+VH6571,bike,Rapido  ,Petrol
+VH6572,car,Rapido#,petrol
+VH6573,bike,Uber,DIESEL
+VH6574,BIKE,Uber,petrol
+VH6575,Car,R@pido,Diesel  
+VH6576,Car#,Ola  ,Petrol@
+VH6577,Car  ,Ola@,Electric!
+VH6578,Car@,R@pido,Diesel@
+VH6579,auto,Ola!,Diesel  
+VH6580,auto,Uber#,PETROL
+VH6581,auto,Rapido@,Diesel
+VH6582,AUTO,ola,Petrol
+VH6583,Bike,UBER,Electric
+VH6584,C@r,Uber#,Electric
+VH6585,car,Ola#,Electric#
+VH6586,CAR,Ol@,PETROL
+VH6587,Bike,RAPIDO,diesel
+VH6588,Bike  ,Uber#,Petrol
+VH6589,car,OLA,Petrol
+VH6590,Car#,Uber,Electric@
+VH6591,CAR,Ola!,Petrol#
+VH6592,AUTO,Uber@,Petrol  
+VH6593,Car,Rapido@,Diesel#
+VH6594,Auto@,Uber  ,DIESEL
+VH6595,Car#,Ol@,DIESEL
+VH6596,Bike@,uber,Petrol
+VH6597,BIKE,UBER,Electric  
+VH6598,Bike!,Rapido  ,electric
+VH6599,Auto@,Rapido#,Electric#
+VH6600,car,ola,Diesel
+VH6601,Car@,Rapido,Diesel#
+VH6602,Auto!,RAPIDO,electric
+VH6603,Car!,Uber  ,Diesel@
+VH6604,Auto,Uber#,Diesel#
+VH6605,Car#,Ola,Electric!
+VH6606,auto,Uber,Electric@
+VH6607,Bike#,Ola!,diesel
+VH6608,auto,Uber,Electric  
+VH6609,Auto  ,Ola@,Petrol  
+VH6610,BIKE,rapido,Electric#
+VH6611,Bike@,Uber!,Electric
+VH6612,Car,Ola@,Diesel  
+VH6613,Car  ,Ola  ,Electric@
+VH6614,Car,Ola@,Diesel  
+VH6615,bike,Rapido,Electric  
+VH6616,Car@,Ola@,diesel
+VH6617,Bike#,uber,Electric@
+VH6618,Car#,Uber#,petrol
+VH6619,C@r,Ola@,Electric@
+VH6620,Car  ,Uber,Petrol!
+VH6621,car,RAPIDO,Diesel  
+VH6622,Auto,Rapido,PETROL
+VH6623,Car  ,Uber@,Diesel@
+VH6624,Auto!,UBER,Petrol#
+VH6625,Bike,Ola  ,Petrol
+VH6626,Bike#,rapido,Petrol
+VH6627,Auto#,Uber#,Electric!
+VH6628,bike,Rapido@,Petrol#
+VH6629,Bike!,Ol@,Electric
+VH6630,Auto,Ol@,Diesel  
+VH6631,Car!,R@pido,Petrol
+VH6632,Bike,Uber,Electric
+VH6633,Auto!,Rapido#,Diesel
+VH6634,AUTO,Rapido  ,Diesel
+VH6635,Car!,RAPIDO,Diesel
+VH6636,Auto@,Uber,Electric  
+VH6637,car,uber,Electric
+VH6638,Bike,RAPIDO,electric
+VH6639,Car#,Ola!,Petrol#
+VH6640,bike,Ola,Electric!
+VH6641,C@r,Ola#,petrol
+VH6642,Car@,Ola#,Diesel#
+VH6643,Bike,Ola  ,Petrol  
+VH6644,Bike@,UBER,Petrol
+VH6645,Car!,Ol@,Petrol  
+VH6646,Car!,Rapido,Electric@
+VH6647,C@r,Uber  ,PETROL
+VH6648,Auto#,ola,Petrol@
+VH6649,Car#,Ola,diesel
+VH6650,auto,OLA,Diesel
+VH6651,Car#,Rapido  ,Petrol
+VH6652,Car,Rapido!,Diesel@
+VH6653,bike,Rapido,diesel
+VH6654,Car!,Uber,Petrol!
+VH6655,AUTO,Uber,Electric  
+VH6656,BIKE,ola,Petrol
+VH6657,Auto  ,Ol@,Diesel
+VH6658,CAR,ola,ELECTRIC
+VH6659,Auto@,Rapido@,Petrol  
+VH6660,CAR,Uber!,Petrol!
+VH6661,Auto!,Ol@,Diesel#
+VH6662,Car@,RAPIDO,Petrol
+VH6663,Car  ,Ola@,Diesel
+VH6664,auto,Rapido@,Petrol#
+VH6665,Bike@,Rapido  ,Diesel
+VH6666,Bike@,Uber,Petrol#
+VH6667,CAR,Uber#,Electric  
+VH6668,Bike,Ol@,Diesel
+VH6669,BIKE,OLA,Petrol
+VH6670,CAR,Ola,electric
+VH6671,Bike#,Uber  ,Petrol  
+VH6672,Car!,Uber!,Electric@
+VH6673,auto,Rapido!,Diesel
+VH6674,C@r,Ola!,Diesel!
+VH6675,Bike#,Uber#,Petrol  
+VH6676,Car,Uber  ,Electric
+VH6677,Bike#,Ola@,DIESEL
+VH6678,Auto!,Ola  ,Petrol!
+VH6679,Car#,Uber#,petrol
+VH6680,Auto#,Uber#,electric
+VH6681,Bike!,Rapido!,Diesel#
+VH6682,Auto#,Uber!,Electric
+VH6683,bike,Uber#,Diesel#
+VH6684,C@r,Uber@,Diesel#
+VH6685,AUTO,Rapido!,Diesel!
+VH6686,Auto,Ola@,Petrol#
+VH6687,Car#,Rapido!,Electric@
+VH6688,Auto  ,Ol@,Diesel!
+VH6689,Bike@,Uber,Diesel#
+VH6690,Auto,Rapido!,Petrol#
+VH6691,Auto  ,Uber!,PETROL
+VH6692,Auto,Rapido!,Petrol
+VH6693,Bike#,Ola!,Petrol
+VH6694,Bike#,Ola!,ELECTRIC
+VH6695,Bike#,ola,Diesel
+VH6696,Auto,Uber,Electric
+VH6697,Bike@,OLA,Diesel!
+VH6698,Bike  ,Uber@,electric
+VH6699,CAR,Ola,Diesel  
+VH6700,Car!,Uber,Petrol
+VH6701,AUTO,uber,Diesel@
+VH6702,Auto!,Uber!,diesel
+VH6703,Car  ,Ola!,Petrol@
+VH6704,bike,Ola  ,Petrol!
+VH6705,C@r,Ola  ,DIESEL
+VH6706,Auto,Ola#,Electric@
+VH6707,Auto!,Uber!,Petrol
+VH6708,Bike,Rapido!,Petrol  
+VH6709,Bike,Rapido  ,Electric  
+VH6710,Auto  ,R@pido,Diesel  
+VH6711,Car!,R@pido,Diesel!
+VH6712,Auto@,Uber#,Electric  
+VH6713,Auto,OLA,Electric
+VH6714,Auto!,Ol@,petrol
+VH6715,Bike,Rapido  ,Petrol@
+VH6716,Bike  ,Rapido,Electric
+VH6717,Bike@,Ola#,Electric
+VH6718,Car  ,Rapido!,Electric@
+VH6719,Car,UBER,Diesel#
+VH6720,Bike,Ola,Electric  
+VH6721,Auto!,Ol@,Diesel  
+VH6722,Car@,Ola@,electric
+VH6723,Bike,Ol@,Electric@
+VH6724,Bike  ,Ola@,Petrol#
+VH6725,Auto,Rapido#,Electric@
+VH6726,AUTO,Uber#,ELECTRIC
+VH6727,Auto,rapido,petrol
+VH6728,Bike,Ola@,diesel
+VH6729,auto,R@pido,Electric!
+VH6730,auto,OLA,Diesel#
+VH6731,BIKE,Ola!,electric
+VH6732,Bike,Uber!,Electric!
+VH6733,Car!,Uber#,electric
+VH6734,Car#,Uber#,Electric@
+VH6735,Car  ,Rapido,Petrol  
+VH6736,auto,Ola!,Petrol#
+VH6737,car,Uber@,Electric!
+VH6738,BIKE,Uber,Diesel  
+VH6739,auto,Ol@,Petrol#
+VH6740,Auto  ,Ola  ,Diesel
+VH6741,AUTO,Ol@,Diesel!
+VH6742,Bike@,R@pido,Petrol
+VH6743,Car#,R@pido,Petrol#
+VH6744,Auto,Ola,Petrol
+VH6745,Auto#,Ol@,Electric!
+VH6746,Car  ,Ola#,Diesel
+VH6747,Bike#,Uber#,ELECTRIC
+VH6748,bike,Ola  ,Petrol@
+VH6749,C@r,Uber,Diesel!
+VH6750,Auto@,Rapido!,Diesel
+VH6751,BIKE,Rapido@,ELECTRIC
+VH6752,Car@,uber,Petrol
+VH6753,Auto,Uber  ,Diesel
+VH6754,Bike!,Ola!,Diesel#
+VH6755,car,OLA,Diesel
+VH6756,Bike,Ola!,petrol
+VH6757,Auto#,Rapido#,Petrol
+VH6758,Bike@,Uber,petrol
+VH6759,Car@,Ola,Electric
+VH6760,Bike  ,Uber@,electric
+VH6761,bike,ola,Petrol!
+VH6762,Auto!,Ol@,Petrol@
+VH6763,CAR,Ola,petrol
+VH6764,Car!,UBER,Petrol
+VH6765,Bike  ,OLA,Electric
+VH6766,Auto@,UBER,Diesel#
+VH6767,C@r,OLA,Electric#
+VH6768,Bike!,OLA,ELECTRIC
+VH6769,Bike!,rapido,Petrol!
+VH6770,Car!,Ola  ,petrol
+VH6771,Bike  ,Rapido#,Electric@
+VH6772,Car@,Uber,Petrol#
+VH6773,car,Ola#,petrol
+VH6774,Auto,Rapido@,Petrol!
+VH6775,AUTO,ola,Diesel!
+VH6776,car,Ola  ,petrol
+VH6777,Bike!,Uber  ,Diesel!
+VH6778,Bike,Ola@,Petrol
+VH6779,Bike#,rapido,Electric!
+VH6780,AUTO,Rapido,Diesel#
+VH6781,BIKE,RAPIDO,Petrol!
+VH6782,Bike  ,Rapido  ,Diesel
+VH6783,Auto  ,Ola,Electric
+VH6784,auto,Uber,Diesel#
+VH6785,Bike,ola,Petrol#
+VH6786,Car  ,Rapido  ,Petrol@
+VH6787,CAR,uber,electric
+VH6788,auto,Rapido#,petrol
+VH6789,Auto,Uber!,Petrol  
+VH6790,Auto#,OLA,Electric@
+VH6791,car,R@pido,ELECTRIC
+VH6792,BIKE,R@pido,Petrol!
+VH6793,Auto,Ola,PETROL
+VH6794,C@r,Uber@,DIESEL
+VH6795,auto,Rapido#,Petrol#
+VH6796,AUTO,Uber!,Diesel#
+VH6797,Bike,Uber!,Petrol#
+VH6798,Car!,R@pido,ELECTRIC
+VH6799,Auto!,Uber,ELECTRIC
+VH6800,Auto,Ola  ,DIESEL
+VH6801,Auto#,RAPIDO,Petrol!
+VH6802,Auto,Ola  ,Petrol@
+VH6803,car,Ol@,petrol
+VH6804,C@r,ola,Electric
+VH6805,CAR,Uber  ,ELECTRIC
+VH6806,Bike,Rapido  ,Petrol@
+VH6807,Car  ,Rapido,Petrol!
+VH6808,Bike,Ola!,Diesel#
+VH6809,auto,Uber@,Petrol
+VH6810,Car#,Ola@,Electric
+VH6811,Auto#,uber,Petrol@
+VH6812,Car,Rapido,petrol
+VH6813,Bike@,Rapido,Electric
+VH6814,bike,Uber@,Electric#
+VH6815,C@r,R@pido,Petrol
+VH6816,BIKE,Ola@,Petrol#
+VH6817,Car,rapido,Petrol  
+VH6818,Bike  ,Uber,Diesel  
+VH6819,Car#,Ola#,Electric  
+VH6820,Car!,Rapido#,Petrol#
+VH6821,Auto@,Ol@,Diesel!
+VH6822,auto,RAPIDO,Petrol
+VH6823,car,Ola,Diesel#
+VH6824,bike,Uber  ,Diesel#
+VH6825,CAR,Ola!,Electric@
+VH6826,Bike#,rapido,Electric
+VH6827,Auto  ,Ola  ,Diesel@
+VH6828,Bike#,Rapido@,PETROL
+VH6829,Bike,Ola@,petrol
+VH6830,BIKE,Rapido!,ELECTRIC
+VH6831,Bike,Ola,Petrol
+VH6832,AUTO,Uber!,DIESEL
+VH6833,Car,Uber!,electric
+VH6834,Auto,UBER,Petrol@
+VH6835,Bike!,OLA,Electric  
+VH6836,CAR,Ol@,Diesel
+VH6837,Car@,Rapido  ,PETROL
+VH6838,Car  ,Uber  ,Diesel!
+VH6839,Auto!,rapido,Petrol!
+VH6840,car,Uber!,Electric@
+VH6841,Auto@,Uber,Petrol!
+VH6842,Car  ,uber,Electric!
+VH6843,Bike  ,Ola#,Electric@
+VH6844,Car@,UBER,Electric  
+VH6845,Car  ,Ola,Diesel
+VH6846,Auto,Rapido!,Electric  
+VH6847,Bike!,Ol@,electric
+VH6848,Bike#,R@pido,Diesel
+VH6849,Bike@,Rapido#,DIESEL
+VH6850,Car!,uber,DIESEL
+VH6851,Bike  ,Uber!,Diesel@
+VH6852,Car!,uber,Electric@
+VH6853,Car@,Ola@,Petrol
+VH6854,Auto  ,Uber  ,Petrol#
+VH6855,C@r,Uber  ,Electric@
+VH6856,Auto!,Ola!,Petrol!
+VH6857,Bike  ,Uber,Electric#
+VH6858,Bike,Ola#,Electric!
+VH6859,Bike  ,Ol@,Petrol@
+VH6860,Auto  ,Uber,petrol
+VH6861,BIKE,RAPIDO,Diesel
+VH6862,BIKE,Rapido#,Electric
+VH6863,bike,OLA,Electric@
+VH6864,auto,UBER,Petrol#
+VH6865,Bike#,Ola#,petrol
+VH6866,bike,UBER,Diesel@
+VH6867,AUTO,Uber  ,Electric@
+VH6868,AUTO,Uber!,DIESEL
+VH6869,Bike,Uber#,Diesel!
+VH6870,BIKE,Ola,Diesel
+VH6871,CAR,R@pido,Petrol
+VH6872,Auto,Ola#,Petrol
+VH6873,auto,Rapido@,DIESEL
+VH6874,Auto  ,Ola#,Diesel
+VH6875,car,uber,Diesel  
+VH6876,Auto#,Rapido  ,Electric@
+VH6877,Car@,Ola@,Electric  
+VH6878,Bike,Uber#,Petrol@
+VH6879,Auto!,Uber  ,Petrol
+VH6880,Auto,Rapido!,Electric#
+VH6881,Auto@,Rapido#,DIESEL
+VH6882,Car,R@pido,Electric
+VH6883,Car  ,Rapido#,Petrol!
+VH6884,Car  ,uber,Electric#
+VH6885,Auto!,Uber,Petrol
+VH6886,Auto!,ola,Petrol!
+VH6887,Auto@,Ola,Petrol
+VH6888,Bike  ,Ola@,Petrol!
+VH6889,Car,ola,Petrol#
+VH6890,BIKE,R@pido,diesel
+VH6891,AUTO,R@pido,Diesel#
+VH6892,Bike,Ol@,electric
+VH6893,Auto@,Ola,Petrol  
+VH6894,Car@,Ola!,DIESEL
+VH6895,Bike,OLA,diesel
+VH6896,Bike@,Ola@,Petrol#
+VH6897,Bike,Uber@,Electric
+VH6898,Bike@,Ola!,Electric
+VH6899,Auto#,uber,Petrol!
+VH6900,Bike,Ola,Electric
+VH6901,Car!,Ola!,Diesel!
+VH6902,C@r,Ola!,Diesel  
+VH6903,Auto,rapido,diesel
+VH6904,Bike!,Uber#,Electric!
+VH6905,Bike,Rapido  ,Electric#
+VH6906,Bike!,Rapido!,Diesel!
+VH6907,Car  ,Uber  ,Petrol  
+VH6908,bike,uber,ELECTRIC
+VH6909,Car  ,Uber,Petrol!
+VH6910,Auto#,rapido,Diesel  
+VH6911,auto,Rapido#,Electric@
+VH6912,Car  ,ola,Petrol  
+VH6913,Bike@,RAPIDO,Petrol
+VH6914,Bike,RAPIDO,Petrol!
+VH6915,Auto,Uber,Diesel!
+VH6916,Bike!,Uber  ,Diesel#
+VH6917,BIKE,R@pido,Petrol  
+VH6918,C@r,Uber@,Diesel@
+VH6919,BIKE,Uber,Petrol!
+VH6920,Bike!,Ola  ,Diesel  
+VH6921,Bike@,Rapido#,Electric@
+VH6922,Auto!,Uber!,Diesel@
+VH6923,Car@,RAPIDO,petrol
+VH6924,bike,Uber  ,Diesel@
+VH6925,AUTO,Rapido#,Electric
+VH6926,bike,Uber!,ELECTRIC
+VH6927,Bike!,Rapido,Petrol#
+VH6928,C@r,Rapido!,Electric  
+VH6929,Bike,Uber  ,Electric!
+VH6930,CAR,Rapido@,Diesel#
+VH6931,BIKE,Rapido@,Petrol!
+VH6932,Bike@,Rapido,Diesel@
+VH6933,Car@,Ola  ,Diesel!
+VH6934,BIKE,Rapido#,Diesel  
+VH6935,Auto,rapido,Diesel#
+VH6936,Auto,Ola!,Electric
+VH6937,Auto,Uber#,Electric#
+VH6938,AUTO,Ola#,Diesel  
+VH6939,Car  ,UBER,ELECTRIC
+VH6940,C@r,RAPIDO,Petrol  
+VH6941,Car,Rapido#,Petrol@
+VH6942,Bike,Ola@,Electric!
+VH6943,Bike@,RAPIDO,Electric#
+VH6944,Bike!,RAPIDO,Diesel  
+VH6945,Bike  ,uber,Electric#
+VH6946,bike,Uber,Diesel  
+VH6947,C@r,Ola!,diesel
+VH6948,Car!,UBER,petrol
+VH6949,Auto#,Ola#,Petrol
+VH6950,Bike#,Ola,Petrol!
+VH6951,Auto!,Uber,Electric#
+VH6952,Bike,Rapido!,Petrol
+VH6953,Car#,Ola!,DIESEL
+VH6954,Bike!,RAPIDO,Electric  
+VH6955,Bike!,Uber,Diesel!
+VH6956,Bike,Rapido@,PETROL
+VH6957,CAR,RAPIDO,Petrol
+VH6958,Auto,Ola@,Electric  
+VH6959,Bike,OLA,Electric#
+VH6960,Auto@,Uber#,Petrol
+VH6961,Auto#,Rapido!,Diesel!
+VH6962,Bike@,Uber@,Electric
+VH6963,Auto!,Uber  ,Diesel@
+VH6964,Bike!,UBER,Electric
+VH6965,Bike!,Rapido@,petrol
+VH6966,Auto  ,Ola!,Electric@
+VH6967,Bike,R@pido,electric
+VH6968,Bike!,OLA,Diesel
+VH6969,Auto,Rapido!,Petrol!
+VH6970,Car  ,R@pido,Diesel@
+VH6971,Car@,Rapido  ,Electric  
+VH6972,Car,Ol@,Diesel!
+VH6973,CAR,Ola  ,ELECTRIC
+VH6974,C@r,Ola@,electric
+VH6975,AUTO,Rapido  ,Petrol@
+VH6976,Bike,Uber  ,electric
+VH6977,Auto,Ol@,Electric!
+VH6978,Auto,ola,Electric#
+VH6979,car,Rapido  ,diesel
+VH6980,Car  ,Ola,Diesel!
+VH6981,Bike,Rapido,Electric!
+VH6982,AUTO,Ola,Diesel
+VH6983,Bike  ,Ola@,Electric  
+VH6984,Auto,Ola!,Diesel
+VH6985,Auto@,Uber  ,Petrol!
+VH6986,Auto#,Rapido  ,Diesel
+VH6987,Auto@,Uber  ,Petrol!
+VH6988,BIKE,Uber#,petrol
+VH6989,Car!,Rapido#,electric
+VH6990,Bike  ,Uber@,Petrol#
+VH6991,Auto,Uber,PETROL
+VH6992,Car#,Uber,ELECTRIC
+VH6993,AUTO,UBER,Petrol@
+VH6994,Car,Ola  ,Electric!
+VH6995,CAR,Rapido#,Petrol#
+VH6996,Bike,Uber#,Electric  
+VH6997,Auto  ,Ola!,PETROL
+VH6998,CAR,Uber,Electric
+VH6999,Auto  ,Uber#,Electric
